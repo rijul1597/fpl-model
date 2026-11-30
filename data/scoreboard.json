@@ -8,37 +8,38 @@
   "live": {
     "gameweeks": [
       10,
-      11
+      11,
+      12
     ],
-    "n60": 407,
+    "n60": 609,
     "pooled": {
       "app_model": {
-        "mae60": 2.4534,
-        "bias60": -0.9485,
-        "spearman60": 0.17,
-        "top20_pts": 5.225,
-        "captain_pts": 5.0
+        "mae60": 2.4485,
+        "bias60": -0.8855,
+        "spearman60": 0.151,
+        "top20_pts": 5.0833,
+        "captain_pts": 4.0
       },
       "fpl_ep_next": {
-        "mae60": 2.7088,
-        "bias60": -0.8111,
-        "spearman60": 0.0782,
-        "top20_pts": 4.9,
-        "captain_pts": 5.0
+        "mae60": 2.6695,
+        "bias60": -0.7552,
+        "spearman60": 0.1102,
+        "top20_pts": 4.4667,
+        "captain_pts": 5.6667
       },
       "form": {
-        "mae60": 2.7155,
-        "bias60": -0.7922,
-        "spearman60": 0.0757,
-        "top20_pts": 4.975,
-        "captain_pts": 5.0
+        "mae60": 2.676,
+        "bias60": -0.7381,
+        "spearman60": 0.109,
+        "top20_pts": 4.5,
+        "captain_pts": 5.6667
       },
       "pts_per_start": {
-        "mae60": 2.8158,
-        "bias60": 0.168,
-        "spearman60": 0.131,
-        "top20_pts": 1.675,
-        "captain_pts": 1.0
+        "mae60": 2.8428,
+        "bias60": 0.2616,
+        "spearman60": 0.1446,
+        "top20_pts": 1.8,
+        "captain_pts": 0.6667
       }
     },
     "per_gw": {
@@ -53,6 +54,12 @@
         "fpl_ep_next": 2.8739,
         "form": 2.8818,
         "pts_per_start": 3.0928
+      },
+      "12": {
+        "app_model": 2.4386,
+        "fpl_ep_next": 2.5901,
+        "form": 2.5965,
+        "pts_per_start": 2.8972
       }
     }
   },

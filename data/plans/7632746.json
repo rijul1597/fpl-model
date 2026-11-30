@@ -3,7 +3,7 @@
   "team_id": 7632746,
   "next_gw": 13,
   "horizon": 6,
-  "solved_at": "2026-11-30T09:57:18Z",
+  "solved_at": "2026-11-30T23:27:45Z",
   "solver_commit": "ec65f5e2b2be34441cb4b2a9efafea1ec0fe3b79",
   "settings": {
     "decay_base": 0.9,
@@ -19,7 +19,7 @@
   },
   "bank_now": 3.3,
   "free_transfers_now": 2,
-  "total_xp": 374.66,
+  "total_xp": 367.51,
   "weeks": [
     {
       "gw": 13,
@@ -30,14 +30,14 @@
           "name": "Raya",
           "pos": "GKP",
           "team": "Arsenal",
-          "xp": 3.79
+          "xp": 3.77
         },
         {
           "id": 8,
           "name": "Calafiori",
           "pos": "DEF",
           "team": "Arsenal",
-          "xp": 3.87
+          "xp": 3.65
         }
       ],
       "transfers_in": [
@@ -63,7 +63,7 @@
       "captain_id": 68,
       "vice_captain": "Evanilson",
       "vice_captain_id": 79,
-      "lineup_xp": 58.55,
+      "lineup_xp": 57.45,
       "lineup": [
         {
           "id": 385,
@@ -98,49 +98,49 @@
           "name": "Tavernier",
           "pos": "MID",
           "team": "Bournemouth",
-          "xp": 6.01
+          "xp": 5.92
         },
         {
           "id": 427,
           "name": "Mbeumo",
           "pos": "MID",
           "team": "Man Utd",
-          "xp": 4.85
+          "xp": 4.59
         },
         {
           "id": 426,
           "name": "B.Fernandes",
           "pos": "MID",
           "team": "Man Utd",
-          "xp": 4.76
+          "xp": 4.5
         },
         {
           "id": 124,
           "name": "Gro\u00df",
           "pos": "MID",
           "team": "Brighton",
-          "xp": 4.5
+          "xp": 4.47
         },
         {
           "id": 154,
           "name": "Palmer",
           "pos": "MID",
           "team": "Chelsea",
-          "xp": 4.42
+          "xp": 4.39
         },
         {
           "id": 79,
           "name": "Evanilson",
           "pos": "FWD",
           "team": "Bournemouth",
-          "xp": 5.16
+          "xp": 5.08
         },
         {
           "id": 166,
           "name": "N.Jackson",
           "pos": "FWD",
           "team": "Aston Villa",
-          "xp": 4.98
+          "xp": 4.72
         }
       ],
       "bench": [
@@ -156,7 +156,7 @@
           "name": "De Cuyper",
           "pos": "DEF",
           "team": "Brighton",
-          "xp": 4.03
+          "xp": 3.96
         },
         {
           "id": 259,
@@ -183,26 +183,26 @@
           "name": "Palmer",
           "pos": "MID",
           "team": "Chelsea",
-          "xp": 3.74
+          "xp": 3.72
         }
       ],
       "transfers_in": [
         {
-          "id": 542,
-          "name": "E.Le F\u00e9e",
+          "id": 486,
+          "name": "McAtee",
           "pos": "MID",
-          "team": "Sunderland",
-          "xp": 4.58
+          "team": "Nott'm Forest",
+          "xp": 4.39
         }
       ],
       "hits": 0,
-      "bank": 8.5,
+      "bank": 8.7,
       "free_transfers": 1,
       "captain": "Tavernier",
       "captain_id": 68,
       "vice_captain": "Hill",
       "vice_captain_id": 60,
-      "lineup_xp": 63.83,
+      "lineup_xp": 62.45,
       "lineup": [
         {
           "id": 385,
@@ -237,49 +237,49 @@
           "name": "Tavernier",
           "pos": "MID",
           "team": "Bournemouth",
-          "xp": 6.31
+          "xp": 6.22
         },
         {
           "id": 427,
           "name": "Mbeumo",
           "pos": "MID",
           "team": "Man Utd",
-          "xp": 5.39
+          "xp": 5.09
         },
         {
           "id": 426,
           "name": "B.Fernandes",
           "pos": "MID",
           "team": "Man Utd",
-          "xp": 5.3
-        },
-        {
-          "id": 542,
-          "name": "E.Le F\u00e9e",
-          "pos": "MID",
-          "team": "Sunderland",
-          "xp": 4.58
+          "xp": 5.01
         },
         {
           "id": 124,
           "name": "Gro\u00df",
           "pos": "MID",
           "team": "Brighton",
-          "xp": 4.55
+          "xp": 4.53
+        },
+        {
+          "id": 486,
+          "name": "McAtee",
+          "pos": "MID",
+          "team": "Nott'm Forest",
+          "xp": 4.39
         },
         {
           "id": 166,
           "name": "N.Jackson",
           "pos": "FWD",
           "team": "Aston Villa",
-          "xp": 5.52
+          "xp": 5.22
         },
         {
           "id": 79,
           "name": "Evanilson",
           "pos": "FWD",
           "team": "Bournemouth",
-          "xp": 5.3
+          "xp": 5.21
         }
       ],
       "bench": [
@@ -295,7 +295,7 @@
           "name": "De Cuyper",
           "pos": "DEF",
           "team": "Brighton",
-          "xp": 4.3
+          "xp": 4.21
         },
         {
           "id": 259,
@@ -322,7 +322,7 @@
           "name": "N.Jackson",
           "pos": "FWD",
           "team": "Aston Villa",
-          "xp": 4.72
+          "xp": 4.47
         }
       ],
       "transfers_in": [
@@ -331,17 +331,17 @@
           "name": "Haaland",
           "pos": "FWD",
           "team": "Man City",
-          "xp": 6.36
+          "xp": 6.34
         }
       ],
       "hits": 0,
-      "bank": 0.1,
+      "bank": 0.3,
       "free_transfers": 1,
       "captain": "Haaland",
       "captain_id": 411,
       "vice_captain": "De Cuyper",
       "vice_captain_id": 115,
-      "lineup_xp": 61.58,
+      "lineup_xp": 60.48,
       "lineup": [
         {
           "id": 385,
@@ -355,7 +355,7 @@
           "name": "De Cuyper",
           "pos": "DEF",
           "team": "Brighton",
-          "xp": 5.57
+          "xp": 5.46
         },
         {
           "id": 4,
@@ -372,53 +372,53 @@
           "xp": 4.7
         },
         {
+          "id": 334,
+          "name": "Muharemovi\u0107",
+          "pos": "DEF",
+          "team": "Leeds",
+          "xp": 4.27
+        },
+        {
           "id": 124,
           "name": "Gro\u00df",
           "pos": "MID",
           "team": "Brighton",
-          "xp": 5.29
-        },
-        {
-          "id": 427,
-          "name": "Mbeumo",
-          "pos": "MID",
-          "team": "Man Utd",
-          "xp": 5.25
-        },
-        {
-          "id": 426,
-          "name": "B.Fernandes",
-          "pos": "MID",
-          "team": "Man Utd",
-          "xp": 5.16
+          "xp": 5.26
         },
         {
           "id": 68,
           "name": "Tavernier",
           "pos": "MID",
           "team": "Bournemouth",
-          "xp": 5.07
+          "xp": 4.99
         },
         {
-          "id": 542,
-          "name": "E.Le F\u00e9e",
+          "id": 427,
+          "name": "Mbeumo",
           "pos": "MID",
-          "team": "Sunderland",
-          "xp": 4.56
+          "team": "Man Utd",
+          "xp": 4.96
+        },
+        {
+          "id": 426,
+          "name": "B.Fernandes",
+          "pos": "MID",
+          "team": "Man Utd",
+          "xp": 4.88
+        },
+        {
+          "id": 486,
+          "name": "McAtee",
+          "pos": "MID",
+          "team": "Nott'm Forest",
+          "xp": 4.31
         },
         {
           "id": 411,
           "name": "Haaland",
           "pos": "FWD",
           "team": "Man City",
-          "xp": 6.36
-        },
-        {
-          "id": 79,
-          "name": "Evanilson",
-          "pos": "FWD",
-          "team": "Bournemouth",
-          "xp": 4.31
+          "xp": 6.34
         }
       ],
       "bench": [
@@ -430,11 +430,11 @@
           "xp": 0.21
         },
         {
-          "id": 334,
-          "name": "Muharemovi\u0107",
-          "pos": "DEF",
-          "team": "Leeds",
-          "xp": 4.27
+          "id": 79,
+          "name": "Evanilson",
+          "pos": "FWD",
+          "team": "Bournemouth",
+          "xp": 4.24
         },
         {
           "id": 259,
@@ -461,26 +461,26 @@
           "name": "B.Fernandes",
           "pos": "MID",
           "team": "Man Utd",
-          "xp": 3.88
+          "xp": 3.68
         }
       ],
       "transfers_in": [
         {
-          "id": 480,
-          "name": "Gibbs-White",
+          "id": 542,
+          "name": "E.Le F\u00e9e",
           "pos": "MID",
-          "team": "Nott'm Forest",
-          "xp": 5.24
+          "team": "Sunderland",
+          "xp": 5.37
         }
       ],
       "hits": 0,
-      "bank": 3.9,
+      "bank": 6.2,
       "free_transfers": 1,
       "captain": "Tavernier",
       "captain_id": 68,
       "vice_captain": "Haaland",
       "vice_captain_id": 411,
-      "lineup_xp": 67.88,
+      "lineup_xp": 66.7,
       "lineup": [
         {
           "id": 385,
@@ -490,18 +490,18 @@
           "xp": 4.53
         },
         {
-          "id": 115,
-          "name": "De Cuyper",
-          "pos": "DEF",
-          "team": "Brighton",
-          "xp": 5.98
-        },
-        {
           "id": 60,
           "name": "Hill",
           "pos": "DEF",
           "team": "Bournemouth",
           "xp": 5.93
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "pos": "DEF",
+          "team": "Brighton",
+          "xp": 5.86
         },
         {
           "id": 4,
@@ -522,42 +522,42 @@
           "name": "Tavernier",
           "pos": "MID",
           "team": "Bournemouth",
-          "xp": 6.5
+          "xp": 6.4
         },
         {
           "id": 124,
           "name": "Gro\u00df",
           "pos": "MID",
           "team": "Brighton",
-          "xp": 5.78
+          "xp": 5.75
         },
         {
           "id": 542,
           "name": "E.Le F\u00e9e",
           "pos": "MID",
           "team": "Sunderland",
-          "xp": 5.45
+          "xp": 5.37
         },
         {
-          "id": 480,
-          "name": "Gibbs-White",
+          "id": 486,
+          "name": "McAtee",
           "pos": "MID",
           "team": "Nott'm Forest",
-          "xp": 5.24
+          "xp": 4.6
         },
         {
           "id": 411,
           "name": "Haaland",
           "pos": "FWD",
           "team": "Man City",
-          "xp": 6.21
+          "xp": 6.2
         },
         {
           "id": 79,
           "name": "Evanilson",
           "pos": "FWD",
           "team": "Bournemouth",
-          "xp": 5.46
+          "xp": 5.37
         }
       ],
       "bench": [
@@ -573,7 +573,7 @@
           "name": "Mbeumo",
           "pos": "MID",
           "team": "Man Utd",
-          "xp": 3.99
+          "xp": 3.78
         },
         {
           "id": 259,
@@ -597,13 +597,13 @@
       "transfers_out": [],
       "transfers_in": [],
       "hits": 0,
-      "bank": 3.9,
+      "bank": 6.2,
       "free_transfers": 1,
       "captain": "Haaland",
       "captain_id": 411,
       "vice_captain": "Tavernier",
       "vice_captain_id": 68,
-      "lineup_xp": 60.04,
+      "lineup_xp": 58.82,
       "lineup": [
         {
           "id": 385,
@@ -638,49 +638,49 @@
           "name": "De Cuyper",
           "pos": "DEF",
           "team": "Brighton",
-          "xp": 4.63
+          "xp": 4.54
         },
         {
           "id": 68,
           "name": "Tavernier",
           "pos": "MID",
           "team": "Bournemouth",
-          "xp": 5.34
-        },
-        {
-          "id": 480,
-          "name": "Gibbs-White",
-          "pos": "MID",
-          "team": "Nott'm Forest",
-          "xp": 5.14
-        },
-        {
-          "id": 427,
-          "name": "Mbeumo",
-          "pos": "MID",
-          "team": "Man Utd",
-          "xp": 4.83
+          "xp": 5.26
         },
         {
           "id": 124,
           "name": "Gro\u00df",
           "pos": "MID",
           "team": "Brighton",
-          "xp": 4.76
+          "xp": 4.73
+        },
+        {
+          "id": 427,
+          "name": "Mbeumo",
+          "pos": "MID",
+          "team": "Man Utd",
+          "xp": 4.56
+        },
+        {
+          "id": 486,
+          "name": "McAtee",
+          "pos": "MID",
+          "team": "Nott'm Forest",
+          "xp": 4.48
         },
         {
           "id": 411,
           "name": "Haaland",
           "pos": "FWD",
           "team": "Man City",
-          "xp": 5.9
+          "xp": 5.89
         },
         {
           "id": 79,
           "name": "Evanilson",
           "pos": "FWD",
           "team": "Bournemouth",
-          "xp": 4.52
+          "xp": 4.45
         }
       ],
       "bench": [
@@ -696,7 +696,7 @@
           "name": "E.Le F\u00e9e",
           "pos": "MID",
           "team": "Sunderland",
-          "xp": 4.46
+          "xp": 4.39
         },
         {
           "id": 259,
@@ -720,13 +720,13 @@
       "transfers_out": [],
       "transfers_in": [],
       "hits": 0,
-      "bank": 3.9,
+      "bank": 6.2,
       "free_transfers": 2,
       "captain": "Tavernier",
       "captain_id": 68,
       "vice_captain": "Haaland",
       "vice_captain_id": 411,
-      "lineup_xp": 62.78,
+      "lineup_xp": 61.61,
       "lineup": [
         {
           "id": 385,
@@ -761,49 +761,49 @@
           "name": "Tavernier",
           "pos": "MID",
           "team": "Bournemouth",
-          "xp": 6.34
+          "xp": 6.25
         },
         {
           "id": 427,
           "name": "Mbeumo",
           "pos": "MID",
           "team": "Man Utd",
-          "xp": 5.23
-        },
-        {
-          "id": 480,
-          "name": "Gibbs-White",
-          "pos": "MID",
-          "team": "Nott'm Forest",
-          "xp": 4.89
+          "xp": 4.95
         },
         {
           "id": 542,
           "name": "E.Le F\u00e9e",
           "pos": "MID",
           "team": "Sunderland",
-          "xp": 4.81
+          "xp": 4.75
         },
         {
           "id": 124,
           "name": "Gro\u00df",
           "pos": "MID",
           "team": "Brighton",
-          "xp": 4.45
+          "xp": 4.43
+        },
+        {
+          "id": 486,
+          "name": "McAtee",
+          "pos": "MID",
+          "team": "Nott'm Forest",
+          "xp": 4.39
         },
         {
           "id": 411,
           "name": "Haaland",
           "pos": "FWD",
           "team": "Man City",
-          "xp": 5.74
+          "xp": 5.72
         },
         {
           "id": 79,
           "name": "Evanilson",
           "pos": "FWD",
           "team": "Bournemouth",
-          "xp": 5.45
+          "xp": 5.36
         }
       ],
       "bench": [
@@ -819,7 +819,7 @@
           "name": "De Cuyper",
           "pos": "DEF",
           "team": "Brighton",
-          "xp": 4.41
+          "xp": 4.33
         },
         {
           "id": 259,
