@@ -3,7 +3,7 @@
   "team_id": 7632746,
   "next_gw": 13,
   "horizon": 6,
-  "solved_at": "2026-11-30T23:27:45Z",
+  "solved_at": "2026-12-01T16:14:48Z",
   "solver_commit": "ec65f5e2b2be34441cb4b2a9efafea1ec0fe3b79",
   "settings": {
     "decay_base": 0.9,
@@ -57,7 +57,7 @@
         }
       ],
       "hits": 0,
-      "bank": 4.5,
+      "bank": 4.4,
       "free_transfers": 2,
       "captain": "Tavernier",
       "captain_id": 68,
@@ -196,7 +196,7 @@
         }
       ],
       "hits": 0,
-      "bank": 8.7,
+      "bank": 8.6,
       "free_transfers": 1,
       "captain": "Tavernier",
       "captain_id": 68,
@@ -335,7 +335,7 @@
         }
       ],
       "hits": 0,
-      "bank": 0.3,
+      "bank": 0.2,
       "free_transfers": 1,
       "captain": "Haaland",
       "captain_id": 411,
@@ -474,7 +474,7 @@
         }
       ],
       "hits": 0,
-      "bank": 6.2,
+      "bank": 6.1,
       "free_transfers": 1,
       "captain": "Tavernier",
       "captain_id": 68,
@@ -597,7 +597,7 @@
       "transfers_out": [],
       "transfers_in": [],
       "hits": 0,
-      "bank": 6.2,
+      "bank": 6.1,
       "free_transfers": 1,
       "captain": "Haaland",
       "captain_id": 411,
@@ -720,7 +720,7 @@
       "transfers_out": [],
       "transfers_in": [],
       "hits": 0,
-      "bank": 6.2,
+      "bank": 6.1,
       "free_transfers": 2,
       "captain": "Tavernier",
       "captain_id": 68,
