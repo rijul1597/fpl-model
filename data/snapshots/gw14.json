@@ -1,0 +1,13 @@
+{
+  "gw": 14,
+  "deadline": "2026-12-05T11:00:00Z",
+  "frozen_at": "2026-12-04T09:12:19Z",
+  "hours_before_deadline": 25.79,
+  "model_version": "cc2b106c871f",
+  "sources": [
+    "app_model",
+    "fpl_ep_next",
+    "form",
+    "pts_per_start"
+  ]
+}
