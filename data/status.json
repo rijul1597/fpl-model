@@ -4,9 +4,10 @@
   "model_version": "cc2b106c871f",
   "solver_commit": "ec65f5e2b2be34441cb4b2a9efafea1ec0fe3b79",
   "log": [
-    "Froze GW14 projections, 16.9h before the deadline.",
-    "Graded GW13: lowest miss app_model (2.20)."
+    "Froze GW14 projections, 9.9h before the deadline.",
+    "Planned team 7632746: GW14 Palmer -> Gibbs-White; captain Silva.",
+    "Planned team 895045: GW14 O'Shea, Palmer -> Hill, Gibbs-White; captain Hill."
   ],
   "errors": [],
-  "last_change": "2026-12-04T18:06:24Z"
+  "last_change": "2026-12-05T01:03:28Z"
 }
