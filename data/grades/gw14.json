@@ -1,0 +1,41 @@
+{
+  "gw": 14,
+  "frozen_at": "2026-12-05T01:03:28Z",
+  "model_version": "cc2b106c871f",
+  "n_players": 677,
+  "n60": 204,
+  "sources": {
+    "app_model": {
+      "mae60": 2.5291,
+      "bias60": -0.8196,
+      "spearman60": -0.0449,
+      "top20_pts": 4.3,
+      "captain_pts": 1.0,
+      "captain_id": 60
+    },
+    "fpl_ep_next": {
+      "mae60": 2.7809,
+      "bias60": -0.7201,
+      "spearman60": -0.0568,
+      "top20_pts": 3.3,
+      "captain_pts": 2.0,
+      "captain_id": 366
+    },
+    "form": {
+      "mae60": 2.7706,
+      "bias60": -0.698,
+      "spearman60": -0.0502,
+      "top20_pts": 3.2,
+      "captain_pts": 2.0,
+      "captain_id": 366
+    },
+    "pts_per_start": {
+      "mae60": 2.8625,
+      "bias60": 0.3155,
+      "spearman60": 0.0549,
+      "top20_pts": 1.95,
+      "captain_pts": 1.0,
+      "captain_id": 640
+    }
+  }
+}
