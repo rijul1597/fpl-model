@@ -3,7 +3,7 @@
   "team_id": 7632746,
   "next_gw": 15,
   "horizon": 6,
-  "solved_at": "2026-12-11T03:36:18Z",
+  "solved_at": "2026-12-11T21:00:28Z",
   "solver_commit": "ec65f5e2b2be34441cb4b2a9efafea1ec0fe3b79",
   "settings": {
     "decay_base": 0.9,
