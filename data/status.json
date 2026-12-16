@@ -4,10 +4,11 @@
   "model_version": "cc2b106c871f",
   "solver_commit": "ec65f5e2b2be34441cb4b2a9efafea1ec0fe3b79",
   "log": [
-    "GW16 deadline in 101.7h; snapshots start 36h before it.",
-    "Planned team 7632746: GW16 Diop, B.Fernandes, Evanilson -> Hill, \u00d8degaard, Barry; captain De Cuyper.",
+    "GW16 deadline in 81.7h; snapshots start 36h before it.",
+    "Graded GW15: lowest miss app_model (2.65).",
+    "Planned team 7632746: GW16 Raya, B.Fernandes, Kusi-Asare -> Tzolakis, \u00d8degaard, Haaland; captain Haaland.",
     "Planned team 895045: GW16 O'Shea, B.Fernandes -> Hill, \u00d8degaard; captain Haaland."
   ],
   "errors": [],
-  "last_change": "2026-12-15T05:18:30Z"
+  "last_change": "2026-12-16T01:20:04Z"
 }
