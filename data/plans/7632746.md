@@ -1,6 +1,6 @@
 # Transfer plan for team 7632746
 
-Planned 2026-12-16T21:49:05Z for GW16–GW21, from the FPL Planner model's projections. Bank £5.5m, 3 free transfer(s).
+Planned 2026-12-17T10:00:39Z for GW16–GW21, from the FPL Planner model's projections. Bank £5.5m, 3 free transfer(s).
 
 | GW | Move | Hits | Captain | Lineup xP |
 |---|---|---|---|---|
