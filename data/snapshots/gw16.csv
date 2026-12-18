@@ -289,7 +289,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 244,Armstrong,EVE,MID,5.0,a,100.0,,2.72,0.742,68.2,1.2,1.2,3.091
 245,Dibling,EVE,MID,5.3,a,,,1.163,0.268,27.5,2.6,2.6,4.5
 246,Röhl,EVE,MID,4.9,a,100.0,,2.196,0.713,65.8,2.4,2.4,2.455
-247,Hackney,EVE,MID,5.2,a,100.0,,1.352,0.345,34.1,2.2,2.2,5.0
+247,Hackney,EVE,MID,5.2,d,75.0,Knock - 75% chance of playing,1.014,0.259,25.5,1.7,2.2,5.0
 248,Beto,EVE,FWD,5.4,u,0.0,Has joined Fiorentina permanently,0.0,0.0,0.0,0.0,0.0,0.0
 249,Barry,EVE,FWD,5.7,a,,,4.742,0.968,84.0,3.8,3.8,4.933
 649,Maitland-Niles,EVE,DEF,4.3,a,,,1.189,0.311,31.1,0.4,0.4,5.6
@@ -493,7 +493,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 400,Doku,MCI,MID,7.4,a,100.0,,2.609,0.541,50.9,3.2,3.2,5.125
 402,Rodrigo,MCI,MID,6.5,u,0.0,Has joined Barcelona permanently,0.0,0.0,0.0,0.0,0.0,0.0
 404,Reijnders,MCI,MID,6.0,u,0.0,Has joined Al Qadsiah permanently,0.0,0.0,0.0,0.0,0.0,0.0
-406,Kovačić,MCI,MID,5.3,d,75.0,Unspecified injury - 75% chance of playing,0.629,0.098,11.8,0.4,0.6,5.0
+406,Kovačić,MCI,MID,5.3,i,0.0,Unspecified injury - Unknown return date,0.0,0.0,0.0,0.0,0.6,5.0
 407,Echeverri,MCI,MID,4.9,u,0.0,Has joined Benfica on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0
 408,Phillips,MCI,MID,5.0,u,0.0,Has joined Sheffield United on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0
 409,Mukasa,MCI,MID,4.5,u,0.0,has joined West Ham on loan for the rest of the seaon.,0.0,0.0,0.0,0.0,0.0,0.0
@@ -517,7 +517,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 416,De Ligt,MUN,DEF,4.9,d,75.0,Unspecified injury - 75% chance of playing,0.528,0.117,13.4,1.0,1.4,3.5
 417,Dalot,MUN,DEF,4.7,a,,,2.032,0.801,73.3,1.4,1.4,1.917
 418,Maguire,MUN,DEF,4.5,a,100.0,,2.274,0.869,77.6,1.0,1.0,1.615
-419,Martinez,MUN,DEF,4.8,d,25.0,Unspecified injury - 25% chance of playing,0.372,0.159,14.7,0.1,0.2,1.0
+419,Martinez,MUN,DEF,4.8,d,50.0,Unspecified injury - 50% chance of playing,0.743,0.317,29.5,0.1,0.2,1.0
 420,Yoro,MUN,DEF,4.8,i,0.0,Hamstring injury - Unknown return date,0.0,0.0,0.0,0.0,-0.2,1.333
 421,Heaven,MUN,DEF,4.2,a,100.0,,0.677,0.221,23.4,0.6,0.6,1.667
 422,Mazraoui,MUN,DEF,4.3,a,100.0,,0.663,0.16,18.2,0.2,0.2,5.0
@@ -662,7 +662,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 539,O'Nien,SUN,DEF,3.9,a,,,3.275,0.602,56.2,5.6,5.6,5.333
 540,Masuaku,SUN,DEF,4.0,u,0.0,Has joined Konyaspor permanently,0.0,0.0,0.0,0.0,0.0,0.0
 541,Meunier,SUN,DEF,4.4,a,100.0,,2.267,0.548,51.5,0.6,0.6,2.667
-542,E.Le Fée,SUN,MID,5.6,i,0.0,Knee injury - Unknown return date,0.0,0.0,0.0,0.0,0.8,4.167
+542,E.Le Fée,SUN,MID,5.6,d,50.0,Knee injury - 50% chance of playing,2.318,0.391,35.8,0.4,0.8,4.167
 543,Diarra,SUN,MID,5.3,a,100.0,,0.39,0.025,6.5,0.2,0.2,0.0
 544,Xhaka,SUN,MID,5.2,i,0.0,Calf injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,3.3
 545,Sadiki,SUN,MID,4.8,d,75.0,Calf injury - 75% chance of playing,2.325,0.686,60.4,2.0,2.6,2.714
