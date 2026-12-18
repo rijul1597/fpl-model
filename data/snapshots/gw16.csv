@@ -35,7 +35,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 34,Pau,AVL,DEF,4.4,a,100.0,,2.35,0.65,60.3,2.8,2.8,2.4
 35,Bogarde,AVL,MID,4.8,a,,,0.283,0.005,4.8,0.0,0.0,0.0
 36,Maatsen,AVL,DEF,4.4,a,100.0,,2.611,0.793,72.6,3.2,3.2,2.417
-37,Lindelöf,AVL,DEF,4.5,d,75.0,Hamstring injury - 75% chance of playing,2.19,0.692,60.8,0.9,1.2,2.286
+37,Lindelöf,AVL,DEF,4.5,i,0.0,Hamstring injury - Expected back 2 Jan,0.0,0.0,0.0,0.0,1.2,2.286
 38,A.García,AVL,DEF,4.0,u,0.0,Has joined Getafe on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0
 39,Nedeljkovic,AVL,DEF,4.0,u,0.0,Has joined Rangers on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0
 41,Buendía,AVL,MID,5.7,a,,,2.918,0.6,56.0,2.6,2.6,4.667
@@ -60,7 +60,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 606,Rowe,AVL,DEF,4.0,a,,,0.234,0.0,4.4,0.0,0.0,0.0
 607,Lynch,AVL,MID,4.5,u,0.0,Has joined Oxford United on loan until January,0.0,0.0,0.0,0.0,0.0,0.0
 611,Wan-Bissaka,AVL,DEF,4.5,a,100.0,,1.263,0.268,27.4,1.6,1.6,5.25
-618,Goretzka,AVL,MID,5.9,d,75.0,Unspecified injury - 75% chance of playing,0.939,0.188,19.4,0.9,1.2,4.25
+618,Goretzka,AVL,MID,5.9,i,0.0,Unspecified injury - Expected back 16 Jan,0.0,0.0,0.0,0.0,1.2,4.25
 630,Harwood-Bellis,AVL,DEF,4.5,a,,,1.229,0.34,33.6,3.2,3.2,3.2
 631,Mbaye,AVL,MID,6.0,a,,,0.768,0.135,16.0,3.2,3.2,26.0
 667,Wright,AVL,GKP,4.0,a,,,0.214,0.0,4.4,0.0,0.0,0.0
@@ -96,10 +96,10 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 615,Di Gregorio,BOU,GKP,4.5,a,,,0.214,0.0,4.4,0.0,0.0,0.0
 82,Kelleher,BRE,GKP,5.0,a,,,3.777,1.0,86.0,6.4,6.4,4.467
 83,Valdimarsson,BRE,GKP,4.4,a,,,0.214,0.0,4.4,0.0,0.0,0.0
-84,Collins,BRE,DEF,5.4,i,0.0,Knee injury - Expected back 19 Dec,0.0,0.0,0.0,0.0,0.0,3.667
+84,Collins,BRE,DEF,5.4,i,0.0,Knee injury - Expected back 26 Dec,0.0,0.0,0.0,0.0,0.0,3.667
 85,Van den Berg,BRE,DEF,4.9,a,100.0,,2.659,0.588,54.9,5.0,5.0,4.333
 86,Lewis-Potter,BRE,MID,5.6,a,,,4.553,0.942,82.3,6.4,6.4,4.733
-87,Ajer,BRE,DEF,4.7,d,75.0,Illness - 75% chance of playing,3.128,0.7,61.3,3.6,4.8,4.714
+87,Ajer,BRE,DEF,4.7,a,100.0,,4.171,0.933,81.7,4.8,4.8,4.714
 88,Kayode,BRE,DEF,4.5,a,,,3.546,0.913,80.4,5.0,5.0,4.214
 89,Henry,BRE,DEF,4.3,i,0.0,Hip injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,0.0
 90,Hickey,BRE,DEF,4.4,i,0.0,Hamstring injury - Expected back 19 Dec,0.0,0.0,0.0,0.0,0.0,3.0
@@ -112,11 +112,11 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 98,Janelt,BRE,MID,5.0,a,100.0,,3.775,0.927,81.4,4.0,4.0,4.071
 99,Milambo,BRE,MID,5.0,a,100.0,,0.28,0.0,4.4,0.0,0.0,0.0
 100,Carvalho,BRE,MID,5.0,a,100.0,,0.459,0.007,5.0,2.2,2.2,0.0
-102,Yarmoliuk,BRE,MID,4.6,d,75.0,Concussion - 75% chance of playing,1.363,0.301,29.2,1.2,1.6,4.0
+102,Yarmoliuk,BRE,MID,4.6,a,100.0,,1.817,0.401,38.9,1.6,1.6,4.0
 103,Dasilva,BRE,MID,4.8,a,100.0,,0.28,0.0,4.4,0.0,0.0,0.0
 105,Anthony,BRE,MID,5.9,a,,,3.592,0.659,61.0,5.4,5.4,5.4
 106,Thiago,BRE,FWD,7.7,a,100.0,,4.298,0.777,71.3,2.2,2.2,3.417
-107,Furo,BRE,FWD,4.4,d,25.0,Foot injury - 25% chance of playing,0.085,0.0,1.1,0.0,0.0,0.0
+107,Furo,BRE,FWD,4.4,i,0.0,Foot injury - Expected back 26 Dec,0.0,0.0,0.0,0.0,0.0,0.0
 108,Wilson,BRE,FWD,5.3,i,0.0,Ankle injury - Expected back 19 Dec,0.0,0.0,0.0,0.0,2.8,10.0
 565,M.Sangaré,BRE,MID,5.2,a,,,3.844,0.716,66.0,2.6,2.6,4.091
 620,Diouf,BRE,DEF,4.4,a,,,0.694,0.115,14.3,1.0,1.0,11.0
@@ -150,7 +150,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 137,Tzimas,BHA,FWD,5.4,d,50.0,Lack of match fitness - 50% chance of playing,0.179,0.0,2.2,0.0,0.0,0.0
 138,Kostoulas,BHA,FWD,5.4,a,,,3.758,0.711,65.6,2.4,2.4,5.364
 139,Ferguson,BHA,FWD,4.9,i,0.0,Ankle injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,0.0
-328,Struijk,BHA,DEF,4.9,a,100.0,,1.881,0.339,33.6,3.0,3.0,4.0
+328,Struijk,BHA,DEF,4.9,d,75.0,Unspecified injury - 75% chance of playing,1.411,0.254,25.2,2.2,3.0,4.0
 504,Vuskovic,BHA,DEF,5.5,a,100.0,,5.441,0.982,84.9,3.8,3.8,5.933
 594,David,BHA,FWD,5.9,a,,,0.416,0.007,5.0,0.0,0.0,0.0
 600,Osman,BHA,MID,4.9,a,,,0.361,0.016,5.8,0.4,0.4,0.0
@@ -239,11 +239,11 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 199,Benitez,CRY,GKP,4.4,a,,,1.077,0.333,33.1,0.0,0.0,2.6
 202,Richards,CRY,DEF,4.8,a,,,3.604,1.0,86.0,2.2,2.2,2.533
 203,Canvot,CRY,DEF,4.7,a,,,2.423,0.738,67.9,1.6,1.6,2.091
-204,Mitchell,CRY,DEF,4.2,d,75.0,Knee injury - 75% chance of playing,1.975,0.634,57.1,0.4,0.6,2.769
+204,Mitchell,CRY,DEF,4.2,d,25.0,Knee injury - 25% chance of playing,0.658,0.211,19.0,0.1,0.6,2.769
 205,Sosa,CRY,DEF,4.5,u,0.0,Has joined FC Cologne on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0
 206,Chadi Riad,CRY,DEF,4.3,i,0.0,Knee injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,1.0
 207,Mingueza,CRY,DEF,4.2,a,100.0,,1.084,0.316,31.6,1.6,1.6,2.2
-208,Sarr,CRY,MID,6.1,i,0.0,Groin injury - Expected back 13 Dec,0.0,0.0,0.0,0.0,0.0,0.0
+208,Sarr,CRY,MID,6.1,i,0.0,Groin injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,0.0
 210,Wharton,CRY,MID,5.3,a,100.0,,3.163,0.994,85.6,3.2,3.2,3.0
 211,Yeremy,CRY,MID,5.5,a,100.0,,3.805,0.814,74.1,6.0,6.0,4.462
 212,Hughes,CRY,MID,4.2,a,,,0.327,0.013,5.5,0.2,0.2,0.0
@@ -252,7 +252,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 215,Devenny,CRY,MID,5.0,u,0.0,Has joined Stoke City permanently,0.0,0.0,0.0,0.0,0.0,0.0
 216,Esse,CRY,MID,5.0,u,0.0,Has joined Millwall on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0
 217,M.França,CRY,MID,4.9,u,0.0,Has joined Alverca on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0
-218,Doucouré,CRY,MID,4.7,a,,,0.272,0.0,4.4,0.0,0.0,0.0
+218,Doucouré,CRY,MID,4.7,d,75.0,Unspecified injury - 75% chance of playing,0.204,0.0,3.3,0.0,0.0,0.0
 219,J.Rak-Sakyi,CRY,MID,4.9,u,0.0,has joined  Kasimpasa on loan for the rest of the seaon.,0.0,0.0,0.0,0.0,0.0,0.0
 220,Cardines,CRY,DEF,4.5,u,0.0,Has joined Bristol City on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0
 221,Drakes-Thomas,CRY,MID,4.3,a,,,0.272,0.0,4.4,0.0,0.0,0.0
@@ -265,9 +265,9 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 577,Tomiyasu,CRY,DEF,4.3,a,100.0,,0.613,0.136,16.1,0.0,0.0,1.5
 588,Khalaili,CRY,DEF,4.9,a,100.0,,2.631,0.625,58.1,0.4,0.4,2.778
 595,Gozo,CRY,MID,4.8,a,,,0.338,0.011,5.3,0.2,0.2,0.0
-633,Ahanor,CRY,DEF,4.5,a,,,0.675,0.127,15.4,0.0,0.0,1.5
+633,Ahanor,CRY,DEF,4.5,i,0.0,Hamstring injury - Expected back 6 Jan,0.0,0.0,0.0,0.0,0.0,1.5
 643,Chilwell,CRY,DEF,4.3,a,100.0,,0.718,0.15,17.3,1.2,1.2,7.0
-644,Timber,CRY,MID,4.9,a,100.0,,1.913,0.457,43.7,1.6,1.6,3.714
+644,Timber,CRY,MID,4.9,i,0.0,Ankle injury - Expected back 2 Jan,0.0,0.0,0.0,0.0,1.6,3.714
 647,Osorio,CRY,MID,5.4,a,,,1.027,0.149,17.2,4.2,4.2,14.0
 21,Nørgaard,EVE,MID,4.8,i,0.0,Achilles injury - Unknown return date,0.0,0.0,0.0,0.0,0.2,0.0
 209,Johnson,EVE,MID,5.7,a,,,1.383,0.33,32.8,0.6,0.6,3.6
@@ -441,7 +441,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 353,Pecsi,LIV,GKP,4.0,u,0.0,Has joined TSV Hartberg on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0
 354,Jaros,LIV,GKP,4.0,i,0.0,Knee injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,0.0
 355,Davies,LIV,GKP,3.9,a,,,0.214,0.0,4.4,0.0,0.0,0.0
-356,Virgil,LIV,DEF,6.5,d,50.0,Knee injury - 50% chance of playing,2.09,0.467,40.9,1.3,2.6,4.0
+356,Virgil,LIV,DEF,6.5,d,25.0,Knee injury - 25% chance of playing,1.045,0.233,20.4,0.7,2.6,4.0
 357,Frimpong,LIV,DEF,5.1,a,100.0,,1.035,0.209,22.3,0.4,0.4,2.0
 358,Kerkez,LIV,DEF,5.2,a,,,3.361,0.878,78.2,3.6,3.6,3.308
 359,Gomez,LIV,DEF,4.9,a,100.0,,0.541,0.071,10.5,1.4,1.4,10.0
@@ -600,18 +600,18 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 487,Dominguez,NFO,MID,4.7,i,0.0,Muscular injury - Expected back 30 Dec,0.0,0.0,0.0,0.0,0.0,4.0
 488,I.Sangaré,NFO,MID,4.6,a,100.0,,0.763,0.108,13.7,0.4,0.4,9.0
 489,Yates,NFO,MID,4.3,a,100.0,,1.711,0.309,31.0,3.0,3.0,3.6
-490,Wood,NFO,FWD,5.6,a,,,0.649,0.06,9.6,1.0,1.0,0.0
-491,Igor Jesus,NFO,FWD,5.6,d,75.0,Illness - 75% chance of playing,1.371,0.267,26.3,1.7,2.2,4.6
+490,Wood,NFO,FWD,5.6,i,0.0,Hamstring injury - Expected back 5 Jan,0.0,0.0,0.0,0.0,1.0,0.0
+491,Igor Jesus,NFO,FWD,5.6,a,100.0,,1.828,0.356,35.0,2.2,2.2,4.6
 493,Kalimuendo,NFO,FWD,5.3,a,,,0.398,0.02,6.1,0.2,0.2,0.0
 558,Schlager,NFO,MID,4.9,a,100.0,,3.592,0.862,77.2,3.4,3.4,3.692
 581,Diomande,NFO,DEF,5.3,a,,,2.374,0.462,44.1,2.2,2.2,3.0
 590,Benda,NFO,GKP,4.5,a,,,0.214,0.0,4.4,0.0,0.0,0.0
 679,McDonnell,NFO,MID,4.5,a,,,0.281,0.0,4.4,0.0,0.0,0.0
-112,Van Hecke,TOT,DEF,5.3,d,75.0,Illness - 75% chance of playing,2.932,0.69,60.7,2.2,3.0,5.143
-147,Tosin,TOT,DEF,4.3,d,75.0,Calf injury - 75% chance of playing,0.5,0.087,10.8,0.0,0.0,1.5
+112,Van Hecke,TOT,DEF,5.3,a,100.0,,3.909,0.92,80.9,3.0,3.0,5.143
+147,Tosin,TOT,DEF,4.3,i,0.0,Calf injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,1.5
 401,Marmoush,TOT,FWD,7.0,a,100.0,,2.297,0.65,60.3,2.0,2.0,3.4
 403,Sávio,TOT,MID,6.4,i,0.0,Hamstring injury - Unknown return date,0.0,0.0,0.0,0.0,0.2,2.75
-455,Tonali,TOT,MID,5.2,d,75.0,Unspecified injury - 75% chance of playing,2.447,0.645,57.8,1.2,1.6,3.231
+455,Tonali,TOT,MID,5.2,a,100.0,,3.262,0.86,77.0,1.6,1.6,3.231
 494,Vicario,TOT,GKP,4.5,u,0.0,Has joined Juventus on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0
 495,Austin,TOT,GKP,4.0,a,,,0.214,0.0,4.4,0.0,0.0,0.0
 496,Kinsky,TOT,GKP,4.5,a,,,3.336,1.0,86.0,3.8,3.8,3.933
@@ -646,7 +646,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 527,Richarlison,TOT,FWD,5.9,u,0.0,not included in squad.,0.0,0.0,0.0,0.0,0.0,2.0
 528,Scarlett,TOT,FWD,4.5,u,0.0,Has joined Leyton Orient permanently,0.0,0.0,0.0,0.0,0.0,0.0
 578,Mudryk,TOT,MID,5.2,i,0.0,Ankle injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,0.0
-601,Williams-Barnett,TOT,MID,4.4,a,,,1.366,0.261,26.8,4.0,4.0,5.5
+601,Williams-Barnett,TOT,MID,4.4,i,0.0,Fatigue - Expected back 26 Dec,0.0,0.0,0.0,0.0,4.0,5.5
 671,Gunter,TOT,GKP,4.0,a,,,0.214,0.0,4.4,0.0,0.0,0.0
 501,Danso,SUN,DEF,5.0,a,100.0,,2.274,0.511,48.4,2.2,2.2,1.5
 529,Roefs,SUN,GKP,4.8,a,,,3.631,1.0,86.0,4.8,4.8,3.8
