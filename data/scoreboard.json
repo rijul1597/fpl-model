@@ -12,37 +12,38 @@
       12,
       13,
       14,
-      15
+      15,
+      16
     ],
-    "n60": 1226,
+    "n60": 1430,
     "pooled": {
       "app_model": {
-        "mae60": 2.4537,
-        "bias60": -0.8865,
-        "spearman60": 0.0857,
-        "top20_pts": 4.7333,
-        "captain_pts": 3.3333
+        "mae60": 2.4329,
+        "bias60": -0.8751,
+        "spearman60": 0.1012,
+        "top20_pts": 4.9,
+        "captain_pts": 4.7143
       },
       "fpl_ep_next": {
-        "mae60": 2.6959,
-        "bias60": -0.7607,
-        "spearman60": 0.0408,
-        "top20_pts": 3.9167,
-        "captain_pts": 4.6667
+        "mae60": 2.6657,
+        "bias60": -0.7631,
+        "spearman60": 0.0548,
+        "top20_pts": 3.9857,
+        "captain_pts": 6.5714
       },
       "form": {
-        "mae60": 2.6973,
-        "bias60": -0.7466,
-        "spearman60": 0.0411,
-        "top20_pts": 3.9333,
-        "captain_pts": 4.6667
+        "mae60": 2.6637,
+        "bias60": -0.7479,
+        "spearman60": 0.057,
+        "top20_pts": 4.0286,
+        "captain_pts": 4.8571
       },
       "pts_per_start": {
-        "mae60": 2.8485,
-        "bias60": 0.3464,
-        "spearman60": 0.1122,
-        "top20_pts": 1.7167,
-        "captain_pts": 1.1667
+        "mae60": 2.8211,
+        "bias60": 0.3651,
+        "spearman60": 0.124,
+        "top20_pts": 1.7929,
+        "captain_pts": 1.1429
       }
     },
     "per_gw": {
@@ -81,6 +82,12 @@
         "fpl_ep_next": 2.8422,
         "form": 2.8466,
         "pts_per_start": 2.972
+      },
+      "16": {
+        "app_model": 2.3081,
+        "fpl_ep_next": 2.4838,
+        "form": 2.4618,
+        "pts_per_start": 2.6564
       }
     }
   },

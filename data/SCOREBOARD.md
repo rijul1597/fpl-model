@@ -4,14 +4,14 @@ How each set of projections did against actual FPL points. **Avg miss** is the m
 
 ## Live: projections frozen before each deadline
 
-6 gameweek(s), 1226 player-gameweeks with 60+ minutes.
+7 gameweek(s), 1430 player-gameweeks with 60+ minutes.
 
 | Source | Avg miss, 60+ min players | Bias | Rank corr. | Avg pts of top-20 picks | Avg captain pts |
 |---|---|---|---|---|---|
-| FPL Planner model | 2.45 | -0.89 | 0.09 | 4.73 | 3.3 |
-| FPL's own projection (ep_next) | 2.70 | -0.76 | 0.04 | 3.92 | 4.7 |
-| Form (FPL's form figure) | 2.70 | -0.75 | 0.04 | 3.93 | 4.7 |
-| Season points per start | 2.85 | +0.35 | 0.11 | 1.72 | 1.2 |
+| FPL Planner model | 2.43 | -0.88 | 0.10 | 4.90 | 4.7 |
+| Form (FPL's form figure) | 2.66 | -0.75 | 0.06 | 4.03 | 4.9 |
+| FPL's own projection (ep_next) | 2.67 | -0.76 | 0.05 | 3.99 | 6.6 |
+| Season points per start | 2.82 | +0.37 | 0.12 | 1.79 | 1.1 |
 
 Avg miss by gameweek:
 
@@ -23,6 +23,7 @@ Avg miss by gameweek:
 | 13 | 2.20 | 2.54 | 2.54 | 2.73 |
 | 14 | 2.53 | 2.78 | 2.77 | 2.86 |
 | 15 | 2.65 | 2.84 | 2.85 | 2.97 |
+| 16 | 2.31 | 2.48 | 2.46 | 2.66 |
 
 ## Backtest: 2026-27, GW2–GW6
 
