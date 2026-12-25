@@ -25,7 +25,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 25,Gyökeres,ARS,FWD,6.9,a,,,1.228,0.168,18.8,1.0,1.0,8.0
 26,Havertz,ARS,FWD,7.5,a,100.0,,4.173,0.844,76.0,5.0,5.0,4.643
 27,G.Jesus,ARS,FWD,5.9,u,0.0,Has joined FC Barcelona permanently,0.0,0.0,0.0,0.0,0.0,0.0
-31,Konsa,ARS,DEF,4.6,a,100.0,,3.489,0.753,69.2,1.0,1.0,5.25
+31,Konsa,ARS,DEF,4.5,a,100.0,,3.489,0.753,69.2,1.0,1.0,5.25
 452,Bruno G.,ARS,MID,6.7,a,100.0,,3.133,0.613,57.1,3.6,3.6,4.8
 557,Tzolis,ARS,MID,6.0,a,100.0,,2.603,0.589,55.1,3.4,3.4,4.0
 29,M.Bizot,AVL,GKP,4.5,a,100.0,,0.421,0.062,9.8,0.0,0.0,1.0
@@ -342,7 +342,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 285,McNair,HUL,DEF,3.9,a,100.0,,0.278,0.009,5.2,0.4,0.4,0.0
 286,Belloumi,HUL,MID,5.0,a,100.0,,3.583,0.748,68.7,3.0,3.0,5.833
 287,Millar,HUL,MID,5.0,u,0.0,Has joined Birmingham on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0
-288,Dowell,HUL,MID,4.3,a,,,0.272,0.0,4.4,0.0,0.0,0.0
+288,Dowell,HUL,MID,4.2,a,,,0.272,0.0,4.4,0.0,0.0,0.0
 289,Crooks,HUL,MID,4.3,a,100.0,,2.077,0.588,55.0,2.6,2.6,2.2
 290,Slater,HUL,MID,4.5,a,,,3.024,0.986,85.1,4.6,4.6,3.125
 291,Matazo,HUL,MID,4.5,i,0.0,Knee injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,0.0
@@ -613,7 +613,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 147,Tosin,TOT,DEF,4.3,i,0.0,Calf injury - Expected back 6 Jan,0.0,0.0,0.0,0.0,0.0,1.5
 401,Marmoush,TOT,FWD,7.0,a,100.0,,2.32,0.614,57.2,2.0,2.0,3.5
 403,Sávio,TOT,MID,6.4,i,0.0,Hamstring injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,2.75
-455,Tonali,TOT,MID,5.2,a,100.0,,3.462,0.869,77.6,2.0,2.0,3.143
+455,Tonali,TOT,MID,5.1,a,100.0,,3.462,0.869,77.6,2.0,2.0,3.143
 494,Vicario,TOT,GKP,4.5,u,0.0,Has joined Juventus on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0
 495,Austin,TOT,GKP,4.0,a,,,0.213,0.0,4.4,0.0,0.0,0.0
 496,Kinsky,TOT,GKP,4.5,a,,,3.566,1.0,86.0,2.8,2.8,3.812
