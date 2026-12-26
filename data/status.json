@@ -1,13 +1,13 @@
 {
-  "next_gw": 17,
-  "deadline": "2026-12-26T11:00:00Z",
+  "next_gw": 18,
+  "deadline": "2026-12-29T18:00:00Z",
   "model_version": "cc2b106c871f",
   "solver_commit": "ec65f5e2b2be34441cb4b2a9efafea1ec0fe3b79",
   "log": [
-    "GW17 snapshot unchanged.",
-    "Planned team 7632746: GW17 Evanilson -> Calvert-Lewin; captain Haaland.",
-    "Planned team 895045: GW17 Raya -> Trafford; captain Haaland."
+    "GW18 deadline in 76.6h; snapshots start 36h before it.",
+    "Planned team 7632746: GW18 Raya -> Tzolakis; captain Haaland.",
+    "Planned team 895045: GW18 Raya, O'Shea -> Tzolakis, Silva; captain Haaland."
   ],
   "errors": [],
-  "last_change": "2026-12-26T08:17:14Z"
+  "last_change": "2026-12-26T13:23:16Z"
 }
