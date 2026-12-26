@@ -10,6 +10,7 @@ The modelling pipeline behind the [FPL Planner](https://fpl-gameweek-planner.lov
 It also keeps two files the app uses to show its working. Neither feeds the model or the solver:
 - [`data/results.json`](data/results.json): each player's frozen prediction beside their actual points and minutes, for every graded gameweek
 - [`data/teams.json`](data/teams.json): the eleven the model and FPL's own forecast would each have picked before every deadline, the official FPL Scout's eleven, and FPL's Team of the Week
+- [`data/teams-replay.json`](data/teams-replay.json): the same comparison for gameweeks 1 to 9, before predictions were being saved. The model's teams are a replay from FPL's match history (`python -m fplmodel.replay`), without the injuries known at the time
 - `data/plans/history/<team id>.json`: every distinct plan of the last 60 days, with the predictions, prices and injury news at the time
 
 ## What gets graded

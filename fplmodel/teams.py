@@ -60,7 +60,7 @@ def pick(snapshot: pd.DataFrame, source: str) -> dict:
             "captain": int(d["id"][int(np.argmax(x[n:]))])}
 
 
-def scout_pick(snapshot: pd.DataFrame, ids: list[int], captain: int, article: dict) -> dict:
+def scout_pick(snapshot: pd.DataFrame, ids: list[int], captain: int | None, article: dict) -> dict:
     """The Scout's eleven in the same shape as pick()."""
     d = snapshot.set_index("id")
     return {"xi": [[i, round(float(d.at[i, "app_model"]), 2), float(d.at[i, "price"])] for i in ids],

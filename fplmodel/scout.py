@@ -41,13 +41,16 @@ def articles(since: str, pages: int = 3) -> dict[int, dict]:
     return out
 
 
-def parse(body: str) -> tuple[list[tuple[str, str, float]], int]:
-    """The eleven as (name, club, price), and the captain's place in that list."""
+def parse(body: str, captain: str | None = None) -> tuple[list[tuple[str, str, float]], int]:
+    """The eleven as (name, club, price), and the captain's place in that list. Give the captain's name
+    only for an article that names him somewhere other than its introduction."""
     heads = [(m, PLAYER.match(_text(m[1]))) for m in re.finditer(r"<h\d[^>]*>(.*?)</h\d>", body, flags=re.S)]
     heads = [(m, p) for m, p in heads if p]
     players = [(p[1], p[2], float(p[3])) for _, p in heads]
     if len(players) != 11:
         raise ValueError(f"expected 11 players, found {len(players)}")
+    if captain:
+        return players, [p[0] for p in players].index(captain)
     intro = _text(body[: heads[0][0].start()])
     # A sentence ends at a full stop before a space, so prices like £15.8m stay whole.
     said = next((s for s in re.split(r"(?<=[.!?])\s+", intro)

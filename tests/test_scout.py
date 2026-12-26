@@ -45,6 +45,9 @@ for bad in ("Nobody is mentioned here.", "The captain is a surprise."):
         continue
     raise AssertionError("an unclear captain must be an error, not a guess")
 
+players, c = scout.parse(f"<p>Nobody is mentioned here.</p>{heads}", "Erling Haaland")
+assert players[c][0] == "Erling Haaland", "a captain named elsewhere in the article can be given"
+
 t = teams.scout_pick(snapshot, list(range(1, 12)), 10, {"id": 5, "date": "2026-11-05T10:00:00Z"})
 assert t["captain"] == 10 and len(t["xi"]) == 11 and t["xi"][0] == [1, 1.0, 4.5] and t["article"] == 5
 print("scout self-test passed")
