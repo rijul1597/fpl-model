@@ -7,6 +7,8 @@
 3. Grade: once FPL marks a frozen gameweek finished and checked, score each source against the
    actual points -> data/grades/gwNN.json and data/SCOREBOARD.md
 4. Plan: run the multi-week solver for the team in config.json -> data/plans/latest.{json,md}
+Alongside 3 and 4 it keeps two files for the app (see record.py): data/results.json and
+data/plans/history/<team id>.json.
 
 Usage: python -m fplmodel.pipeline [--no-solve]
 """
@@ -17,7 +19,7 @@ import json
 
 import pandas as pd
 
-from . import DATA, ROOT, appmodel, fpl, live, metrics, scoreboard, solve
+from . import DATA, ROOT, appmodel, fpl, live, metrics, record, scoreboard, solve
 
 CONFIG = ROOT / "config.json"
 
@@ -92,6 +94,9 @@ def run(now: dt.datetime | None = None, solve_plan: bool = True) -> dict:
     changed |= _write(DATA / "SCOREBOARD.md", scoreboard.render())
     changed |= _write(DATA / "scoreboard.json", json.dumps(scoreboard.render_json(), indent=2) + "\n")
 
+    # Predictions beside results, for every graded gameweek the file doesn't have yet
+    changed |= _record_results(errors)
+
     # 4. Transfer plan
     team_ids = list(dict.fromkeys(cfg.get("team_ids") or ([cfg["team_id"]] if cfg.get("team_id") else [])))
     plans_dir = DATA / "plans"
@@ -113,6 +118,12 @@ def run(now: dt.datetime | None = None, solve_plan: bool = True) -> dict:
         if i == 0:  # the first team also keeps the old latest.* paths
             _write(plans_dir / "latest.json", json.dumps(p, indent=2) + "\n")
             _write(plans_dir / "latest.md", solve.to_markdown(p))
+        try:
+            history = plans_dir / "history" / f"{team_id}.json"
+            doc = json.loads(history.read_text()) if history.exists() else None
+            _write(history, record.dumps_history(record.add_plan(doc, p, snap.set_index("id"))))
+        except Exception as e:  # the plan itself is already saved
+            errors.append(f"Recording team {team_id}'s plan history failed: {e!r}")
         changed = True
         first = p["weeks"][0]
         move = ", ".join(x["name"] for x in first["transfers_out"]) or "roll"
@@ -127,6 +138,23 @@ def run(now: dt.datetime | None = None, solve_plan: bool = True) -> dict:
         status["last_change"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
         _write(DATA / "status.json", json.dumps(status, indent=2) + "\n")
     return {"log": log, "errors": errors, "changed": changed}
+
+
+def _record_results(errors: list[str]) -> bool:
+    path = DATA / "results.json"
+    try:
+        doc = json.loads(path.read_text()) if path.exists() else None
+        for f in sorted((DATA / "grades").glob("gw*.json")):
+            g = int(f.stem[2:])
+            if doc and str(g) in doc["gameweeks"]:
+                continue
+            snapshot = pd.read_csv(DATA / "snapshots" / f"{f.stem}.csv")
+            frozen_at = json.loads(f.read_text())["frozen_at"]
+            doc = record.add_results(doc, g, frozen_at, snapshot, fpl.get(f"event/{g}/live/")["elements"])
+        return _write(path, record.dumps_results(doc)) if doc else False
+    except Exception as e:  # extra file: never stop the run for it
+        errors.append(f"Recording results failed: {e!r}")
+        return False
 
 
 def _grade(f, g: int) -> dict:

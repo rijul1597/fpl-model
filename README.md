@@ -7,6 +7,10 @@ The modelling pipeline behind the [FPL Planner](https://fpl-gameweek-planner.lov
 3. **Grades** each frozen gameweek once FPL has finished and checked it → [`data/SCOREBOARD.md`](data/SCOREBOARD.md)
 4. **Plans** transfers, captaincy and bench across 6 gameweeks with an open-source solver → [`data/plans/latest.md`](data/plans/latest.md)
 
+It also keeps two files the app uses to show its working. Neither feeds the model or the solver:
+- [`data/results.json`](data/results.json): each player's frozen prediction beside their actual points and minutes, for every graded gameweek
+- `data/plans/history/<team id>.json`: every distinct plan of the last 60 days, with the predictions, prices and injury news at the time
+
 ## What gets graded
 
 | Source | What it is |
