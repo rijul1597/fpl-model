@@ -19,7 +19,7 @@ import json
 
 import pandas as pd
 
-from . import DATA, ROOT, appmodel, fpl, live, metrics, record, scoreboard, solve, teams
+from . import DATA, ROOT, appmodel, fpl, live, metrics, record, scoreboard, scout, solve, teams
 
 CONFIG = ROOT / "config.json"
 
@@ -169,11 +169,39 @@ def _record_teams(errors: list[str]) -> bool:
             if "best" in doc["gameweeks"].get(str(g), {}):
                 continue
             graded = (DATA / "grades" / f"{f.stem}.json").exists()
-            doc["gameweeks"][str(g)] = teams.gameweek(pd.read_csv(f), fpl.get(f"dream-team/{g}/") if graded else None)
+            old = doc["gameweeks"].get(str(g), {})
+            doc["gameweeks"][str(g)] = teams.gameweek(
+                pd.read_csv(f), fpl.get(f"dream-team/{g}/") if graded else None, old.get("scout"))
+        _add_scout(doc["gameweeks"], errors)
         return _write(path, teams.dumps(doc))
     except Exception as e:  # extra file: never stop the run for it
         errors.append(f"Recording weekly teams failed: {e!r}")
         return False
+
+
+def _add_scout(weeks: dict, errors: list[str]) -> None:
+    """Add the FPL Scout's team to any week that doesn't have one yet."""
+    missing = [g for g in weeks if "scout" not in weeks[g]]
+    if not missing:
+        return
+    try:
+        bootstrap = fpl.get("bootstrap-static/")
+        found = scout.articles(since=bootstrap["events"][0]["deadline_time"][:4] + "-07")
+    except Exception as e:
+        errors.append(f"Reading the FPL Scout's teams failed: {e!r}")
+        return
+    deadlines = {str(e["id"]): e["deadline_time"] for e in bootstrap["events"]}
+    for g in missing:
+        a = found.get(int(g))
+        if not a or a["date"] >= deadlines[g]:  # not out yet, or too late to be a prediction
+            continue
+        try:
+            snapshot = pd.read_csv(DATA / "snapshots" / f"gw{int(g):02d}.csv")
+            players, captain = scout.parse(a["body"])
+            ids = scout.match(players, snapshot, bootstrap)
+            weeks[g]["scout"] = teams.scout_pick(snapshot, ids, ids[captain], a)
+        except Exception as e:
+            errors.append(f"Reading the FPL Scout's team for gameweek {g} failed: {e!r}")
 
 
 def _grade(f, g: int) -> dict:

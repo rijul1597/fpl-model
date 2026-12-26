@@ -3,6 +3,8 @@
 data/teams.json, per gameweek:
   model, fpl   the eleven with the highest total prediction by the app's model and by FPL's own
                forecast (ep_next), from the same snapshot frozen before the deadline
+  scout        the official FPL Scout's eleven for the week, from the article premierleague.com
+               publishes a day or two before the deadline, with this model's predictions for them
   best         FPL's official Team of the Week, chosen after the matches (graded weeks only)
 
 Both forecasts follow the same rules: one goalkeeper, a legal formation, at most three players from
@@ -58,8 +60,17 @@ def pick(snapshot: pd.DataFrame, source: str) -> dict:
             "captain": int(d["id"][int(np.argmax(x[n:]))])}
 
 
-def gameweek(snapshot: pd.DataFrame, dream: dict | None = None) -> dict:
+def scout_pick(snapshot: pd.DataFrame, ids: list[int], captain: int, article: dict) -> dict:
+    """The Scout's eleven in the same shape as pick()."""
+    d = snapshot.set_index("id")
+    return {"xi": [[i, round(float(d.at[i, "app_model"]), 2), float(d.at[i, "price"])] for i in ids],
+            "captain": captain, "article": article["id"], "published": article["date"]}
+
+
+def gameweek(snapshot: pd.DataFrame, dream: dict | None = None, scout: dict | None = None) -> dict:
     out = {name: pick(snapshot, source) for name, source in SOURCES.items()}
+    if scout:
+        out["scout"] = scout
     if dream:
         out["best"] = [[p["element"], p["points"]] for p in sorted(dream["team"], key=lambda p: p["position"])]
     return out
