@@ -53,6 +53,7 @@ jobs:
         run: |
           python tests/test_metrics.py
           python tests/test_record.py
+          python tests/test_teams.py
 
       - name: Run the pipeline
         run: python -m fplmodel.pipeline | tee -a "$GITHUB_STEP_SUMMARY"

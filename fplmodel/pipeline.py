@@ -7,8 +7,8 @@
 3. Grade: once FPL marks a frozen gameweek finished and checked, score each source against the
    actual points -> data/grades/gwNN.json and data/SCOREBOARD.md
 4. Plan: run the multi-week solver for the team in config.json -> data/plans/latest.{json,md}
-Alongside 3 and 4 it keeps two files for the app (see record.py): data/results.json and
-data/plans/history/<team id>.json.
+Alongside 3 and 4 it keeps three files for the app (see record.py and teams.py): data/results.json,
+data/teams.json and data/plans/history/<team id>.json.
 
 Usage: python -m fplmodel.pipeline [--no-solve]
 """
@@ -19,7 +19,7 @@ import json
 
 import pandas as pd
 
-from . import DATA, ROOT, appmodel, fpl, live, metrics, record, scoreboard, solve
+from . import DATA, ROOT, appmodel, fpl, live, metrics, record, scoreboard, solve, teams
 
 CONFIG = ROOT / "config.json"
 
@@ -96,6 +96,7 @@ def run(now: dt.datetime | None = None, solve_plan: bool = True) -> dict:
 
     # Predictions beside results, for every graded gameweek the file doesn't have yet
     changed |= _record_results(errors)
+    changed |= _record_teams(errors)
 
     # 4. Transfer plan
     team_ids = list(dict.fromkeys(cfg.get("team_ids") or ([cfg["team_id"]] if cfg.get("team_id") else [])))
@@ -154,6 +155,24 @@ def _record_results(errors: list[str]) -> bool:
         return _write(path, record.dumps_results(doc)) if doc else False
     except Exception as e:  # extra file: never stop the run for it
         errors.append(f"Recording results failed: {e!r}")
+        return False
+
+
+def _record_teams(errors: list[str]) -> bool:
+    """The eleven each forecast would pick. A graded week is final; one still to be graded is redone,
+    because its snapshot can change until the deadline."""
+    path = DATA / "teams.json"
+    try:
+        doc = json.loads(path.read_text()) if path.exists() else {"format": 1, "gameweeks": {}}
+        for f in sorted((DATA / "snapshots").glob("gw*.csv")):
+            g = int(f.stem[2:])
+            if "best" in doc["gameweeks"].get(str(g), {}):
+                continue
+            graded = (DATA / "grades" / f"{f.stem}.json").exists()
+            doc["gameweeks"][str(g)] = teams.gameweek(pd.read_csv(f), fpl.get(f"dream-team/{g}/") if graded else None)
+        return _write(path, teams.dumps(doc))
+    except Exception as e:  # extra file: never stop the run for it
+        errors.append(f"Recording weekly teams failed: {e!r}")
         return False
 
 
