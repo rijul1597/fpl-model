@@ -1,6 +1,7 @@
 """Offline end-to-end check of the pipeline using the public vaastav dataset instead of the live API.
 
   1. Pre-GW6 state rebuilt from the dataset: run the pipeline inside the freeze window -> GW6 snapshot.
+     Then the same again with a news check that halves the top pick's chance of playing.
   2. Post-GW6 state (the dataset's real players_raw snapshot) plus GW6 results as event/6/live:
      run again -> GW6 graded, scoreboard written.
   3. Solve a transfer plan for a fixed 15-man squad on the post-GW6 state.
@@ -56,11 +57,27 @@ for t, row in zip(b6["teams"], season.teams.itertuples()):
     t["code"] = int(row.code)
 save("api_pre6", "bootstrap-static/", b6)
 save("api_pre6", "fixtures/", fx6)
+for g in range(1, 6):  # results so far, for recent minutes
+    w = season.gws[season.gws["round"] == g].groupby("element")[["starts", "minutes", "total_points"]].sum()
+    for folder in ("api_pre6", "api_post6"):
+        save(folder, f"event/{g}/live/", {"elements": [
+            {"id": int(i), "stats": {"starts": int(r.starts), "minutes": int(r.minutes), "total_points": int(r.total_points)}}
+            for i, r in w.iterrows()]})
 deadline6 = pipeline._parse(next(e for e in b6["events"] if e["id"] == 6)["deadline_time"])
 os.environ["FPL_LOCAL_DIR"] = str(work / "api_pre6")
 fpl._cache.clear()
 r1 = pipeline.run(now=deadline6 - dt.timedelta(hours=5), solve_plan=False)
-print("run 1:", r1["log"])
+print("run 1:", r1["log"], r1["errors"])
+assert json.loads((work / "data" / "recent.json").read_text())["through_gw"] == 5
+
+# 1b. A news check rules out the top pick: the frozen prediction halves, and without news it doesn't
+snap = pd.read_csv(work / "data" / "snapshots" / "gw06.csv").sort_values("app_model", ascending=False).iloc[0]
+(work / "data" / "news.json").write_text(json.dumps({"format": 1, "gw": 6, "checked_at": "2026-01-01T00:00:00Z", "players": {
+    str(snap["id"]): {"chance": 50, "fpl_chance": None, "reason": "Test", "source": "Test", "url": "https://x.example", "published": "2026-01-01"}}}))
+r1 = pipeline.run(now=deadline6 - dt.timedelta(hours=4), solve_plan=False)
+print("run 1b:", r1["log"], r1["errors"])
+again = pd.read_csv(work / "data" / "snapshots" / "gw06.csv").set_index("id").loc[snap["id"]]
+assert abs(again["app_model"] - snap["app_model"] / 2) < 0.01 and again["app_model_no_news"] == snap["app_model"]
 assert (work / "data" / "snapshots" / "gw06.csv").exists()
 
 # 2. Post-GW6 state from the real players_raw snapshot, with GW6 results available
@@ -84,8 +101,9 @@ deadline7 = pipeline._parse(next(e for e in events if e["id"] == 7)["deadline_ti
 os.environ["FPL_LOCAL_DIR"] = str(work / "api_post6")
 fpl._cache.clear()
 r2 = pipeline.run(now=deadline7 - dt.timedelta(hours=60), solve_plan=False)
-print("run 2:", r2["log"])
+print("run 2:", r2["log"], r2["errors"])
 grade = json.loads((work / "data" / "grades" / "gw06.json").read_text())
+print("did the news help:", grade["news"])
 print("GW6 avg miss (60+):", {s: v["mae60"] for s, v in grade["sources"].items()})
 
 # 3. Solver on the post-GW6 state for a fixed squad (team 895045's GW8 squad, by name)

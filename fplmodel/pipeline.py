@@ -1,6 +1,7 @@
 """One pipeline run (the scheduled GitHub Action calls this every hour).
 
-1. Projections: run the app's model on live FPL data -> data/projections/latest.csv
+1. Projections: run the app's model on live FPL data, recent minutes and the news check
+   -> data/projections/latest.csv, data/projections/next.csv, data/recent.json, data/next.json
 2. Freeze: inside the window before a deadline, save every source's projection for that gameweek
    -> data/snapshots/gwNN.csv (+ .json). Each run overwrites it until the deadline passes, so the
    graded snapshot is the last one made before the deadline.
@@ -19,7 +20,7 @@ import json
 
 import pandas as pd
 
-from . import DATA, ROOT, appmodel, fpl, live, metrics, record, scoreboard, scout, solve, teams
+from . import DATA, ROOT, appmodel, fpl, live, metrics, news, recent, record, scoreboard, scout, solve, teams
 
 CONFIG = ROOT / "config.json"
 
@@ -51,7 +52,17 @@ def run(now: dt.datetime | None = None, solve_plan: bool = True) -> dict:
     hours_left = (deadline - now).total_seconds() / 3600
 
     # 1. Projections for the app and the solver
-    next_gw, gws, snap, solver_csv = live.build(bootstrap, fixtures, cfg["horizon_projection"])
+    lately, fresh = _recent(fixtures, errors)
+    changed |= fresh
+    found = news.load()
+    next_gw, gws, snap, solver_csv = live.build(bootstrap, fixtures, cfg["horizon_projection"], lately, found)
+    if found and found["gw"] == gw:
+        used = int(snap["news_chance"].notna().sum())
+        log.append(f"News checked {found['checked_at']}: {used} of {len(found['players'])} changes in use.")
+    else:
+        found = None
+    changed |= _write(DATA / "next.json", json.dumps(_coming(bootstrap, fixtures, gw), indent=1) + "\n")
+    changed |= _write(DATA / "projections" / "next.csv", snap.to_csv(index=False))
     changed |= _write(DATA / "projections" / "latest.csv", solver_csv.to_csv(index=False))
 
     # 2. Freeze inside the window before the deadline
@@ -104,7 +115,10 @@ def run(now: dt.datetime | None = None, solve_plan: bool = True) -> dict:
     for i, team_id in enumerate(team_ids if solve_plan else []):
         plan_file = plans_dir / f"{team_id}.json"
         old = json.loads(plan_file.read_text()) if plan_file.exists() else None
+        basis = {"model_version": appmodel.model_version(), "news": found["checked_at"] if found else None}
         stale = (old is None or old.get("format") != solve.PLAN_FORMAT or old.get("next_gw") != gw
+                 or {k: v for k, v in old.get("basis", {}).items() if k != "chances"} != basis
+                 or old["basis"]["chances"] != _chances(old, snap)
                  or (now - _parse(old["solved_at"])).total_seconds() > cfg["solve_every_hours"] * 3600)
         if not stale:
             continue
@@ -114,6 +128,7 @@ def run(now: dt.datetime | None = None, solve_plan: bool = True) -> dict:
         except Exception as e:  # keep the previous plan rather than failing the whole run
             errors.append(f"Planning team {team_id} failed: {e!r}")
             continue
+        p["basis"] = {**basis, "chances": _chances(p, snap)}
         _write(plan_file, json.dumps(p, indent=2) + "\n")
         _write(plans_dir / f"{team_id}.md", solve.to_markdown(p))
         if i == 0:  # the first team also keeps the old latest.* paths
@@ -134,11 +149,51 @@ def run(now: dt.datetime | None = None, solve_plan: bool = True) -> dict:
         changed |= _write(plans_dir / "index.json", json.dumps({"team_ids": team_ids}) + "\n")
 
     status = {"next_gw": gw, "deadline": nxt["deadline_time"], "model_version": appmodel.model_version(),
-              "solver_commit": solve.SOLVER_COMMIT, "log": log, "errors": errors}
+              "solver_commit": solve.SOLVER_COMMIT, "news": found["checked_at"] if found else None,
+              "log": log, "errors": errors}
     if changed or errors:
         status["last_change"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
         _write(DATA / "status.json", json.dumps(status, indent=2) + "\n")
     return {"log": log, "errors": errors, "changed": changed}
+
+
+def _recent(fixtures: list, errors: list[str]) -> tuple[dict | None, bool]:
+    """Recent minutes, and whether they changed. The model falls back to season minutes without them."""
+    path, summary = DATA / "minutes.json", DATA / "recent.json"
+    try:
+        store = json.loads(path.read_text()) if path.exists() else None
+        store = recent.update(store, fixtures, lambda g: fpl.get(f"event/{g}/live/")["elements"])
+        doc = recent.summarise(store)
+        if doc is None:
+            return None, False
+        fresh = _write(path, recent.dumps(store))
+        return doc, _write(summary, recent.dumps(doc)) or fresh
+    except Exception as e:
+        errors.append(f"Updating recent minutes failed: {e!r}")
+        return (json.loads(summary.read_text()) if summary.exists() else None), False
+
+
+def _coming(bootstrap: dict, fixtures: list, gw: int) -> dict:
+    """The next deadlines, and each club's last match, for the news check."""
+    short = {t["id"]: t["short_name"] for t in bootstrap["teams"]}
+    last: dict[str, str] = {}
+    for f in fixtures:
+        if f.get("kickoff_time") and (f["finished"] or f.get("finished_provisional")):
+            for side in ("team_h", "team_a"):
+                last[short[f[side]]] = max(last.get(short[f[side]], ""), f["kickoff_time"])
+    deadlines = {e["id"]: e["deadline_time"] for e in bootstrap["events"]}
+    return {"next_gw": gw, "deadline": deadlines[gw],
+            "upcoming": [{"gw": g, "deadline": deadlines[g]} for g in range(gw, gw + 5) if g in deadlines],
+            "last_match": dict(sorted(last.items()))}
+
+
+def _chances(plan: dict, snap: pd.DataFrame) -> dict[str, float]:
+    """Each player's chance of playing when this plan was made. If one changes, the plan is redone."""
+    first = plan["weeks"][0]
+    now = snap.set_index("id")
+    chance = now["news_chance"].fillna(pd.to_numeric(now["chance"], errors="coerce")).fillna(100.0)
+    ids = {p["id"] for k in ("lineup", "bench", "transfers_out") for p in first[k]}
+    return {str(i): float(chance.get(i, 0.0)) for i in sorted(ids)}
 
 
 def _record_results(errors: list[str]) -> bool:
@@ -211,7 +266,9 @@ def _grade(f, g: int) -> dict:
     frame = pd.read_csv(f).merge(actual, on="id", how="inner")
     result = metrics.grade(frame, live.SOURCES)
     manifest = json.loads((DATA / "snapshots" / f"{f.stem}.json").read_text())
-    return {"gw": g, "frozen_at": manifest["frozen_at"], "model_version": manifest["model_version"], **result}
+    out = {"gw": g, "frozen_at": manifest["frozen_at"], "model_version": manifest["model_version"], **result}
+    helped = news.compare(frame, teams.pick)
+    return {**out, "news": helped} if helped else out
 
 
 def main():

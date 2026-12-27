@@ -7,6 +7,8 @@ The modelling pipeline behind the [FPL Planner](https://fpl-gameweek-planner.lov
 3. **Grades** each frozen gameweek once FPL has finished and checked it → [`data/SCOREBOARD.md`](data/SCOREBOARD.md)
 4. **Plans** transfers, captaincy and bench across 6 gameweeks with an open-source solver → [`data/plans/latest.md`](data/plans/latest.md)
 
+Before each deadline a **news check** publishes `data/news.json`, which changes players' chances of playing and starts a pipeline run straight away. See [NEWS_CHECK.md](NEWS_CHECK.md).
+
 It also keeps two files the app uses to show its working. Neither feeds the model or the solver:
 - [`data/results.json`](data/results.json): each player's frozen prediction beside their actual points and minutes, for every graded gameweek
 - [`data/teams.json`](data/teams.json): the eleven the model and FPL's own forecast would each have picked before every deadline, the official FPL Scout's eleven, and FPL's Team of the Week
@@ -17,7 +19,7 @@ It also keeps two files the app uses to show its working. Neither feeds the mode
 
 | Source | What it is |
 |---|---|
-| `app_model` | The FPL Planner model: xG/xA per 90 shrunk toward position averages, minutes from start rate and injury news, opponent ratings from season xG, Poisson clean sheets, saves and goals conceded. [`appmodel/model.ts`](appmodel/model.ts) is a verbatim copy of the app's `src/lib/model.ts` and runs here through Node. |
+| `app_model` | The FPL Planner model: xG/xA per 90 shrunk toward the usual rates for a player's position and price, minutes from recent starts, injury flags and the news check, opponent ratings from season xG that start from last season's, Poisson clean sheets, saves and goals conceded. [`appmodel/model.ts`](appmodel/model.ts) is a verbatim copy of the app's `src/lib/model.ts` and runs here through Node. |
 | `fpl_ep_next` | FPL's own expected points for the next gameweek |
 | `form` | FPL's form figure (points per match, roughly the last 30 days) |
 | `pts_per_start` | Season points divided by starts |
@@ -31,6 +33,8 @@ Metrics, per source:
 ### Backtest
 
 `python -m fplmodel.backtest <season dir>` rebuilds each past deadline of the season from the public [vaastav dataset](https://github.com/vaastav/Fantasy-Premier-League) and grades the app model against the two naive baselines.
+
+The model changed after gameweek 17, on 27 December 2026: price-based priors, recent minutes and last season's club ratings. Over 2023/24 to 2026/27 (120 gameweeks, best eleven with captain, players who didn't play left out) that took the average from 64.5 to 69.1 points a week, most of it in the first few gameweeks, and none of it in 2025/26. On gameweeks 11 to 17 of 2026/27, which weren't used to build it, it scored 416 against the old model's 408. Live grades up to gameweek 17 and the saved backtest are the old model's. `PRICE_PRIOR` and `CLUB_PRIOR` in `appmodel/model.ts` need refitting before each season.
 
 Two caveats:
 - **No injury flags:** the flags in force at each deadline aren't in the dataset, so every player counts as fit. The 60+ minute filter keeps that from skewing the error metric.
@@ -62,5 +66,6 @@ If the official API refuses a request, the client falls back to the FPL Planner 
 ## Next
 
 - Calibrate the projections. They're compressed: about a point low on players who play, with too little gap between premium attackers and defenders.
-- A minutes model (gradient boosting), then an LLM news agent feeding it, each kept only if it beats the graded baselines.
+- Keep the news check only if its graded record shows it helps (the `news` block in `data/grades/`).
+- A minutes model (gradient boosting), kept only if it beats the graded baselines.
 - Blend in betting odds for team goals, and weight the sources by their graded record.

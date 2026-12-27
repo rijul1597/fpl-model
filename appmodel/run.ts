@@ -2,13 +2,14 @@
 // Lovable app's src/lib/model.ts) and prints per-player projections as JSON.
 //
 // Usage: node --experimental-strip-types appmodel/run.ts <input.json>
-// input.json = { "bootstrap": <bootstrap-static>, "fixtures": <fixtures>, "horizon": 8 }
+// input.json = { "bootstrap": <bootstrap-static>, "fixtures": <fixtures>, "horizon": 8,
+//                "recent": <data/recent.json, optional>, "news": <data/news.json, optional> }
 import { readFileSync } from "node:fs";
-import { buildModel } from "./model.ts";
+import { buildModel, withPipeline } from "./model.ts";
 
 const input = JSON.parse(readFileSync(process.argv[2], "utf8"));
 const horizon: number = input.horizon ?? 8;
-const m = buildModel(input.bootstrap, input.fixtures);
+const m = buildModel(withPipeline(input.bootstrap, input.recent, input.news), input.fixtures);
 const gws = m.horizonGws(horizon);
 
 const players = input.bootstrap.elements.map((el: { id: number }) => {
@@ -22,5 +23,7 @@ const players = input.bootstrap.elements.map((el: { id: number }) => {
   }
   return { id: el.id, byGw };
 });
+// Which news entries the model used: FPL may have changed a player's flag since the check.
+const news = [...m.elements.values()].filter((e) => e.news_check).map((e) => e.id);
 
-process.stdout.write(JSON.stringify({ nextGw: m.nextGw, gws, players }));
+process.stdout.write(JSON.stringify({ nextGw: m.nextGw, gws, players, news }));

@@ -13,7 +13,14 @@
  * Team ratings come from this season's data, because FPL's strength_* fields are zero in the live API:
  *   attack  = club xG per match ÷ league average
  *   defence = club xG conceded per match ÷ league average (above 1 = leakier than average)
- * Both are shrunk toward 1 by TEAM_PRIOR_MATCHES. Actual goals stand in for a club with no xG data.
+ * Both are shrunk toward CLUB_PRIOR (last season's ratings) by TEAM_PRIOR_MATCHES. Actual goals stand in
+ * for a club with no xG data.
+ *
+ * Player rates (xG, xA and bonus per 90) are shrunk toward what players of that position and price
+ * usually produce (PRICE_PRIOR). Expected minutes lean on recent gameweeks when `recent` is supplied.
+ *
+ * withPipeline() adds what the fpl-model pipeline publishes: recent minutes, and the pre-deadline news
+ * check. News only ever changes a player's chance of playing in the next gameweek, never his points.
  */
 
 // ===================== Tunable constants =====================
@@ -28,8 +35,9 @@ export const MODEL = {
   SUB_MINUTES: 22, // expected minutes on a cameo
   START_WEIGHT: 0.6, // weight of start-rate vs minutes-share in P(60+)
   EARLY_SEASON_P60: 0.6, // used before any gameweek has finished
-  RATE_SHRINK_MINUTES: 270, // prior weight for position-average per-90 rates
-  POSITION_PRIOR_MINUTES: 450,
+  NEWS_STARTER_P60: 0.85, // least P(60+) for a player the news check found is set to start
+  RECENT_MAX_AGE: 3, // ignore recent minutes that stop more than this many gameweeks ago
+  RATE_SHRINK_MINUTES: 900, // prior weight for the per-90 rates expected at a player's price
   SAVES_PER_POINT: 3, // the saves score is awarded per this many saves
   DC_THRESHOLD: { GKP: Infinity, DEF: 10, MID: 12, FWD: 12 } as Record<string, number>,
   DC_MAX_P: 0.85,
@@ -43,6 +51,42 @@ export const MODEL = {
     goals_conceded: { GKP: -1, DEF: -1, MID: 0, FWD: 0 },
     saves: 1,
   } as Record<string, number | Record<string, number>>,
+};
+
+// ===================== Priors, refitted once a season =====================
+type Rates = { xg: number[]; xa: number[]; bonus: number[] };
+/**
+ * Per-90 rates by position and price: a + b × (price − 5) + c × max(price − 7, 0), price in £m.
+ * Fitted on 2025/26 opening prices and rates (900+ minutes).
+ */
+export const PRICE_PRIOR: Record<string, Rates> = {
+  GKP: { xg: [0.0002, 0, 0], xa: [0.0019, 0, 0], bonus: [0.2243, 0, 0] },
+  DEF: { xg: [0.0609, 0.0122, 0.0], xa: [0.0616, 0.0123, 0.0], bonus: [0.2417, 0.0996, 0.0] },
+  MID: { xg: [0.0894, 0.0726, -0.0449], xa: [0.0981, 0.0337, -0.0195], bonus: [0.2343, 0.1028, -0.0586] },
+  FWD: { xg: [0.3759, -0.0001, 0.0553], xa: [0.0587, -0.0021, 0.0079], bonus: [0.4975, 0.0122, 0.113] },
+};
+/** [attack, defence] each club starts from: 70% of its 2025/26 rating, 30% league average. */
+export const CLUB_PRIOR: Record<string, [number, number]> = {
+  ARS: [1.175, 0.687],
+  AVL: [0.955, 1.01],
+  BOU: [1.11, 1.044],
+  BRE: [1.094, 1.015],
+  BHA: [1.058, 0.95],
+  CHE: [1.179, 0.993],
+  COV: [0.86, 1.14],
+  CRY: [1.061, 0.998],
+  EVE: [0.909, 1.041],
+  FUL: [0.937, 0.995],
+  HUL: [0.86, 1.14],
+  IPS: [0.86, 1.14],
+  LEE: [1.011, 1.023],
+  LIV: [1.094, 0.932],
+  MCI: [1.241, 0.886],
+  MUN: [1.151, 0.94],
+  NEW: [1.058, 0.982],
+  NFO: [0.906, 1.037],
+  TOT: [0.843, 0.98],
+  SUN: [0.804, 1.014],
 };
 
 // ===================== Types =====================
@@ -69,7 +113,26 @@ export type Element = {
   expected_goals_per_90?: number | string;
   expected_assists_per_90?: number | string;
   defensive_contribution_per_90?: number | string | null;
+  /** Starts, minutes and games so far, each gameweek counting half as much as one 6 weeks later. */
+  recent?: { starts: number; minutes: number; games: number } | null;
+  /** What the pre-deadline news check found, for the next gameweek only. */
+  news_check?: NewsEntry | null;
 };
+/** One player in the news check. `chance` replaces FPL's own percentage flag. */
+export type NewsEntry = {
+  chance: number;
+  /** A source says he is set to start, so his usual minutes don't hold him back. */
+  starter?: boolean;
+  /** FPL's flag when the check was made. If FPL has changed it since, FPL's newer flag wins. */
+  fpl_chance: number | null;
+  reason: string;
+  source: string;
+  url: string;
+  published: string;
+};
+export type News = { gw: number; checked_at: string; players: Record<string, NewsEntry> };
+/** Weighted starts and minutes per player id, over `games` weighted gameweeks. */
+export type Recent = { through_gw: number; games: number; players: Record<string, [number, number]> };
 export type Team = {
   id: number;
   name: string;
@@ -208,14 +271,46 @@ export function teamRatings(b: Bootstrap, fixtures: Fixture[]): Map<number, Team
   const leagueScored = matches > 0 ? rows.reduce((a, r) => a + r.scored, 0) / matches : 0;
   const leagueConceded = matches > 0 ? rows.reduce((a, r) => a + r.conceded, 0) / matches : 0;
   const k = MODEL.TEAM_PRIOR_MATCHES;
-  // (played × own ratio + k × 1) / (played + k), where own ratio = per-match rate ÷ league rate.
-  const rate = (total: number, played: number, league: number) => (league > 0 && played > 0 ? (total / league + k) / (played + k) : 1);
+  // (played × own ratio + k × prior) / (played + k), where own ratio = per-match rate ÷ league rate.
+  const rate = (total: number, played: number, league: number, prior: number) =>
+    league > 0 && played > 0 ? (total / league + k * prior) / (played + k) : prior;
+  const shortName = new Map(b.teams.map((t) => [t.id, t.short_name]));
+  const prior = (id: number) => CLUB_PRIOR[shortName.get(id) ?? ""] ?? [1, 1];
   return new Map(
     rows.map((r) => [
       r.id,
-      { attack: rate(r.scored, r.played, leagueScored), defence: rate(r.conceded, r.played, leagueConceded), played: r.played },
+      {
+        attack: rate(r.scored, r.played, leagueScored, prior(r.id)[0]),
+        defence: rate(r.conceded, r.played, leagueConceded, prior(r.id)[1]),
+        played: r.played,
+      },
     ]),
   );
+}
+
+/** The bootstrap with the pipeline's recent minutes and news check added. Either can be missing. */
+export function withPipeline(b: Bootstrap, recent?: Recent | null, news?: News | null): Bootstrap {
+  const nextGw = b.events.find((e) => e.is_next)?.id;
+  if (nextGw == null) return b;
+  const age = recent ? nextGw - 1 - recent.through_gw : Infinity;
+  const minutes = recent && recent.games > 0 && age >= 0 && age <= MODEL.RECENT_MAX_AGE ? recent : null;
+  const checked = news?.gw === nextGw ? news.players : {};
+  return {
+    ...b,
+    elements: b.elements.map((e) => {
+      const [starts, mins] = minutes?.players[e.id] ?? [0, 0];
+      const flag = e.chance_of_playing_next_round ?? 100;
+      const found = checked[e.id];
+      // FPL's 0% is always right, and a flag FPL changed after the check is newer than the check.
+      const use = found && flag > 0 && e.status !== "u" && (found.fpl_chance ?? 100) === flag;
+      return {
+        ...e,
+        recent: minutes ? { starts, minutes: mins, games: minutes.games } : (e.recent ?? null),
+        news_check: use ? found : null,
+        chance_of_playing_next_round: use ? found.chance : e.chance_of_playing_next_round,
+      };
+    }),
+  };
 }
 
 export type Model = ReturnType<typeof buildModel>;
@@ -233,16 +328,12 @@ export function buildModel(b: Bootstrap, fixtures: Fixture[]) {
     return num(v[pos]);
   };
   const hasDcScoring = "defensive_contribution" in scoring;
-  const positionMeans = new Map<number, { xg: number; xa: number; bonus: number }>();
-  for (const position of b.element_types) {
-    const regulars = b.elements.filter((e) => e.element_type === position.id && e.minutes >= MODEL.POSITION_PRIOR_MINUTES);
-    const n = regulars.length || 1;
-    positionMeans.set(position.id, {
-      xg: regulars.reduce((a, e) => a + num(e.expected_goals_per_90), 0) / n,
-      xa: regulars.reduce((a, e) => a + num(e.expected_assists_per_90), 0) / n,
-      bonus: regulars.reduce((a, e) => a + e.bonus * 90 / e.minutes, 0) / n,
-    });
-  }
+  /** What a player of this position and price usually produces per 90 minutes. */
+  const priceRate = (pos: string, price: number, stat: keyof Rates) => {
+    const [a = 0, slope = 0, premium = 0] = PRICE_PRIOR[pos]?.[stat] ?? [];
+    const p = clamp(price, 4, 16);
+    return Math.max(0, a + slope * (p - 5) + premium * Math.max(p - 7, 0));
+  };
 
   const ratings = teamRatings(b, fixtures);
   const neutral: TeamRating = { attack: 1, defence: 1, played: 0 };
@@ -281,11 +372,16 @@ export function buildModel(b: Bootstrap, fixtures: Fixture[]) {
     let base: number;
     if (finishedCount === 0) base = MODEL.EARLY_SEASON_P60;
     else {
-      const share = clamp(el.minutes / (finishedCount * 90), 0, 1);
-      const startRate = clamp(num(el.starts ?? el.minutes / 90) / finishedCount, 0, 1);
+      const seen =
+        el.recent && el.recent.games > 0
+          ? el.recent
+          : { starts: num(el.starts ?? el.minutes / 90), minutes: el.minutes, games: finishedCount };
+      const share = clamp(seen.minutes / (seen.games * 90), 0, 1);
+      const startRate = clamp(seen.starts / seen.games, 0, 1);
       base = MODEL.START_WEIGHT * startRate + (1 - MODEL.START_WEIGHT) * share;
     }
     let cf = 1;
+    if (gw === nextGw && el.news_check?.starter) base = Math.max(base, MODEL.NEWS_STARTER_P60);
     if (gw === nextGw) cf = el.chance_of_playing_next_round != null ? clamp(el.chance_of_playing_next_round / 100, 0, 1) : 1;
     else {
       const nextDeadline = b.events.find((e) => e.id === nextGw)?.deadline_time ?? "";
@@ -311,10 +407,10 @@ export function buildModel(b: Bootstrap, fixtures: Fixture[]) {
     const own = rating(el.team);
     const nextAvailability = availability(el, nextGw);
     const shrink = el.minutes / (el.minutes + MODEL.RATE_SHRINK_MINUTES);
-    const prior = positionMeans.get(el.element_type) ?? { xg: 0, xa: 0, bonus: 0 };
-    const xg90 = num(el.expected_goals_per_90) * shrink + prior.xg * (1 - shrink);
-    const xa90 = num(el.expected_assists_per_90) * shrink + prior.xa * (1 - shrink);
-    const bonus90 = (el.minutes > 0 ? el.bonus * 90 / el.minutes : 0) * shrink + prior.bonus * (1 - shrink);
+    const prior = (stat: keyof Rates) => priceRate(pos, el.now_cost / 10, stat) * (1 - shrink);
+    const xg90 = num(el.expected_goals_per_90) * shrink + prior("xg");
+    const xa90 = num(el.expected_assists_per_90) * shrink + prior("xa");
+    const bonus90 = (el.minutes > 0 ? el.bonus * 90 / el.minutes : 0) * shrink + prior("bonus");
     const saves90 = el.saves_per_90 != null ? num(el.saves_per_90) : el.minutes > 0 ? num(el.saves) * 90 / el.minutes : 0;
     const dc90 = el.defensive_contribution_per_90 != null ? num(el.defensive_contribution_per_90) : null;
     const dcPts = hasDcScoring ? score("defensive_contribution", pos) : 0;

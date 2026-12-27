@@ -8,7 +8,8 @@ SOURCES = ["app_model", "fpl_ep_next", "form", "pts_per_start"]
 POS_LETTER = {1: "G", 2: "D", 3: "M", 4: "F"}
 
 
-def build(bootstrap: dict, fixtures: list, horizon: int = 8) -> tuple[int, list[int], pd.DataFrame, pd.DataFrame]:
+def build(bootstrap: dict, fixtures: list, horizon: int = 8, recent: dict | None = None,
+          news: dict | None = None) -> tuple[int, list[int], pd.DataFrame, pd.DataFrame]:
     """Return (next_gw, gws, snapshot, solver_csv).
 
     snapshot: one row per player with every source's projection for the next gameweek.
@@ -16,9 +17,14 @@ def build(bootstrap: dict, fixtures: list, horizon: int = 8) -> tuple[int, list[
       fpl_ep_next    FPL's own expected points for the next gameweek
       form           FPL's form figure (points per match, roughly the last 30 days)
       pts_per_start  season points divided by starts
+      news_chance, news_reason, app_model_no_news
+                     what the news check changed, and the model's prediction without it
     solver_csv: FPL Review-style projections (ID, Pos, {gw}_Pts, {gw}_xMins) for the solver.
     """
-    next_gw, gws, proj = appmodel.project(bootstrap, fixtures, horizon)
+    next_gw, gws, proj = appmodel.project(bootstrap, fixtures, horizon, recent, news)
+    used = {i: news["players"][str(i)] for i in proj.attrs["news"]}
+    plain = appmodel.project(bootstrap, fixtures, 1, recent)[2] if used else proj
+    plain = plain[plain["gw"] == next_gw].set_index("id")["pts"]
     els = pd.DataFrame(bootstrap["elements"])
     team = {t["id"]: t["short_name"] for t in bootstrap["teams"]}
     pos = {t["id"]: t["singular_name_short"] for t in bootstrap["element_types"]}
@@ -40,6 +46,9 @@ def build(bootstrap: dict, fixtures: list, horizon: int = 8) -> tuple[int, list[
         "fpl_ep_next": pd.to_numeric(els["ep_next"], errors="coerce").fillna(0.0),
         "form": pd.to_numeric(els["form"], errors="coerce").fillna(0.0),
         "pts_per_start": (els["total_points"] / starts.where(starts > 0)).fillna(0.0).round(3),
+        "news_chance": els["id"].map({i: float(e["chance"]) for i, e in used.items()}).astype(float),
+        "news_reason": els["id"].map({i: e["reason"] for i, e in used.items()}).fillna(""),
+        "app_model_no_news": els["id"].map(plain).fillna(0.0).round(3),
     })
 
     solver = pd.DataFrame({

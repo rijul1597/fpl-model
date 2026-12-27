@@ -16,6 +16,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from .recent import HALF_LIFE
+
 POSITIONS = {"GK": 1, "GKP": 1, "DEF": 2, "MID": 3, "FWD": 4}
 ELEMENT_TYPES = [
     {"id": 1, "singular_name_short": "GKP", "plural_name": "Goalkeepers"},
@@ -86,6 +88,11 @@ def bootstrap_at(season: Season, g: int) -> tuple[dict, list[dict]]:
     recent = [r for r in per_round.columns if r >= g - 4]
     form = per_round[recent].mean(axis=1) if recent else pd.Series(dtype=float)
 
+    # Recent minutes, weighted the way recent.py does it
+    age = 0.5 ** ((g - 1 - before["round"]) / HALF_LIFE)
+    lately = before[["starts", "minutes"]].mul(age, axis=0).groupby(before["element"]).sum()
+    games = sum(0.5 ** ((g - 1 - r) / HALF_LIFE) for r in range(1, g))
+
     now = season.gws[season.gws["round"] == g].groupby("element").first()
     elements = []
     for eid, row in now.iterrows():
@@ -105,6 +112,8 @@ def bootstrap_at(season: Season, g: int) -> tuple[dict, list[dict]]:
             "saves_per_90": _per90(float(t["saves"]), mins),
             "bonus": int(t["bonus"]),
             "form": f"{float(form.get(eid, 0.0)):.1f}",
+            "recent": {"starts": float(lately["starts"].get(eid, 0.0)),
+                       "minutes": float(lately["minutes"].get(eid, 0.0)), "games": games} if games else None,
             "status": "a",
             "news": "",
             "total_points": int(t["total_points"]),

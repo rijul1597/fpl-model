@@ -10,6 +10,7 @@ on:
       - "fplmodel/**"
       - "appmodel/**"
       - "config.json"
+      - "data/news.json" # a news check was published: refresh predictions and plans now
       - "requirements.txt"
       - ".github/workflows/pipeline.yml"
 
@@ -55,6 +56,8 @@ jobs:
           python tests/test_record.py
           python tests/test_teams.py
           python tests/test_scout.py
+          python tests/test_news.py
+          python tests/test_recent.py
 
       - name: Run the pipeline
         run: python -m fplmodel.pipeline | tee -a "$GITHUB_STEP_SUMMARY"
