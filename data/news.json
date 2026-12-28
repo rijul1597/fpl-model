@@ -1,8 +1,8 @@
 {
  "format": 1,
  "gw": 18,
- "checked_at": "2026-12-28T00:00:50Z",
- "summary": "Early check of the example squad on 27 December. Wirtz was ill at Hull. João Pedro's knee is already covered by FPL's 75% flag.",
+ "checked_at": "2026-12-28T00:23:33Z",
+ "summary": "All clubs, evening of 27 December. Most managers haven't spoken yet.",
  "players": {
   "366": {
    "chance": 85,
@@ -16,5 +16,211 @@
    "name": "Wirtz",
    "team": "LIV"
   }
+ },
+ "clubs": {
+  "ARS": [
+   {
+    "kind": "return",
+    "strength": "confirmed",
+    "text": "Saka is ahead of schedule, but Arsenal want to see him train before deciding on Fulham. He hasn't played since 21 October.",
+    "source": "Sports Mole",
+    "url": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
+    "published": "2026-12-27"
+   },
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "Lewis-Skelly missed the Crystal Palace match with a back problem.",
+    "source": "Sports Mole, via 1001rss",
+    "url": "https://1001rss.com/article/4828051-arsenal-injury-news-vs-crystal-palace-reason-for-new-absence-at-selhurst-park-revealed-as-return-timeframe-assessed",
+    "published": "2026-12-27"
+   }
+  ],
+  "AVL": [
+   {
+    "kind": "lineup",
+    "strength": "rumour",
+    "text": "N.Jackson is predicted to lead the attack against Liverpool. Alysson and Lindelöf are both rated touch and go.",
+    "source": "Squawka",
+    "url": "https://www.squawka.com/us/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
+    "published": "2026-12-26"
+   }
+  ],
+  "BOU": [
+   {
+    "kind": "lineup",
+    "strength": "rumour",
+    "text": "Tavernier and Evanilson are both expected to start at Crystal Palace.",
+    "source": "Squawka",
+    "url": "https://www.squawka.com/us/news/premier-league/match-preview-crystal-palace-vs-bournemouth-30-12-26-premier-league/",
+    "published": "2026-12-27"
+   }
+  ],
+  "CHE": [
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "Alonso says João Pedro felt something in his knee and they have to wait. He seemed to be moving fine after the match.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/27/fpl-notes-pedro-injury-latest-will-rudoni-be-fit-for-gameweek-18",
+    "published": "2026-12-27"
+   },
+   {
+    "kind": "rotation",
+    "strength": "confirmed",
+    "text": "Caicedo came off late at Coventry only to manage his minutes. Alonso says he isn't injured.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/27/fpl-notes-pedro-injury-latest-will-rudoni-be-fit-for-gameweek-18",
+    "published": "2026-12-27"
+   }
+  ],
+  "COV": [
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "Rudoni has bad bone bruising in his shoulder and is still in pain, so Lampard isn't sure he'll be ready for Brentford.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/27/fpl-notes-pedro-injury-latest-will-rudoni-be-fit-for-gameweek-18",
+    "published": "2026-12-27"
+   }
+  ],
+  "EVE": [
+   {
+    "kind": "lineup",
+    "strength": "rumour",
+    "text": "Barry is predicted to start up front against Man City, with Dibling, Dewsbury-Hall and George behind him.",
+    "source": "Africa Soccer",
+    "url": "https://africasoccer.com/everton-and-manchester-city-reveal-expected-line-ups-for-premier-league-meeting/",
+    "published": "2026-12-27"
+   }
+  ],
+  "FUL": [
+   {
+    "kind": "return",
+    "strength": "confirmed",
+    "text": "Robinson should be back from his one-match ban against Arsenal.",
+    "source": "Fox Sports",
+    "url": "https://www.foxsports.com/soccer/fulham-team",
+    "published": "2026-12-26"
+   }
+  ],
+  "HUL": [
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "Mendy went off with a hamstring problem against Liverpool.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
+    "published": "2026-12-27"
+   },
+   {
+    "kind": "lineup",
+    "strength": "rumour",
+    "text": "With several full-backs out, Belloumi and Thomas may have to play as wing-backs against Leeds.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
+    "published": "2026-12-27"
+   }
+  ],
+  "LEE": [
+   {
+    "kind": "lineup",
+    "strength": "rumour",
+    "text": "Calvert-Lewin, Muharemović and Trafford are all predicted to start at Hull.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
+    "published": "2026-12-27"
+   },
+   {
+    "kind": "return",
+    "strength": "confirmed",
+    "text": "Ampadu can play again after his one-match ban.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
+    "published": "2026-12-27"
+   }
+  ],
+  "LIV": [
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "Wirtz was ill before the Hull match and couldn't train the day before. He came on for the last 19 minutes.",
+    "source": "Liverpool FC",
+    "url": "https://liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
+    "published": "2026-12-26"
+   },
+   {
+    "kind": "return",
+    "strength": "rumour",
+    "text": "Gakpo and Barcola missed Hull and are hoped to be back at Aston Villa.",
+    "source": "This Is Anfield",
+    "url": "https://www.thisisanfield.com/2026/12/why-bradley-barcola-cody-gakpo-florian-wirtz-not-liverpool-squad-vs-hull/",
+    "published": "2026-12-26"
+   }
+  ],
+  "MCI": [
+   {
+    "kind": "lineup",
+    "strength": "rumour",
+    "text": "Haaland is in the predicted eleven at Everton.",
+    "source": "Africa Soccer",
+    "url": "https://africasoccer.com/everton-and-manchester-city-reveal-expected-line-ups-for-premier-league-meeting/",
+    "published": "2026-12-27"
+   },
+   {
+    "kind": "rotation",
+    "strength": "rumour",
+    "text": "Maresca has said he is thinking about resting Haaland at some point, though this preview doubts it will be at Everton.",
+    "source": "fpl.page",
+    "url": "https://fpl.page/article/fpl-gw18-best-players-to-buy-2627",
+    "published": "2026-12-27"
+   }
+  ],
+  "MUN": [
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "Dorgu asked to come off against Nottingham Forest, and his fitness for Sunderland isn't known yet.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
+    "published": "2026-12-27"
+   },
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "Šeško may not return until later in January than United had hoped.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
+    "published": "2026-12-27"
+   }
+  ],
+  "SUN": [
+   {
+    "kind": "suspension",
+    "strength": "confirmed",
+    "text": "N.Angulo is banned for Man Utd, and Brobbey, Talbi and Isidor all have injuries, so Sunderland are short up front.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/man-utd/news/sunderland-suspension-hands-man-utd-early-boost_611841.html",
+    "published": "2026-12-26"
+   }
+  ],
+  "TOT": [
+   {
+    "kind": "rotation",
+    "strength": "rumour",
+    "text": "Maddison may start on the bench against Brighton to manage his minutes, with Bergvall the likely replacement.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/could-maddisons-minutes-be-managed-how-spurs-could-line-up-against-brighton_611904.html",
+    "published": "2026-12-27"
+   },
+   {
+    "kind": "rotation",
+    "strength": "rumour",
+    "text": "Robertson is tipped to replace Udogie at left-back, and Porro's place isn't safe.",
+    "source": "Brit Brief",
+    "url": "https://britbrief.co.uk/sports/football/tottenham-vs-brighton-predicted-xi-maddison-doubt.html",
+    "published": "2026-12-27"
+   }
+  ]
  }
 }
