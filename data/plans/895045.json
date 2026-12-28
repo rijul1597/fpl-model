@@ -3,7 +3,7 @@
   "team_id": 895045,
   "next_gw": 18,
   "horizon": 6,
-  "solved_at": "2026-12-28T00:24:11Z",
+  "solved_at": "2026-12-28T00:33:41Z",
   "solver_commit": "ec65f5e2b2be34441cb4b2a9efafea1ec0fe3b79",
   "settings": {
     "decay_base": 0.9,
@@ -792,7 +792,7 @@
   ],
   "basis": {
     "model_version": "082b77ab1f56",
-    "news": "2026-12-28T00:23:33Z",
+    "news": "2026-12-28T00:32:56Z",
     "chances": {
       "1": 100.0,
       "4": 100.0,
