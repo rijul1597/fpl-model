@@ -3,7 +3,7 @@
   "team_id": 895045,
   "next_gw": 18,
   "horizon": 6,
-  "solved_at": "2026-12-28T00:33:41Z",
+  "solved_at": "2026-12-28T19:12:15Z",
   "solver_commit": "ec65f5e2b2be34441cb4b2a9efafea1ec0fe3b79",
   "settings": {
     "decay_base": 0.9,
@@ -19,7 +19,7 @@
   },
   "bank_now": 2.9,
   "free_transfers_now": 2,
-  "total_xp": 369.85,
+  "total_xp": 369.89,
   "weeks": [
     {
       "gw": 18,
@@ -46,7 +46,7 @@
           "name": "Trafford",
           "pos": "GKP",
           "team": "Leeds",
-          "xp": 4.38
+          "xp": 4.39
         },
         {
           "id": 566,
@@ -63,14 +63,14 @@
       "captain_id": 411,
       "vice_captain": "Silva",
       "vice_captain_id": 566,
-      "lineup_xp": 60.56,
+      "lineup_xp": 60.55,
       "lineup": [
         {
           "id": 385,
           "name": "Trafford",
           "pos": "GKP",
           "team": "Leeds",
-          "xp": 4.38
+          "xp": 4.39
         },
         {
           "id": 566,
@@ -84,7 +84,7 @@
           "name": "Gabriel",
           "pos": "DEF",
           "team": "Arsenal",
-          "xp": 5.15
+          "xp": 5.14
         },
         {
           "id": 504,
@@ -112,14 +112,14 @@
           "name": "\u00d8degaard",
           "pos": "MID",
           "team": "Arsenal",
-          "xp": 4.71
+          "xp": 4.72
         },
         {
           "id": 124,
           "name": "Gro\u00df",
           "pos": "MID",
           "team": "Brighton",
-          "xp": 4.3
+          "xp": 4.29
         },
         {
           "id": 411,
@@ -140,7 +140,7 @@
           "name": "Barry",
           "pos": "FWD",
           "team": "Everton",
-          "xp": 4.45
+          "xp": 4.44
         }
       ],
       "bench": [
@@ -186,7 +186,7 @@
       "captain_id": 411,
       "vice_captain": "Gabriel",
       "vice_captain_id": 4,
-      "lineup_xp": 65.02,
+      "lineup_xp": 65.03,
       "lineup": [
         {
           "id": 385,
@@ -235,7 +235,7 @@
           "name": "Gro\u00df",
           "pos": "MID",
           "team": "Brighton",
-          "xp": 5.32
+          "xp": 5.33
         },
         {
           "id": 68,
@@ -256,7 +256,7 @@
           "name": "Haaland",
           "pos": "FWD",
           "team": "Man City",
-          "xp": 6.43
+          "xp": 6.42
         },
         {
           "id": 379,
@@ -309,21 +309,21 @@
       "captain_id": 411,
       "vice_captain": "Gabriel",
       "vice_captain_id": 4,
-      "lineup_xp": 58.94,
+      "lineup_xp": 58.92,
       "lineup": [
         {
           "id": 385,
           "name": "Trafford",
           "pos": "GKP",
           "team": "Leeds",
-          "xp": 4.05
+          "xp": 4.06
         },
         {
           "id": 4,
           "name": "Gabriel",
           "pos": "DEF",
           "team": "Arsenal",
-          "xp": 5.22
+          "xp": 5.21
         },
         {
           "id": 115,
@@ -358,7 +358,7 @@
           "name": "Gro\u00df",
           "pos": "MID",
           "team": "Brighton",
-          "xp": 4.85
+          "xp": 4.84
         },
         {
           "id": 368,
@@ -372,7 +372,7 @@
           "name": "Haaland",
           "pos": "FWD",
           "team": "Man City",
-          "xp": 6.02
+          "xp": 6.01
         },
         {
           "id": 379,
@@ -439,14 +439,14 @@
           "name": "Trafford",
           "pos": "GKP",
           "team": "Leeds",
-          "xp": 4.24
+          "xp": 4.25
         },
         {
           "id": 566,
           "name": "Silva",
           "pos": "DEF",
           "team": "Bournemouth",
-          "xp": 5.99
+          "xp": 6.0
         },
         {
           "id": 4,
@@ -474,7 +474,7 @@
           "name": "Szoboszlai",
           "pos": "MID",
           "team": "Liverpool",
-          "xp": 5.01
+          "xp": 5.0
         },
         {
           "id": 15,
@@ -495,14 +495,14 @@
           "name": "Haaland",
           "pos": "FWD",
           "team": "Man City",
-          "xp": 6.87
+          "xp": 6.86
         },
         {
           "id": 379,
           "name": "Isak",
           "pos": "FWD",
           "team": "Liverpool",
-          "xp": 6.02
+          "xp": 6.01
         },
         {
           "id": 249,
@@ -555,21 +555,21 @@
       "captain_id": 411,
       "vice_captain": "Gabriel",
       "vice_captain_id": 4,
-      "lineup_xp": 59.61,
+      "lineup_xp": 59.62,
       "lineup": [
         {
           "id": 385,
           "name": "Trafford",
           "pos": "GKP",
           "team": "Leeds",
-          "xp": 4.26
+          "xp": 4.27
         },
         {
           "id": 4,
           "name": "Gabriel",
           "pos": "DEF",
           "team": "Arsenal",
-          "xp": 5.58
+          "xp": 5.57
         },
         {
           "id": 566,
@@ -600,13 +600,6 @@
           "xp": 4.59
         },
         {
-          "id": 68,
-          "name": "Tavernier",
-          "pos": "MID",
-          "team": "Bournemouth",
-          "xp": 4.37
-        },
-        {
           "id": 368,
           "name": "Szoboszlai",
           "pos": "MID",
@@ -614,25 +607,32 @@
           "xp": 4.37
         },
         {
+          "id": 68,
+          "name": "Tavernier",
+          "pos": "MID",
+          "team": "Bournemouth",
+          "xp": 4.36
+        },
+        {
           "id": 411,
           "name": "Haaland",
           "pos": "FWD",
           "team": "Man City",
-          "xp": 6.16
+          "xp": 6.15
         },
         {
           "id": 379,
           "name": "Isak",
           "pos": "FWD",
           "team": "Liverpool",
-          "xp": 5.27
+          "xp": 5.28
         },
         {
           "id": 249,
           "name": "Barry",
           "pos": "FWD",
           "team": "Everton",
-          "xp": 4.96
+          "xp": 4.97
         }
       ],
       "bench": [
@@ -678,14 +678,14 @@
       "captain_id": 411,
       "vice_captain": "Silva",
       "vice_captain_id": 566,
-      "lineup_xp": 60.85,
+      "lineup_xp": 60.92,
       "lineup": [
         {
           "id": 385,
           "name": "Trafford",
           "pos": "GKP",
           "team": "Leeds",
-          "xp": 4.37
+          "xp": 4.38
         },
         {
           "id": 566,
@@ -706,14 +706,14 @@
           "name": "De Cuyper",
           "pos": "DEF",
           "team": "Brighton",
-          "xp": 4.79
+          "xp": 4.8
         },
         {
           "id": 504,
           "name": "Vuskovic",
           "pos": "DEF",
           "team": "Brighton",
-          "xp": 4.69
+          "xp": 4.7
         },
         {
           "id": 68,
@@ -741,7 +741,7 @@
           "name": "Haaland",
           "pos": "FWD",
           "team": "Man City",
-          "xp": 6.1
+          "xp": 6.12
         },
         {
           "id": 379,
@@ -771,14 +771,14 @@
           "name": "Gabriel",
           "pos": "DEF",
           "team": "Arsenal",
-          "xp": 4.15
+          "xp": 4.13
         },
         {
           "id": 15,
           "name": "\u00d8degaard",
           "pos": "MID",
           "team": "Arsenal",
-          "xp": 4.13
+          "xp": 4.12
         },
         {
           "id": 290,
