@@ -1,0 +1,20 @@
+{
+ "format": 1,
+ "gw": 18,
+ "checked_at": "2026-12-28T00:00:50Z",
+ "summary": "Early check of the example squad on 27 December. Wirtz was ill at Hull. João Pedro's knee is already covered by FPL's 75% flag.",
+ "players": {
+  "366": {
+   "chance": 85,
+   "strength": "confirmed",
+   "reason": "Ill before the Hull match: Iraola said he couldn't train the day before, and he only played the last 19 minutes. No update since.",
+   "source": "Liverpool FC",
+   "url": "https://liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
+   "published": "2026-12-26",
+   "starter": false,
+   "fpl_chance": 100,
+   "name": "Wirtz",
+   "team": "LIV"
+  }
+ }
+}
