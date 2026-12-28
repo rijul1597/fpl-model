@@ -36,6 +36,23 @@ for case in (dict(gw=17), dict(at=dt.datetime(2026, 12, 29, 18, 0, tzinfo=dt.UTC
     assert wrong(**case), case
 assert not news.check({"gw": 18, "players": {}}, coming, players, now)[1]  # nothing found is fine
 
+
+
+def item(**k):
+    return {"kind": "injury", "strength": "confirmed", "text": "Knee", "source": "Club", "url": "https://x.example/a",
+            "published": "2026-12-28", **k}
+
+
+def clubs(c):
+    return news.check({"gw": 18, "players": {}, "clubs": c}, coming, players, now)
+
+
+doc, bad = clubs({"CHE": [item(), item(kind="lineup", strength="rumour")]})
+assert not bad and [i["kind"] for i in doc["clubs"]["CHE"]] == ["injury", "lineup"] and doc["players"] == {}
+for c in ({"XXX": [item()]}, {"CHE": [item(kind="gossip")]}, {"CHE": [item(strength="maybe")]}, {"CHE": [item(text="")]},
+          {"CHE": [item(url="x")]}, {"CHE": [item(published="2026-12-26")]}, {"CHE": [item(extra=1)]}, {"CHE": [item()] * 7}):
+    assert clubs(c)[1], c
+
 # ---- using it in the model
 def el(i, **k):
     return {"id": i, "web_name": f"P{i}", "first_name": "", "second_name": "", "team": 1, "element_type": 3, "now_cost": 60,

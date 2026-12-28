@@ -1,6 +1,6 @@
 # The news check
 
-About 12 hours and again about 2 hours before each deadline, Claude looks for team news, publishes what it found to `data/news.json`, and the pipeline refreshes the predictions and transfer plans within a few minutes. The app reads the same file, so its pages update too.
+About 12 hours and again about 2 hours before each deadline, Claude looks for team news, publishes what it found to `data/news.json`, and the pipeline refreshes the predictions and transfer plans within a few minutes. The app reads the same file, so its pages update too. Its News page lists the news and leaks by club.
 
 News changes a player's **chance of playing in the next gameweek**. It never changes points directly, and it can't bring back a player FPL has ruled out (0%).
 
@@ -16,7 +16,14 @@ News changes a player's **chance of playing in the next gameweek**. It never cha
    - `starter: true` is for someone a confirmed source says will start and whose `app_p60` is low, such as a backup replacing an injured player. Use `chance: 100` with it.
    - Keep entries from the earlier check that are still true. The new file replaces the old one.
    - Finding nothing is a normal result. Publish an empty `players` so the app shows that news was checked.
-5. **Publish.** Write the draft, then run:
+5. **Collect news by club** for the app's News page, under `clubs`, keyed by the club's three letters. Try to cover all 20 clubs: match previews and injury round-ups cover two clubs in one search, and searches from step 3 count. Stay within the run's limit on web calls; if it runs short, put clubs in the user's squad first.
+   - Each item is one short fact in your own words (never a copied sentence), with `kind` (`injury`, `return`, `suspension`, `rotation` or `lineup`), `strength`, `source`, `url` and `published`. At most 6 a club, most useful for picking a team first.
+   - Leaked or predicted line-ups are always `rumour`. Add one only if you can open the page it comes from, and say who reports it. If two sources disagree, say so or leave it out.
+   - Football availability only: nothing about a player's private life, and no transfer gossip.
+   - Don't list what FPL's flags already show unless there's something to add, because the page shows the flags too.
+   - Keep items from the earlier check that are still true.
+   - An item here doesn't change a prediction. That takes an entry under `players`.
+6. **Publish.** Write the draft, then run:
 
    ```bash
    python3 -m fplmodel.news template > /tmp/draft.json   # then fill it in
@@ -25,7 +32,7 @@ News changes a player's **chance of playing in the next gameweek**. It never cha
    ```
 
    If it isn't published, fix what it lists. Never edit `data/news.json` by hand, and never commit anything else.
-6. **Confirm the refresh.** The push starts the pipeline. Wait for `data/status.json` on `main` to show this check's `checked_at` under `news` (usually 2 to 5 minutes), then read the new plan. If `errors` isn't empty, or nothing has changed after 15 minutes, say so in the report.
+7. **Confirm the refresh.** The push starts the pipeline. Wait for `data/status.json` on `main` to show this check's `checked_at` under `news` (usually 2 to 5 minutes), then read the new plan. (Older task instructions call this step 6.) If `errors` isn't empty, or nothing has changed after 15 minutes, say so in the report.
 
 ## Did it help?
 

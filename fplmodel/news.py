@@ -3,6 +3,7 @@
 Claude runs a scheduled check about 12 and 2 hours before each deadline (NEWS_CHECK.md says how) and
 publishes data/news.json with this module. The pipeline and the app both read it, and the model
 applies it (withPipeline in appmodel/model.ts). It changes chances of playing, never points.
+The file also holds news and leaks by club for the app's News page, which the model doesn't use.
 
 Usage: python -m fplmodel.news publish <draft.json>    check a draft and write data/news.json
        python -m fplmodel.news template                print an empty draft for the next gameweek
@@ -10,7 +11,9 @@ Standard library only, so it runs without installing anything.
 
 Draft: {"gw": 18, "summary": "...", "players": {"<player id>": {
           "chance": 60, "starter": false, "strength": "confirmed" | "rumour",
-          "reason": "...", "source": "BBC Sport", "url": "https://...", "published": "2026-12-28"}}}
+          "reason": "...", "source": "BBC Sport", "url": "https://...", "published": "2026-12-28"}},
+        "clubs": {"ARS": [{"kind": "injury", "strength": "confirmed" | "rumour", "text": "...",
+          "source": "...", "url": "https://...", "published": "2026-12-28"}]}}
 """
 
 import csv
@@ -23,6 +26,9 @@ from . import DATA
 FORMAT = 1
 RUMOUR_LIMIT = 10  # most an unconfirmed report may move a chance, in percentage points
 FIELDS = {"chance", "starter", "strength", "reason", "source", "url", "published"}
+KINDS = ("injury", "return", "suspension", "rotation", "lineup")
+ITEM = ("kind", "strength", "text", "source", "url", "published")
+ITEMS_PER_CLUB = 6
 
 
 def load() -> dict | None:
@@ -37,6 +43,48 @@ def _players() -> dict[str, dict]:
 
 def _flag(row: dict) -> int | None:
     return int(float(row["chance"])) if row["chance"] else None
+
+
+def _sourced(e: dict, text: str, club: str, coming: dict, now: dt.datetime) -> list[str]:
+    """What's wrong with an entry's text, source and date."""
+    wrong = []
+    for k in (text, "source"):
+        if not isinstance(e.get(k), str) or not e[k].strip() or len(e[k]) > 240:
+            wrong.append(f"{k} is missing or longer than 240 characters")
+    if not str(e.get("url", "")).startswith("https://"):
+        wrong.append("url must start with https://")
+    try:
+        day = dt.date.fromisoformat(str(e.get("published")))
+        last = coming["last_match"].get(club)
+        if day > now.date():
+            wrong.append("published in the future")
+        if last and day < dt.date.fromisoformat(last[:10]):
+            wrong.append(f"published {day}, before {club}'s last match on {last[:10]}")
+    except ValueError:
+        wrong.append("published must be a date like 2026-12-28")
+    return wrong
+
+
+def _clubs(draft: dict, coming: dict, now: dt.datetime) -> tuple[dict, list[str]]:
+    out, wrong = {}, []
+    for club, items in draft.get("clubs", {}).items():
+        if club not in coming["last_match"]:
+            wrong.append(f"{club}: no such club")
+            continue
+        if len(items) > ITEMS_PER_CLUB:
+            wrong.append(f"{club}: more than {ITEMS_PER_CLUB} items")
+        for n, e in enumerate(items, 1):
+            bad = _sourced(e, "text", club, coming, now)
+            if e.get("kind") not in KINDS:
+                bad.append(f"kind must be one of {', '.join(KINDS)}")
+            if e.get("strength") not in ("confirmed", "rumour"):
+                bad.append('strength must be "confirmed" or "rumour"')
+            if unknown := set(e) - set(ITEM):
+                bad.append(f"unknown fields {sorted(unknown)}")
+            wrong += [f"{club} item {n}: {b}" for b in bad]
+        if items:
+            out[club] = [{k: e.get(k) for k in ITEM} for e in items]
+    return dict(sorted(out.items())), wrong
 
 
 def check(draft: dict, coming: dict, players: dict[str, dict], now: dt.datetime) -> tuple[dict, list[str]]:
@@ -72,25 +120,14 @@ def check(draft: dict, coming: dict, players: dict[str, dict], now: dt.datetime)
             wrong.append(f'{who}: strength must be "confirmed" or "rumour"')
         elif strength == "rumour" and (abs(chance - usual) > RUMOUR_LIMIT or starter):
             wrong.append(f"{who}: a rumour can move him {RUMOUR_LIMIT} points at most, and can't make him a starter")
-        for k in ("reason", "source"):
-            if not isinstance(e.get(k), str) or not e[k].strip() or len(e[k]) > 240:
-                wrong.append(f"{who}: {k} is missing or longer than 240 characters")
-        if not str(e.get("url", "")).startswith("https://"):
-            wrong.append(f"{who}: url must start with https://")
-        try:
-            day = dt.date.fromisoformat(str(e.get("published")))
-            last = coming["last_match"].get(row["team"])
-            if day > now.date():
-                wrong.append(f"{who}: published in the future")
-            if last and day < dt.date.fromisoformat(last[:10]):
-                wrong.append(f"{who}: published {day}, before {row['team']}'s last match on {last[:10]}")
-        except ValueError:
-            wrong.append(f"{who}: published must be a date like 2026-12-28")
+        wrong += [f"{who}: {w}" for w in _sourced(e, "reason", row["team"], coming, now)]
         out[pid] = {**{k: e.get(k) for k in ("chance", "strength", "reason", "source", "url", "published")},
                     "starter": starter, "fpl_chance": flag, "name": row["web_name"], "team": row["team"]}
+    clubs, bad_clubs = _clubs(draft, coming, now)
     doc = {"format": FORMAT, "gw": coming["next_gw"], "checked_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
-           "summary": str(draft.get("summary", ""))[:400], "players": out}
-    return doc, wrong
+           "summary": str(draft.get("summary", ""))[:400], "players": out,
+           "clubs": clubs}
+    return doc, wrong + bad_clubs
 
 
 def compare(frame, pick) -> dict | None:
@@ -113,7 +150,7 @@ def compare(frame, pick) -> dict | None:
 def main(argv: list[str]) -> int:
     coming = json.loads((DATA / "next.json").read_text())
     if argv[:1] == ["template"]:
-        print(json.dumps({"gw": coming["next_gw"], "summary": "", "players": {}}, indent=2))
+        print(json.dumps({"gw": coming["next_gw"], "summary": "", "players": {}, "clubs": {}}, indent=2))
         return 0
     if len(argv) != 2 or argv[0] != "publish":
         print(__doc__)
@@ -125,7 +162,8 @@ def main(argv: list[str]) -> int:
         print("Not published:\n- " + "\n- ".join(wrong))
         return 1
     (DATA / "news.json").write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Wrote data/news.json for gameweek {doc['gw']}: {len(doc['players'])} players changed.")
+    print(f"Wrote data/news.json for gameweek {doc['gw']}: {len(doc['players'])} players changed, "
+          f"{sum(map(len, doc['clubs'].values()))} items for {len(doc['clubs'])} clubs.")
     return 0
 
 
