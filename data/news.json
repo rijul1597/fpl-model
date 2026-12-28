@@ -1,7 +1,7 @@
 {
  "format": 1,
  "gw": 18,
- "checked_at": "2026-12-28T00:23:33Z",
+ "checked_at": "2026-12-28T00:32:56Z",
  "summary": "All clubs, evening of 27 December. Most managers haven't spoken yet.",
  "players": {
   "366": {
@@ -220,6 +220,1198 @@
     "source": "Brit Brief",
     "url": "https://britbrief.co.uk/sports/football/tottenham-vs-brighton-predicted-xi-maddison-doubt.html",
     "published": "2026-12-27"
+   }
+  ]
+ },
+ "lineups": {
+  "ARS": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      1
+     ],
+     [
+      9,
+      4,
+      31,
+      10
+     ],
+     [
+      452,
+      13
+     ],
+     [
+      557,
+      15,
+      16
+     ],
+     [
+      26
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      1
+     ],
+     [
+      9,
+      31,
+      4,
+      5
+     ],
+     [
+      13,
+      452
+     ],
+     [
+      14,
+      15,
+      16
+     ],
+     [
+      25
+     ]
+    ]
+   }
+  ],
+  "AVL": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      597
+     ],
+     [
+      36,
+      34,
+      630,
+      32
+     ],
+     [
+      46,
+      47
+     ],
+     [
+      53,
+      41,
+      45
+     ],
+     [
+      166
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      597
+     ],
+     [
+      36,
+      630,
+      33,
+      32
+     ],
+     [
+      47,
+      46
+     ],
+     [
+      53,
+      41,
+      45
+     ],
+     [
+      166
+     ]
+    ]
+   }
+  ],
+  "BHA": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      109
+     ],
+     [
+      114,
+      328,
+      504,
+      113
+     ],
+     [
+      639,
+      124
+     ],
+     [
+      115,
+      129,
+      127
+     ],
+     [
+      138
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      109
+     ],
+     [
+      114,
+      328,
+      504,
+      113
+     ],
+     [
+      639,
+      124
+     ],
+     [
+      115,
+      123,
+      127
+     ],
+     [
+      138
+     ]
+    ]
+   }
+  ],
+  "BOU": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      57
+     ],
+     [
+      66,
+      566,
+      60,
+      64
+     ],
+     [
+      75,
+      73
+     ],
+     [
+      68,
+      70,
+      77
+     ],
+     [
+      79
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      57
+     ],
+     [
+      66,
+      566,
+      60,
+      64
+     ],
+     [
+      73,
+      69
+     ],
+     [
+      77,
+      68,
+      67
+     ],
+     [
+      79
+     ]
+    ]
+   }
+  ],
+  "BRE": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      82
+     ],
+     [
+      86,
+      85,
+      87,
+      88
+     ],
+     [
+      98,
+      565
+     ],
+     [
+      94,
+      96,
+      105
+     ],
+     [
+      106
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      82
+     ],
+     [
+      86,
+      87,
+      85,
+      88
+     ],
+     [
+      98,
+      565
+     ],
+     [
+      94,
+      96,
+      105
+     ],
+     [
+      106
+     ]
+    ]
+   }
+  ],
+  "CHE": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      28
+     ],
+     [
+      583,
+      200,
+      151,
+      144
+     ],
+     [
+      159,
+      161
+     ],
+     [
+      40,
+      154,
+      156
+     ],
+     [
+      157
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      28
+     ],
+     [
+      583,
+      149,
+      151,
+      144
+     ],
+     [
+      159,
+      161
+     ],
+     [
+      156,
+      40,
+      154
+     ],
+     [
+      136
+     ]
+    ]
+   }
+  ],
+  "COV": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      110
+     ],
+     [
+      91,
+      173,
+      656
+     ],
+     [
+      176,
+      104,
+      188,
+      175
+     ],
+     [
+      186,
+      185
+     ],
+     [
+      194
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      110
+     ],
+     [
+      91,
+      173,
+      182
+     ],
+     [
+      656,
+      188,
+      584,
+      175
+     ],
+     [
+      185,
+      183
+     ],
+     [
+      194
+     ]
+    ]
+   }
+  ],
+  "CRY": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      198
+     ],
+     [
+      203,
+      153,
+      202
+     ],
+     [
+      204,
+      214,
+      210,
+      207
+     ],
+     [
+      211,
+      647
+     ],
+     [
+      222
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      198
+     ],
+     [
+      153,
+      202,
+      203
+     ],
+     [
+      204,
+      210,
+      214,
+      207
+     ],
+     [
+      211,
+      647
+     ],
+     [
+      222
+     ]
+    ]
+   }
+  ],
+  "EVE": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      226
+     ],
+     [
+      233,
+      230,
+      229,
+      232
+     ],
+     [
+      239,
+      244
+     ],
+     [
+      242,
+      236,
+      245
+     ],
+     [
+      249
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      226
+     ],
+     [
+      233,
+      229,
+      230,
+      232
+     ],
+     [
+      247,
+      239
+     ],
+     [
+      238,
+      236,
+      246
+     ],
+     [
+      249
+     ]
+    ]
+   }
+  ],
+  "FUL": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      250
+     ],
+     [
+      254,
+      257,
+      650,
+      256
+     ],
+     [
+      580,
+      266,
+      265
+     ],
+     [
+      570,
+      271,
+      261
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      250
+     ],
+     [
+      256,
+      650,
+      257
+     ],
+     [
+      254,
+      265,
+      580,
+      258
+     ],
+     [
+      261,
+      569
+     ],
+     [
+      271
+     ]
+    ]
+   }
+  ],
+  "HUL": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      572
+     ],
+     [
+      285,
+      585,
+      277,
+      279,
+      290
+     ],
+     [
+      642,
+      574,
+      289,
+      286
+     ],
+     [
+      340
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      572
+     ],
+     [
+      282,
+      277,
+      279,
+      285
+     ],
+     [
+      290,
+      289,
+      574
+     ],
+     [
+      642,
+      632,
+      286
+     ]
+    ]
+   }
+  ],
+  "IPS": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      300
+     ],
+     [
+      305,
+      304,
+      259,
+      592
+     ],
+     [
+      571,
+      310,
+      267
+     ],
+     [
+      313,
+      640,
+      591
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      300
+     ],
+     [
+      305,
+      304,
+      259,
+      592
+     ],
+     [
+      267,
+      310
+     ],
+     [
+      313,
+      571,
+      315
+     ],
+     [
+      640
+     ]
+    ]
+   }
+  ],
+  "LEE": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      385
+     ],
+     [
+      334,
+      598,
+      329
+     ],
+     [
+      641,
+      345,
+      338,
+      330
+     ],
+     [
+      336,
+      260
+     ],
+     [
+      346
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      385
+     ],
+     [
+      334,
+      332,
+      598
+     ],
+     [
+      641,
+      338,
+      345,
+      330
+     ],
+     [
+      339,
+      260
+     ],
+     [
+      346
+     ]
+    ]
+   }
+  ],
+  "LIV": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      350
+     ],
+     [
+      364,
+      362,
+      579,
+      359
+     ],
+     [
+      372,
+      368
+     ],
+     [
+      627,
+      366,
+      367
+     ],
+     [
+      379
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      350
+     ],
+     [
+      364,
+      359,
+      362,
+      368
+     ],
+     [
+      372,
+      375
+     ],
+     [
+      627,
+      366,
+      377
+     ],
+     [
+      379
+     ]
+    ]
+   }
+  ],
+  "MCI": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      384
+     ],
+     [
+      391,
+      388,
+      393,
+      389
+     ],
+     [
+      481,
+      155
+     ],
+     [
+      400,
+      399,
+      237
+     ],
+     [
+      411
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      384
+     ],
+     [
+      391,
+      388,
+      390,
+      393
+     ],
+     [
+      155,
+      481
+     ],
+     [
+      400,
+      399,
+      237
+     ],
+     [
+      411
+     ]
+    ]
+   }
+  ],
+  "MUN": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      412
+     ],
+     [
+      415,
+      423,
+      418,
+      422
+     ],
+     [
+      432,
+      43
+     ],
+     [
+      430,
+      426,
+      427
+     ],
+     [
+      429
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      412
+     ],
+     [
+      415,
+      423,
+      418,
+      422
+     ],
+     [
+      43,
+      432
+     ],
+     [
+      430,
+      426,
+      427
+     ],
+     [
+      429
+     ]
+    ]
+   }
+  ],
+  "NEW": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      567
+     ],
+     [
+      449,
+      448,
+      445,
+      593
+     ],
+     [
+      460,
+      405
+     ],
+     [
+      453,
+      456,
+      457
+     ],
+     [
+      634
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      567
+     ],
+     [
+      449,
+      445,
+      448,
+      459
+     ],
+     [
+      405,
+      456
+     ],
+     [
+      453,
+      458,
+      457
+     ],
+     [
+      634
+     ]
+    ]
+   }
+  ],
+  "NFO": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      467
+     ],
+     [
+      472,
+      471,
+      581
+     ],
+     [
+      478,
+      558,
+      486,
+      469
+     ],
+     [
+      480,
+      483
+     ],
+     [
+      167
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      467
+     ],
+     [
+      471,
+      472,
+      581
+     ],
+     [
+      478,
+      486,
+      558,
+      469
+     ],
+     [
+      480,
+      491
+     ],
+     [
+      167
+     ]
+    ]
+   }
+  ],
+  "SUN": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      529
+     ],
+     [
+      539,
+      501,
+      533
+     ],
+     [
+      536,
+      545,
+      613,
+      534
+     ],
+     [
+      646,
+      543
+     ],
+     [
+      553
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      529
+     ],
+     [
+      536,
+      539,
+      533,
+      501,
+      534
+     ],
+     [
+      545,
+      543,
+      613
+     ],
+     [
+      646,
+      553
+     ]
+    ]
+   }
+  ],
+  "TOT": [
+   {
+    "source": "The Draft Society",
+    "url": "https://www.thedraftsociety.com/predicted-lineups",
+    "read": "2026-12-28",
+    "published": "2026-12-27",
+    "rows": [
+     [
+      496
+     ],
+     [
+      502,
+      503,
+      112,
+      499
+     ],
+     [
+      516,
+      455
+     ],
+     [
+      514,
+      515,
+      512
+     ],
+     [
+      526
+     ]
+    ]
+   },
+   {
+    "source": "RotoWire",
+    "url": "https://www.rotowire.com/soccer/lineups.php",
+    "read": "2026-12-28",
+    "published": null,
+    "rows": [
+     [
+      496
+     ],
+     [
+      502,
+      112,
+      503,
+      499
+     ],
+     [
+      455,
+      525
+     ],
+     [
+      514,
+      520,
+      512
+     ],
+     [
+      526
+     ]
+    ]
    }
   ]
  }

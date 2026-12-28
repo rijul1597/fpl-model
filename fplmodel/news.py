@@ -113,7 +113,11 @@ def find(name: str, squad: dict[str, dict]) -> list[str]:
         have = full[i] + known[i]
         return all(w in have or (len(w) == 1 and any(h.startswith(w) for h in have)) for w in want)
 
-    for test in (lambda i: full[i] == want, lambda i: known[i] == want, part):
+    def close(i: str) -> bool:  # Ben for Benjamin: the same surname and first letter
+        have = full[i] + known[i]
+        return len(want) > 1 and want[-1] in have and have[0][0] == want[0][0]
+
+    for test in (lambda i: full[i] == want, lambda i: known[i] == want, part, close):
         if hits := [i for i in squad if test(i)]:
             return hits
     return []

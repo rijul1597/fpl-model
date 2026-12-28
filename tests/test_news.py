@@ -55,13 +55,14 @@ for c in ({"XXX": [item()]}, {"CHE": [item(kind="gossip")]}, {"CHE": [item(stren
 
 
 # ---- predicted line-ups
-names = ["David Raya Martín", "Ben White", "William Saliba", "Gabriel dos Santos Magalhães", "Gabriel Martinelli Silva", "Declan Rice",
+names = ["David Raya Martín", "Benjamin White", "William Saliba", "Gabriel dos Santos Magalhães", "Gabriel Martinelli Silva", "Declan Rice",
          "Martin Ødegaard", "Bukayo Saka", "Kai Havertz", "Christos Tzolis", "Piero Hincapié", "Bruno Guimarães", "Bench Keeper"]
 known = ["Raya", "White", "Saliba", "Gabriel", "Martinelli", "Rice", "Ødegaard", "Saka", "Havertz", "Tzolis", "Hincapié", "Bruno G.", "Keeper"]
 squad = {str(i): {"web_name": k, "full_name": f, "team": "CHE", "chance": "", "status": "a", "pos": "GKP" if i in (1, 13) else "MID"}
          for i, (f, k) in enumerate(zip(names, known), 1)}
 assert news.find("Odegaard", squad) == ["7"] and news.find("P. Hincapie", squad) == ["11"] and news.find("Bruno Guimaraes", squad) == ["12"]
 assert news.find("Gabriel", squad) == ["4"] and news.find("Gabriel Magalhaes", squad) == ["4"] and news.find("G. Martinelli", squad) == ["5"]
+assert news.find("Ben White", squad) == ["2"] and news.find("Tom White", squad) == []
 assert news.find("5", squad) == ["5"] and news.find("Zubimendi", squad) == [] and len(news.find("B", squad)) > 1
 XI = "David Raya; White, Saliba, Gabriel, Hincapie; Rice, Bruno Guimaraes; Saka, Odegaard, Tzolis; Havertz"
 
