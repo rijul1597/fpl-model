@@ -1,7 +1,7 @@
 id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep_next,form,pts_per_start,news_chance,news_reason,app_model_no_news
 1,Raya,ARS,GKP,6.2,a,100.0,,3.905,0.994,85.6,2.2,2.2,4.353,,,3.905
 2,Arrizabalaga,ARS,GKP,4.9,a,,,0.231,0.006,4.9,0.0,0.0,0.0,,,0.231
-3,Meslier,ARS,GKP,4.9,a,,,0.211,0.0,4.4,0.0,0.0,0.0,,,0.211
+3,Meslier,ARS,GKP,4.8,a,,,0.211,0.0,4.4,0.0,0.0,0.0,,,0.211
 4,Gabriel,ARS,DEF,8.4,a,,,5.147,1.0,86.0,3.3,3.3,5.118,,,5.147
 5,J.Timber,ARS,DEF,6.5,a,100.0,,1.994,0.41,39.7,1.8,1.8,4.333,,,1.994
 6,Saliba,ARS,DEF,5.9,a,100.0,,1.775,0.308,30.9,1.5,1.5,3.0,,,1.775
@@ -28,7 +28,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 31,Konsa,ARS,DEF,4.5,a,100.0,,3.164,0.651,60.4,0.8,0.8,5.25,,,3.164
 452,Bruno G.,ARS,MID,6.7,a,100.0,,3.442,0.672,62.2,3.0,3.0,4.8,,,3.442
 557,Tzolis,ARS,MID,6.0,a,100.0,,2.625,0.613,57.1,3.3,3.3,3.909,,,2.625
-29,M.Bizot,AVL,GKP,4.5,a,100.0,,0.275,0.02,6.1,0.0,0.0,1.0,,,0.275
+29,M.Bizot,AVL,GKP,4.4,a,100.0,,0.275,0.02,6.1,0.0,0.0,1.0,,,0.275
 30,Digne,AVL,DEF,4.5,u,0.0,Has joined Paris Saint-Germain permanently,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 32,Cash,AVL,DEF,4.3,a,100.0,,2.192,0.636,59.1,2.8,2.8,3.182,,,2.192
 33,Mings,AVL,DEF,4.4,a,100.0,,1.543,0.369,36.1,2.2,2.2,5.167,,,1.543
@@ -99,7 +99,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 84,Collins,BRE,DEF,5.4,i,0.0,Knee injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,3.667,,,0.0
 85,Van den Berg,BRE,DEF,4.9,a,100.0,,3.727,0.828,75.0,4.8,4.8,4.455,,,3.727
 86,Lewis-Potter,BRE,MID,5.7,a,,,4.133,0.927,81.4,3.5,3.5,4.471,,,4.133
-87,Ajer,BRE,DEF,4.7,a,100.0,,3.965,0.899,79.6,4.5,4.5,4.688,,,3.965
+87,Ajer,BRE,DEF,4.8,a,100.0,,3.972,0.899,79.6,4.5,4.5,4.688,,,3.972
 88,Kayode,BRE,DEF,4.5,a,,,3.425,0.963,83.7,4.2,4.2,4.062,,,3.425
 89,Henry,BRE,DEF,4.3,i,0.0,Hip injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 90,Hickey,BRE,DEF,4.4,i,0.0,Hamstring injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,3.0,,,0.0
@@ -184,7 +184,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 161,Lavia,CHE,MID,5.0,a,,,3.106,0.702,64.7,2.2,2.2,3.25,,,3.106
 163,D.Essugo,CHE,MID,4.5,u,0.0,Has joined RC Strasbourg on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 164,Quenda,CHE,MID,5.2,a,100.0,,0.456,0.055,9.1,0.2,0.2,11.0,,,0.456
-165,João Pedro,CHE,FWD,7.6,d,75.0,Knee injury - 75% chance of playing,1.484,0.221,22.3,2.7,3.6,9.286,,,1.484
+165,João Pedro,CHE,FWD,7.7,d,75.0,Knee injury - 75% chance of playing,1.49,0.221,22.3,2.7,3.6,9.286,,,1.49
 168,Marc Guiu,CHE,FWD,5.0,u,0.0,Has joined RB Leipzig permanently,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 169,Mheuka,CHE,FWD,4.5,a,,,0.317,0.0,4.4,0.0,0.0,0.0,,,0.317
 170,Emegha,CHE,FWD,4.9,i,0.0,Hamstring injury - Unknown return date,0.0,0.0,0.0,0.0,1.4,9.333,,,0.0
@@ -257,7 +257,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 219,J.Rak-Sakyi,CRY,MID,4.9,u,0.0,has joined  Kasimpasa on loan for the rest of the seaon.,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 220,Cardines,CRY,DEF,4.5,u,0.0,Has joined Bristol City on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 221,Drakes-Thomas,CRY,MID,4.3,a,,,0.229,0.0,4.4,0.0,0.0,0.0,,,0.229
-222,Strand Larsen,CRY,FWD,5.9,a,100.0,,1.746,0.362,35.5,1.3,1.3,5.125,,,1.746
+222,Strand Larsen,CRY,FWD,5.8,a,100.0,,1.746,0.362,35.5,1.3,1.3,5.125,,,1.746
 223,Mateta,CRY,FWD,6.3,i,0.0,Hamstring injury - Unknown return date,0.0,0.0,0.0,0.0,5.8,5.429,,,0.0
 224,Nketiah,CRY,FWD,5.2,a,100.0,,1.184,0.204,22.0,0.7,0.7,5.5,,,1.184
 225,Uche,CRY,FWD,5.0,u,0.0,has returned to Getafe CF,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
@@ -281,10 +281,10 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 230,Branthwaite,EVE,DEF,5.5,a,100.0,,3.997,0.953,83.0,3.7,3.7,4.188,,,3.997
 231,Keane,EVE,DEF,4.6,a,,,0.921,0.213,22.7,0.7,0.7,2.667,,,0.921
 232,O'Brien,EVE,DEF,4.8,a,,,1.517,0.363,35.6,2.5,2.5,6.0,,,1.517
-233,Mykolenko,EVE,DEF,4.5,a,100.0,,2.871,0.957,83.3,1.3,1.3,3.188,,,2.871
+233,Mykolenko,EVE,DEF,4.4,a,100.0,,2.864,0.957,83.3,1.3,1.3,3.188,,,2.864
 234,Patterson,EVE,DEF,4.5,u,0.0,Has joined Torino permanently,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 235,Aznou,EVE,DEF,4.0,u,0.0,Has joined Malaga on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
-236,Dewsbury-Hall,EVE,MID,6.7,a,,,4.212,0.992,85.5,3.8,3.8,4.412,,,4.212
+236,Dewsbury-Hall,EVE,MID,6.6,a,,,4.193,0.992,85.5,3.8,3.8,4.412,,,4.193
 238,Grealish,EVE,MID,6.5,n,0.0,Ineligible to face parent club - Expected back 1 Jan,0.0,0.0,0.0,0.0,1.7,2.625,,,0.0
 239,Garner,EVE,MID,6.0,a,100.0,,3.704,0.848,76.3,3.3,3.3,3.267,,,3.704
 242,George,EVE,MID,5.5,a,,,1.753,0.461,44.1,1.2,1.2,4.222,,,1.753
@@ -322,7 +322,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 570,Palacios,FUL,MID,5.2,a,,,1.183,0.276,28.2,0.8,0.8,5.0,,,1.183
 580,Charles,FUL,MID,4.9,a,100.0,,3.229,0.816,74.2,2.5,2.5,3.071,,,3.229
 610,De Fougerolles,FUL,DEF,4.0,u,0.0,has joined  Real Salt Lake on loan for the rest of the seaon.,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
-626,Zepa,FUL,MID,4.4,a,,,0.555,0.12,14.8,0.7,0.7,4.0,,,0.555
+626,Zepa,FUL,MID,4.3,a,,,0.548,0.12,14.8,0.7,0.7,4.0,,,0.548
 635,Larsson,FUL,MID,5.0,a,100.0,,0.691,0.14,16.4,1.5,1.5,9.0,,,0.691
 636,Ángel,FUL,MID,5.0,a,,,0.612,0.121,14.8,0.5,0.5,3.0,,,0.612
 650,Affengruber,FUL,DEF,4.3,a,100.0,,3.52,0.928,81.4,1.7,1.7,3.286,,,3.52
@@ -381,7 +381,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 305,Davis,IPS,DEF,3.9,a,100.0,,3.147,0.96,83.4,3.0,3.0,2.765,,,3.147
 306,Greaves,IPS,DEF,3.8,a,,,1.572,0.443,42.5,0.7,0.7,1.125,,,1.572
 307,Johnson,IPS,DEF,4.0,u,0.0,Has joined Stoke City on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
-308,Furlong,IPS,DEF,3.9,i,0.0,Knee injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,2.0,,,0.0
+308,Furlong,IPS,DEF,3.8,i,0.0,Knee injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,2.0,,,0.0
 309,Núñez,IPS,MID,4.7,a,,,0.419,0.044,8.2,0.3,0.3,4.0,,,0.419
 310,Matusiwa,IPS,MID,4.9,a,100.0,,1.235,0.276,28.2,1.3,1.3,7.0,,,1.235
 311,Burns,IPS,MID,5.0,u,0.0,Has joined Leicester City permanently,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
@@ -455,7 +455,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 363,Leoni,LIV,DEF,3.9,a,100.0,,0.226,0.0,4.4,0.0,0.0,0.0,,,0.226
 364,Tsimikas,LIV,DEF,4.8,a,,,0.553,0.101,13.1,0.5,0.5,3.5,,,0.553
 365,Ramsay,LIV,DEF,4.0,u,0.0,Has joined St Mirren on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
-366,Wirtz,LIV,MID,8.1,a,100.0,,4.258,0.863,77.3,4.8,4.8,5.562,,,4.258
+366,Wirtz,LIV,MID,8.1,a,100.0,,3.619,0.734,65.7,4.8,4.8,5.562,85.0,"Ill before the Hull match: Iraola said he couldn't train the day before, and he only played the last 19 minutes. No update since.",4.258
 367,Gakpo,LIV,MID,7.0,d,75.0,Unspecified injury - 75% chance of playing,1.763,0.342,32.7,2.2,3.0,6.444,,,1.763
 368,Szoboszlai,LIV,MID,6.9,a,100.0,,4.165,0.852,76.6,4.8,4.8,4.786,,,4.165
 369,Ngumoha,LIV,MID,5.7,a,,,1.748,0.371,36.3,1.3,1.3,6.0,,,1.748
@@ -558,7 +558,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 449,Hall,NEW,DEF,5.2,a,100.0,,4.211,1.0,86.0,5.3,5.3,4.647,,,4.211
 450,Livramento,NEW,DEF,4.8,i,0.0,Hamstring injury - Unknown return date,0.0,0.0,0.0,0.0,1.5,7.0,,,0.0
 451,A.Murphy,NEW,DEF,4.0,u,0.0,Has joined FC Kaiserslautern on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
-453,Barnes,NEW,MID,6.6,a,,,4.525,0.987,85.2,8.2,8.2,5.882,,,4.525
+453,Barnes,NEW,MID,6.7,a,,,4.546,0.987,85.2,8.2,8.2,5.882,,,4.546
 454,Elanga,NEW,MID,5.9,a,100.0,,1.705,0.377,36.8,2.2,2.2,5.143,,,1.705
 456,J.Ramsey,NEW,MID,4.8,a,100.0,,2.38,0.59,55.1,3.2,3.2,4.333,,,2.38
 457,J.Murphy,NEW,MID,5.9,a,,,2.567,0.59,55.2,4.7,4.7,5.556,,,2.567
@@ -597,7 +597,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 477,Abbott,NFO,DEF,4.0,u,0.0,Has joined Southampton on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 478,Netz,NFO,DEF,4.4,a,,,1.098,0.26,26.8,0.8,0.8,4.5,,,1.098
 479,Bindon,NFO,DEF,4.0,u,0.0,Has joined Charlton Athletic on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
-480,Gibbs-White,NFO,MID,8.0,a,100.0,,4.764,0.96,83.4,3.4,3.4,4.438,,,4.764
+480,Gibbs-White,NFO,MID,7.9,a,100.0,,4.756,0.96,83.4,3.4,3.4,4.438,,,4.756
 482,Hudson-Odoi,NFO,MID,5.7,a,100.0,,0.379,0.028,6.8,0.4,0.4,0.0,,,0.379
 483,Ndoye,NFO,MID,5.4,a,100.0,,3.292,0.716,66.0,4.6,4.6,3.857,,,3.292
 484,Hutchinson,NFO,MID,5.4,u,0.0,Has joined AC Milan on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
@@ -653,7 +653,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 528,Scarlett,TOT,FWD,4.5,u,0.0,Has joined Leyton Orient permanently,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 578,Mudryk,TOT,MID,5.2,i,0.0,Ankle injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 601,Williams-Barnett,TOT,MID,4.4,a,100.0,,1.757,0.442,42.5,1.7,1.7,5.0,,,1.757
-671,Gunter,TOT,GKP,4.0,a,,,0.211,0.0,4.4,0.0,0.0,0.0,,,0.211
+671,Gunter,TOT,GKP,3.9,a,,,0.211,0.0,4.4,0.0,0.0,0.0,,,0.211
 689,Knightbridge,TOT,GKP,4.0,a,,,0.211,0.0,4.4,1.3,0.0,0.0,,,0.211
 501,Danso,SUN,DEF,5.0,a,100.0,,2.425,0.658,61.0,4.3,4.3,2.7,,,2.425
 529,Roefs,SUN,GKP,4.8,a,,,3.002,1.0,86.0,3.3,3.3,3.765,,,3.002

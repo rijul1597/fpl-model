@@ -1,6 +1,6 @@
 # Transfer plan for team 7632746
 
-Planned 2026-12-27T23:59:12Z for GW18–GW23, from the FPL Planner model's projections. Bank £0.8m, 1 free transfer(s).
+Planned 2026-12-28T00:01:26Z for GW18–GW23, from the FPL Planner model's projections. Bank £0.8m, 1 free transfer(s).
 
 | GW | Move | Hits | Captain | Lineup xP |
 |---|---|---|---|---|
@@ -15,6 +15,6 @@ Planned 2026-12-27T23:59:12Z for GW18–GW23, from the FPL Planner model's proje
 
 **Starting XI:** Trafford (4.38), Silva (5.17), Gabriel (5.15), Muharemović (5.05), De Cuyper (4.47), Tavernier (4.98), Ødegaard (4.71), Groß (4.3), Haaland (6.75), N.Jackson (4.63), Barry (4.45)
 
-**Bench:** Bentley (0.21), O.Dango (4.27), Wirtz (4.26), Diop (3.41)
+**Bench:** Bentley (0.21), O.Dango (4.27), Wirtz (3.62), Diop (3.41)
 
 Solver: [FPL-Optimization-Tools](https://github.com/sertalpbilal/FPL-Optimization-Tools) at `ec65f5e`.
