@@ -53,6 +53,33 @@ for c in ({"XXX": [item()]}, {"CHE": [item(kind="gossip")]}, {"CHE": [item(stren
           {"CHE": [item(url="x")]}, {"CHE": [item(published="2026-12-26")]}, {"CHE": [item(extra=1)]}, {"CHE": [item()] * 7}):
     assert clubs(c)[1], c
 
+
+# ---- predicted line-ups
+names = ["David Raya Martín", "Ben White", "William Saliba", "Gabriel dos Santos Magalhães", "Gabriel Martinelli Silva", "Declan Rice",
+         "Martin Ødegaard", "Bukayo Saka", "Kai Havertz", "Christos Tzolis", "Piero Hincapié", "Bruno Guimarães", "Bench Keeper"]
+known = ["Raya", "White", "Saliba", "Gabriel", "Martinelli", "Rice", "Ødegaard", "Saka", "Havertz", "Tzolis", "Hincapié", "Bruno G.", "Keeper"]
+squad = {str(i): {"web_name": k, "full_name": f, "team": "CHE", "chance": "", "status": "a", "pos": "GKP" if i in (1, 13) else "MID"}
+         for i, (f, k) in enumerate(zip(names, known), 1)}
+assert news.find("Odegaard", squad) == ["7"] and news.find("P. Hincapie", squad) == ["11"] and news.find("Bruno Guimaraes", squad) == ["12"]
+assert news.find("Gabriel", squad) == ["4"] and news.find("Gabriel Magalhaes", squad) == ["4"] and news.find("G. Martinelli", squad) == ["5"]
+assert news.find("5", squad) == ["5"] and news.find("Zubimendi", squad) == [] and len(news.find("B", squad)) > 1
+XI = "David Raya; White, Saliba, Gabriel, Hincapie; Rice, Bruno Guimaraes; Saka, Odegaard, Tzolis; Havertz"
+
+
+def lineups(text=XI, club="CHE", at=now, **k):
+    s = {"source": "Site", "url": "https://x.example/a", "read": "2026-12-28", "published": None, "clubs": {club: text}, **k}
+    return news.check({"gw": 18, "players": {}, "lineups": [s]}, coming, squad, at)
+
+
+doc, bad = lineups()
+assert not bad and doc["lineups"]["CHE"][0]["rows"] == [[1], [2, 3, 4, 11], [6, 12], [8, 7, 10], [9]], bad
+assert not lineups(published="2026-12-27")[1]
+for case in (dict(club="XXX"), dict(text=XI.replace("; Havertz", "")), dict(text=XI.replace("Havertz", "Saka")), dict(published="2026-12-26"),
+             dict(text=XI.replace("Havertz", "Nobody")), dict(text=XI.replace("Havertz", "B")), dict(text=XI.replace(";", ",")),
+             dict(text=XI.replace("David Raya", "Martinelli")), dict(text=XI.replace("Havertz", "Keeper")), dict(read="2027-01-01"),
+             dict(read=None), dict(url="x"), dict(source=""), dict(extra=1), dict(published="soon")):
+    assert lineups(**case)[1], case
+
 # ---- using it in the model
 def el(i, **k):
     return {"id": i, "web_name": f"P{i}", "first_name": "", "second_name": "", "team": 1, "element_type": 3, "now_cost": 60,

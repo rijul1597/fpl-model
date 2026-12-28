@@ -62,7 +62,9 @@ def run(now: dt.datetime | None = None, solve_plan: bool = True) -> dict:
     else:
         found = None
     changed |= _write(DATA / "next.json", json.dumps(_coming(bootstrap, fixtures, gw), indent=1) + "\n")
-    changed |= _write(DATA / "projections" / "next.csv", snap.to_csv(index=False))
+    full = {e["id"]: f'{e["first_name"]} {e["second_name"]}'.strip() for e in bootstrap["elements"]}
+    changed |= _write(DATA / "projections" / "next.csv",
+                      snap.assign(full_name=snap["id"].map(full)).to_csv(index=False))
     changed |= _write(DATA / "projections" / "latest.csv", solver_csv.to_csv(index=False))
 
     # 2. Freeze inside the window before the deadline
