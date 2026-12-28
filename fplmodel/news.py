@@ -6,7 +6,8 @@ applies it (withPipeline in appmodel/model.ts). It changes chances of playing, n
 The file also holds news and leaks by club for the app's News page, and predicted line-ups for its
 Line-ups page. The model doesn't use either.
 
-Usage: python -m fplmodel.news publish <draft.json>    check a draft and write data/news.json
+Usage: python -m fplmodel.news gaps <draft.json>       list what the draft leaves unexplained, before publishing
+       python -m fplmodel.news publish <draft.json>    check a draft and write data/news.json
        python -m fplmodel.news template                print an empty draft for the next gameweek
 Standard library only, so it runs without installing anything.
 
@@ -14,7 +15,7 @@ Draft: {"gw": 18, "summary": "...", "players": {"<player id>": {
           "chance": 60, "starter": false, "strength": "confirmed" | "rumour",
           "reason": "...", "source": "BBC Sport", "url": "https://...", "published": "2026-12-28"}},
         "clubs": {"ARS": [{"kind": "injury", "strength": "confirmed" | "rumour", "text": "...",
-          "source": "...", "url": "https://...", "published": "2026-12-28"}]},
+          "source": "...", "url": "https://...", "published": "2026-12-28", "about": ["Saka"]}]},
         "lineups": [{"source": "...", "url": "https://...", "read": "2026-12-28", "published": "2026-12-27",
           "clubs": {"ARS": "Raya; White, Saliba, Gabriel, Hincapie; Rice, Zubimendi; Saka, Odegaard, Eze; Havertz"}}]}
 """
@@ -24,6 +25,7 @@ import datetime as dt
 import json
 import sys
 import unicodedata
+from urllib.parse import urlsplit
 
 from . import DATA
 
@@ -32,7 +34,11 @@ RUMOUR_LIMIT = 10  # most an unconfirmed report may move a chance, in percentage
 FIELDS = {"chance", "starter", "strength", "reason", "source", "url", "published"}
 KINDS = ("injury", "return", "suspension", "rotation", "lineup")
 ITEM = ("kind", "strength", "text", "source", "url", "published")
+ABSENCES = ("injury", "suspension", "rotation")  # kinds that lower a chance of playing
 ITEMS_PER_CLUB = 6
+WEAK = ("1001rss.com", "africasoccer.com", "britbrief.co.uk")  # copies or unsourced previews: find the original
+CLASH = (0.7, 0.3)  # a clash: no site starts a player above the first, or every site starts one below the second
+GAPS_SHOWN = 8
 LINEUP = {"source", "url", "read", "published", "clubs"}
 LETTERS = str.maketrans({"ø": "o", "Ø": "o", "ł": "l", "Ł": "l", "đ": "d", "Đ": "d", "ı": "i", "ß": "ss", "æ": "ae", "Æ": "ae",
                          "œ": "oe", "ð": "d", "þ": "th", "-": " ", ".": " ", "'": "", "’": ""})
@@ -72,25 +78,41 @@ def _sourced(e: dict, text: str, club: str, coming: dict, now: dt.datetime) -> l
     return wrong
 
 
-def _clubs(draft: dict, coming: dict, now: dt.datetime) -> tuple[dict, list[str]]:
+def _clubs(draft: dict, coming: dict, players: dict[str, dict], now: dt.datetime) -> tuple[dict, list[str]]:
     out, wrong = {}, []
+    squads = _squads(players)
     for club, items in draft.get("clubs", {}).items():
         if club not in coming["last_match"]:
             wrong.append(f"{club}: no such club")
             continue
         if len(items) > ITEMS_PER_CLUB:
             wrong.append(f"{club}: more than {ITEMS_PER_CLUB} items")
+        named = []
         for n, e in enumerate(items, 1):
             bad = _sourced(e, "text", club, coming, now)
             if e.get("kind") not in KINDS:
                 bad.append(f"kind must be one of {', '.join(KINDS)}")
             if e.get("strength") not in ("confirmed", "rumour"):
                 bad.append('strength must be "confirmed" or "rumour"')
-            if unknown := set(e) - set(ITEM):
+            host = (urlsplit(str(e.get("url", ""))).hostname or "").lower()
+            if any(host == w or host.endswith("." + w) for w in WEAK):
+                bad.append(f"{host} is too weak a source: link the original report or leave it out")
+            about, ids = e.get("about", []), []
+            if not isinstance(about, list):
+                bad.append("about must be a list of player names or ids")
+                about = []
+            for name in about:
+                hits = find(str(name), squads.get(club, {}))
+                if len(hits) == 1:
+                    ids.append(int(hits[0]))
+                else:
+                    bad.append(f"about: {name} matches {len(hits)} players; use the id, or leave it out if FPL doesn't have him")
+            named.append(ids)
+            if unknown := set(e) - set(ITEM) - {"about"}:
                 bad.append(f"unknown fields {sorted(unknown)}")
             wrong += [f"{club} item {n}: {b}" for b in bad]
         if items:
-            out[club] = [{k: e.get(k) for k in ITEM} for e in items]
+            out[club] = [{**{k: e.get(k) for k in ITEM}, **({"about": ids} if ids else {})} for e, ids in zip(items, named)]
     return dict(sorted(out.items())), wrong
 
 
@@ -123,6 +145,15 @@ def find(name: str, squad: dict[str, dict]) -> list[str]:
     return []
 
 
+def _squads(players: dict[str, dict]) -> dict[str, dict]:
+    """Each club's players, leaving out those who have left."""
+    out: dict[str, dict] = {}
+    for pid, r in players.items():
+        if r["status"] != "u":
+            out.setdefault(r["team"], {})[pid] = r
+    return out
+
+
 def _date(value, now: dt.datetime) -> dt.date | None:
     try:
         day = dt.date.fromisoformat(str(value))
@@ -134,10 +165,7 @@ def _date(value, now: dt.datetime) -> dt.date | None:
 def _lineups(draft: dict, coming: dict, players: dict[str, dict], now: dt.datetime) -> tuple[dict, list[str]]:
     """Each source's predicted elevens by club, as player ids in rows from the goalkeeper forward."""
     out, wrong, seen = {}, [], set()
-    squads: dict[str, dict] = {}
-    for pid, r in players.items():
-        if r["status"] != "u":
-            squads.setdefault(r["team"], {})[pid] = r
+    squads = _squads(players)
     for n, s in enumerate(draft.get("lineups", []), 1):
         name = s.get("source")
         who = f"line-ups {n} ({name})"
@@ -222,12 +250,57 @@ def check(draft: dict, coming: dict, players: dict[str, dict], now: dt.datetime)
         wrong += [f"{who}: {w}" for w in _sourced(e, "reason", row["team"], coming, now)]
         out[pid] = {**{k: e.get(k) for k in ("chance", "strength", "reason", "source", "url", "published")},
                     "starter": starter, "fpl_chance": flag, "name": row["web_name"], "team": row["team"]}
-    clubs, bad_clubs = _clubs(draft, coming, now)
+    clubs, bad_clubs = _clubs(draft, coming, players, now)
     lineups, bad_lineups = _lineups(draft, coming, players, now)
     doc = {"format": FORMAT, "gw": coming["next_gw"], "checked_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
            "summary": str(draft.get("summary", ""))[:400], "players": out,
            "clubs": clubs, "lineups": lineups}
     return doc, wrong + bad_clubs + bad_lineups
+
+
+def gaps(doc: dict, players: dict[str, dict], squad: set[str] = frozenset()) -> list[str]:
+    """What a checked draft leaves unexplained: confirmed absences the predictions ignore, then the
+    biggest clashes between the model and the predicted line-ups. The user's squad comes first."""
+    def label(pid: str) -> str:
+        r = players[pid]
+        return f"{r['web_name']} ({pid}, {r['team']}{', in the squad' if pid in squad else ''})"
+
+    def fit(pid: str) -> bool:
+        return pid in players and pid not in doc["players"] and _flag(players[pid]) in (None, 100)
+
+    ignored, clashes, seen = [], [], set()
+    for items in doc["clubs"].values():
+        for e in items:
+            if e["strength"] != "confirmed" or e["kind"] not in ABSENCES:
+                continue
+            for pid in map(str, e.get("about", [])):
+                if fit(pid) and pid not in seen and float(players[pid]["app_p60"]) >= 0.3:
+                    seen.add(pid)
+                    ignored.append((pid not in squad, -float(players[pid]["app_model"]),
+                                    f"{label(pid)}: confirmed {e['kind']}, but the predictions don't allow for it"))
+    for pid, r in players.items():
+        sources = doc["lineups"].get(r["team"], [])
+        if len(sources) < 2 or not fit(pid) or pid in seen or r["status"] == "u":
+            continue
+        votes = sum(int(pid) in row for s in sources for row in s["rows"])
+        p60 = float(r["app_p60"])
+        if votes == 0 and p60 >= CLASH[0]:
+            text = f"no site starts him, the model says {p60:.0%}"
+        elif votes == len(sources) and p60 < CLASH[1]:
+            text = f"every site starts him, the model says {p60:.0%}"
+        else:
+            continue
+        clashes.append((pid not in squad, -abs(p60 - votes / len(sources)), f"{label(pid)}: {text}"))
+    return [x[2] for x in sorted(ignored) + sorted(clashes)][:GAPS_SHOWN]
+
+
+def _user_squad() -> set[str]:
+    """The squad in the first configured team's plan, before its transfers."""
+    try:
+        week = json.loads((DATA / "plans" / "latest.json").read_text())["weeks"][0]
+        return {str(p["id"]) for k in ("lineup", "bench", "transfers_out") for p in week[k]}
+    except (OSError, ValueError, KeyError, IndexError):
+        return set()
 
 
 def compare(frame, pick) -> dict | None:
@@ -252,15 +325,20 @@ def main(argv: list[str]) -> int:
     if argv[:1] == ["template"]:
         print(json.dumps({"gw": coming["next_gw"], "summary": "", "players": {}, "clubs": {}, "lineups": []}, indent=2))
         return 0
-    if len(argv) != 2 or argv[0] != "publish":
+    if len(argv) != 2 or argv[0] not in ("gaps", "publish"):
         print(__doc__)
         return 2
     with open(argv[1], encoding="utf-8") as f:
         draft = json.load(f)
-    doc, wrong = check(draft, coming, _players(), dt.datetime.now(dt.UTC))
+    players = _players()
+    doc, wrong = check(draft, coming, players, dt.datetime.now(dt.UTC))
     if wrong:
-        print("Not published:\n- " + "\n- ".join(wrong))
+        print(("Fix these first" if argv[0] == "gaps" else "Not published") + ":\n- " + "\n- ".join(wrong))
         return 1
+    if argv[0] == "gaps":
+        left = gaps(doc, players, _user_squad())
+        print("Worth a search:\n- " + "\n- ".join(left) if left else "No gaps.")
+        return 0
     (DATA / "news.json").write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote data/news.json for gameweek {doc['gw']}: {len(doc['players'])} players changed, "
           f"{sum(map(len, doc['clubs'].values()))} items for {len(doc['clubs'])} clubs, "

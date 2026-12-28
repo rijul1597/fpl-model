@@ -54,6 +54,25 @@ for c in ({"XXX": [item()]}, {"CHE": [item(kind="gossip")]}, {"CHE": [item(stren
     assert clubs(c)[1], c
 
 
+fit = {**players, "4": {"web_name": "Rudoni", "team": "CHE", "chance": "100.0", "status": "a"}}
+doc, bad = news.check({"gw": 18, "clubs": {"CHE": [item(about=["Rudoni"]), item()]}}, coming, fit, now)
+assert not bad and doc["clubs"]["CHE"][0]["about"] == [4] and "about" not in doc["clubs"]["CHE"][1], bad
+for k in (dict(about=["Nobody"]), dict(about="Rudoni"), dict(url="https://www.africasoccer.com/x")):
+    assert news.check({"gw": 18, "clubs": {"CHE": [item(**k)]}}, coming, fit, now)[1], k
+
+# ---- what a draft leaves unexplained
+def row(name, p60, chance="", xp="4.0"):
+    return {"web_name": name, "team": "CHE", "chance": chance, "status": "a", "app_p60": p60, "app_model": xp}
+
+
+field = {"1": row("Regular", "0.9"), "2": row("Dropped", "0.8"), "3": row("Surprise", "0.1"), "4": row("Hurt", "0.8"),
+         "5": row("Flagged", "0.8", "75.0"), "6": row("Mine", "0.75"), "7": row("Checked", "0.9"), "8": row("Fringe", "0.1")}
+two = [{"source": s, "rows": [[1], [3, 4]]} for s in "AB"]
+left = {"players": {"7": {}}, "clubs": {"CHE": [item(about=[4, 5, 7, 8]), item(strength="rumour", about=[1])]}, "lineups": {"CHE": two}}
+got = news.gaps(left, field, {"6"})
+assert [g.split(" (")[0] for g in got] == ["Hurt", "Mine", "Surprise", "Dropped"] and "in the squad" in got[1], got
+assert news.gaps({**left, "clubs": {}, "lineups": {"CHE": two[:1]}}, field) == []
+
 # ---- predicted line-ups
 names = ["David Raya Martín", "Benjamin White", "William Saliba", "Gabriel dos Santos Magalhães", "Gabriel Martinelli Silva", "Declan Rice",
          "Martin Ødegaard", "Bukayo Saka", "Kai Havertz", "Christos Tzolis", "Piero Hincapié", "Bruno Guimarães", "Bench Keeper"]
