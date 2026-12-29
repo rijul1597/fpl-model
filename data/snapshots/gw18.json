@@ -1,8 +1,8 @@
 {
   "gw": 18,
   "deadline": "2026-12-29T18:00:00Z",
-  "frozen_at": "2026-12-29T02:30:27Z",
-  "hours_before_deadline": 15.49,
+  "frozen_at": "2026-12-29T11:15:20Z",
+  "hours_before_deadline": 6.74,
   "model_version": "082b77ab1f56",
   "sources": [
     "app_model",
