@@ -1,8 +1,8 @@
 {
  "format": 1,
  "gw": 19,
- "checked_at": "2027-01-01T06:46:02Z",
- "summary": "Eight managers have spoken about this gameweek: Brighton, Leeds, Bournemouth, Nott'm Forest, Everton, Hull, Crystal Palace and Ipswich. The other 12 clubs are still to come, with more press conferences on 1 January.",
+ "checked_at": "2027-01-01T16:37:09Z",
+ "summary": "Fifteen managers have spoken about this gameweek. No pre-match press conference from Arsenal, Aston Villa, Coventry, Fulham or Tottenham could be read, and Tottenham's manager speaks again on 2 January.",
  "players": {
   "336": {
    "chance": 50,
@@ -51,6 +51,66 @@
    "fpl_chance": 25,
    "name": "Ndoye",
    "team": "NFO"
+  },
+  "356": {
+   "chance": 25,
+   "strength": "confirmed",
+   "reason": "Iraola says it's very difficult that he plays against Coventry (knee). He hasn't trained properly with the team.",
+   "source": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/lfc-injury-update-barcola-gakpo-munoz-van-dijk-more",
+   "published": "2027-01-01",
+   "starter": false,
+   "fpl_chance": 50,
+   "name": "Virgil",
+   "team": "LIV"
+  },
+  "428": {
+   "chance": 25,
+   "strength": "confirmed",
+   "reason": "Pochettino says he is training, but still not with the group.",
+   "source": "Roundtable Sports, via Yahoo Sports",
+   "url": "https://sports.yahoo.com/soccer/articles/cunha-ligt-e-ko-mauricio-142140112.html",
+   "published": "2027-01-01",
+   "starter": false,
+   "fpl_chance": 50,
+   "name": "Cunha",
+   "team": "MUN"
+  },
+  "512": {
+   "chance": 90,
+   "strength": "confirmed",
+   "reason": "De Zerbi called it a small knee problem and thinks he'll be fit for Man City. He speaks again on 2 January.",
+   "source": "Evening Standard, via Yahoo Sports",
+   "url": "https://uk.sports.yahoo.com/news/tottenham-xi-vs-man-city-132814124.html",
+   "published": "2027-01-01",
+   "starter": false,
+   "fpl_chance": 75,
+   "name": "Kudus",
+   "team": "TOT"
+  },
+  "455": {
+   "chance": 90,
+   "strength": "confirmed",
+   "reason": "De Zerbi said he only had a temperature and thinks he'll be fit for Man City. He speaks again on 2 January.",
+   "source": "Evening Standard, via Yahoo Sports",
+   "url": "https://uk.sports.yahoo.com/news/tottenham-xi-vs-man-city-132814124.html",
+   "published": "2027-01-01",
+   "starter": false,
+   "fpl_chance": 75,
+   "name": "Tonali",
+   "team": "TOT"
+  },
+  "384": {
+   "chance": 50,
+   "strength": "confirmed",
+   "reason": "Maresca says both keepers are ready and he'll pick at the end. Rulli started the last match.",
+   "source": "Fantasy Football Scout",
+   "url": "https://www.fantasyfootballscout.co.uk/2027/01/01/fpl-gameweek-19-team-news-fridays-live-injury-updates",
+   "published": "2027-01-01",
+   "starter": false,
+   "fpl_chance": null,
+   "name": "Donnarumma",
+   "team": "MCI"
   }
  },
  "clubs": {
@@ -58,9 +118,9 @@
    {
     "kind": "return",
     "strength": "rumour",
-    "text": "Saka is expected to be close to a return, but this preview has him on the bench at best. Arsenal haven't confirmed it.",
-    "source": "The False 9",
-    "url": "https://thefalse9.com/2026/12/arsenal-vs-ipswich-town-lineups-team-news-saka-akpom-2-january.html",
+    "text": "Saka could make the squad, but is unlikely to start straight away. No word from Arteta was found.",
+    "source": "Evening Standard",
+    "url": "https://www.standard.co.uk/sport/football/arsenal-fc-xi-vs-ipswich-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1310851.html",
     "published": "2027-01-01",
     "about": [
      12
@@ -69,18 +129,26 @@
    {
     "kind": "lineup",
     "strength": "rumour",
-    "text": "Previews disagree on Rice: Sports Mole rests him for Zubimendi, while The False 9 and The Draft Society start him.",
-    "source": "Sports Mole",
-    "url": "https://sportsmole.co.uk/football/arsenal/predicted-lineups/declan-dropped-dowman-starts-predicted-arsenal-xi-vs-ipswich_612164.html",
-    "published": "2026-12-31"
+    "text": "Rice looked tired on 30 December. The Evening Standard and Sports Mole rest him, while Fantasy Football Scout and The Draft Society start him.",
+    "source": "Evening Standard",
+    "url": "https://www.standard.co.uk/sport/football/arsenal-fc-xi-vs-ipswich-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1310851.html",
+    "published": "2027-01-01"
    },
    {
     "kind": "lineup",
     "strength": "rumour",
-    "text": "Dowman is tipped to start ahead of Madueke on the right, though The False 9 picks Madueke.",
+    "text": "Dowman is tipped to start on the right ahead of Madueke by all four previews read.",
     "source": "Sports Mole",
-    "url": "https://sportsmole.co.uk/football/arsenal/predicted-lineups/declan-dropped-dowman-starts-predicted-arsenal-xi-vs-ipswich_612164.html",
-    "published": "2026-12-31"
+    "url": "https://www.sportsmole.co.uk/football/arsenal/injury-news/team-news/arsenal-vs-ipswich-injury-suspension-list-predicted-xis_612167.html",
+    "published": "2027-01-01"
+   },
+   {
+    "kind": "lineup",
+    "strength": "rumour",
+    "text": "Previews split on the striker: Gyökeres in three of them, Havertz at Sports Mole.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/arsenal/injury-news/team-news/arsenal-vs-ipswich-injury-suspension-list-predicted-xis_612167.html",
+    "published": "2027-01-01"
    }
   ],
   "AVL": [
@@ -105,6 +173,14 @@
     "about": [
      54
     ]
+   },
+   {
+    "kind": "rotation",
+    "strength": "confirmed",
+    "text": "After the Liverpool match, Emery said some players may need a rest, but he didn't know yet. He named nobody.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2027/01/01/fpl-gameweek-19-team-news-fridays-live-injury-updates",
+    "published": "2027-01-01"
    }
   ],
   "BHA": [
@@ -224,12 +300,50 @@
   ],
   "BRE": [
    {
-    "kind": "lineup",
+    "kind": "rotation",
+    "strength": "confirmed",
+    "text": "Schade replaced O.Dango in the eleven at Coventry. Andrews said O.Dango and Anthony had played most of the games before that.",
+    "source": "Brentford",
+    "url": "https://www.brentfordfc.com/en/news/first-team-brentford-v-crystal-palace-premier-league-02-01-2027-team-news-fabio-carvalho",
+    "published": "2027-01-01",
+    "about": [
+     95
+    ]
+   },
+   {
+    "kind": "return",
+    "strength": "confirmed",
+    "text": "Furo is fit and available, but not up to speed for a full game.",
+    "source": "Brentford",
+    "url": "https://www.brentfordfc.com/en/news/first-team-brentford-v-crystal-palace-premier-league-02-01-2027-team-news-fabio-carvalho",
+    "published": "2027-01-01",
+    "about": [
+     107
+    ]
+   }
+  ],
+  "CHE": [
+   {
+    "kind": "return",
     "strength": "rumour",
-    "text": "Andrews may keep the same side or rotate. Sangaré, O.Dango and Carvalho are all pushing to start.",
-    "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-crystal-palace-prediction-team-news-lineups_612172.html",
-    "published": "2026-12-31"
+    "text": "João Pedro is in line to start again. Scans on his knee knock showed nothing serious, and he scored as a sub at Ipswich.",
+    "source": "Evening Standard, via AOL",
+    "url": "https://www.aol.co.uk/articles/chelsea-xi-vs-newcastle-confirmed-170647000.html",
+    "published": "2026-12-31",
+    "about": [
+     165
+    ]
+   },
+   {
+    "kind": "injury",
+    "strength": "rumour",
+    "text": "Welbeck is a doubt after missing the Ipswich squad with a small injury.",
+    "source": "Evening Standard, via AOL",
+    "url": "https://www.aol.co.uk/articles/chelsea-xi-vs-newcastle-confirmed-170647000.html",
+    "published": "2026-12-31",
+    "about": [
+     136
+    ]
    }
   ],
   "CRY": [
@@ -304,9 +418,9 @@
    {
     "kind": "lineup",
     "strength": "rumour",
-    "text": "Barry was benched against Man City, but is predicted to return up front at Leeds.",
-    "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+    "text": "Previews disagree on Barry, who was benched against Man City: The Draft Society starts him at Leeds, Fantasy Football Scout picks Johnson.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
     "published": "2026-12-31"
    }
   ],
@@ -430,15 +544,34 @@
    },
    {
     "kind": "injury",
-    "strength": "rumour",
-    "text": "Van Dijk (knee), Gakpo (illness), Muñoz (illness) and Barcola are all rated doubtful for Coventry.",
-    "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/liverpool/predicted-lineups/iraola-reinstates-defender-after-suspension-liverpool-predicted-xi-vs-coventry_612267.html",
+    "strength": "confirmed",
+    "text": "Iraola says it's very difficult that Van Dijk plays against Coventry. He hasn't trained properly with the team.",
+    "source": "Liverpool FC",
+    "url": "https://www.liverpoolfc.com/news/lfc-injury-update-barcola-gakpo-munoz-van-dijk-more",
     "published": "2027-01-01",
     "about": [
-     356,
-     367,
-     377,
+     356
+    ]
+   },
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "Gakpo has a chance, but Iraola couldn't promise it.",
+    "source": "Liverpool FC",
+    "url": "https://www.liverpoolfc.com/news/lfc-injury-update-barcola-gakpo-munoz-van-dijk-more",
+    "published": "2027-01-01",
+    "about": [
+     367
+    ]
+   },
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "Barcola came off in the last match with cramp. Iraola hopes it isn't an injury.",
+    "source": "Liverpool FC",
+    "url": "https://www.liverpoolfc.com/news/lfc-injury-update-barcola-gakpo-munoz-van-dijk-more",
+    "published": "2027-01-01",
+    "about": [
      627
     ]
    }
@@ -447,10 +580,33 @@
    {
     "kind": "rotation",
     "strength": "confirmed",
-    "text": "Maresca says Haaland needs a rest at some point, but that four days before the next match gives him time to recover.",
-    "source": "CityXtra, via Yahoo Sports",
-    "url": "https://sports.yahoo.com/soccer/articles/erling-haaland-absence-man-city-130030917.html",
-    "published": "2026-12-30",
+    "text": "Maresca hasn't said whether Rulli or Donnarumma starts in goal. Both are ready, and Rulli started the last match.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2027/01/01/fpl-gameweek-19-team-news-fridays-live-injury-updates",
+    "published": "2027-01-01",
+    "about": [
+     384,
+     587
+    ]
+   },
+   {
+    "kind": "rotation",
+    "strength": "rumour",
+    "text": "Haaland is expected to start against Spurs. This report says a rest is more likely in the FA Cup at Exeter a week later.",
+    "source": "All Out Soccer, via Yahoo Sports",
+    "url": "https://sports.yahoo.com/soccer/articles/man-city-boss-enzo-maresca-174045887.html",
+    "published": "2026-12-31",
+    "about": [
+     411
+    ]
+   },
+   {
+    "kind": "injury",
+    "strength": "rumour",
+    "text": "Haaland recently missed a training session, thought to be a precaution. The report lists no City injuries apart from Kovacic.",
+    "source": "Football London, via AOL",
+    "url": "https://www.aol.co.uk/articles/seven-players-could-miss-man-155923000.html",
+    "published": "2027-01-01",
     "about": [
      411
     ]
@@ -481,14 +637,23 @@
    },
    {
     "kind": "injury",
-    "strength": "rumour",
-    "text": "Cunha, De Ligt and Martinez are all rated doubtful. None was in the squad on 30 December.",
-    "source": "The False 9",
-    "url": "https://thefalse9.com/2026/12/brighton-vs-man-utd-lineups-team-news-santos-cunha-2-january.html",
+    "strength": "confirmed",
+    "text": "Pochettino says Cunha is training, but still not with the group.",
+    "source": "Roundtable Sports, via Yahoo Sports",
+    "url": "https://sports.yahoo.com/soccer/articles/cunha-ligt-e-ko-mauricio-142140112.html",
     "published": "2027-01-01",
     "about": [
-     428,
-     416,
+     428
+    ]
+   },
+   {
+    "kind": "return",
+    "strength": "rumour",
+    "text": "Martinez could be back in the squad after returning to training this week.",
+    "source": "Roundtable Sports, via Yahoo Sports",
+    "url": "https://sports.yahoo.com/soccer/articles/cunha-ligt-e-ko-mauricio-142140112.html",
+    "published": "2027-01-01",
+    "about": [
      419
     ]
    }
@@ -549,7 +714,32 @@
     "published": "2026-12-31"
    }
   ],
+  "SUN": [
+   {
+    "kind": "return",
+    "strength": "confirmed",
+    "text": "N.Angulo is back from his ban.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2027/01/01/fpl-gameweek-19-team-news-fridays-live-injury-updates",
+    "published": "2027-01-01",
+    "about": [
+     551
+    ]
+   }
+  ],
   "TOT": [
+   {
+    "kind": "return",
+    "strength": "confirmed",
+    "text": "De Zerbi thinks Kudus (small knee problem) and Tonali (temperature) will be fit for Man City. He speaks again on 2 January.",
+    "source": "Evening Standard, via Yahoo Sports",
+    "url": "https://uk.sports.yahoo.com/news/tottenham-xi-vs-man-city-132814124.html",
+    "published": "2027-01-01",
+    "about": [
+     512,
+     455
+    ]
+   },
    {
     "kind": "suspension",
     "strength": "confirmed",
@@ -590,15 +780,44 @@
       20
      ],
      [
-      26
+      25
+     ]
+    ]
+   },
+   {
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
+    "rows": [
+     [
+      1
+     ],
+     [
+      8,
+      4,
+      31,
+      10
+     ],
+     [
+      7,
+      13
+     ],
+     [
+      14,
+      15,
+      20
+     ],
+     [
+      25
      ]
     ]
    },
    {
     "source": "Sports Mole (Arsenal v Ipswich)",
-    "url": "https://sportsmole.co.uk/football/arsenal/predicted-lineups/declan-dropped-dowman-starts-predicted-arsenal-xi-vs-ipswich_612164.html",
+    "url": "https://www.sportsmole.co.uk/football/arsenal/injury-news/team-news/arsenal-vs-ipswich-injury-suspension-list-predicted-xis_612167.html",
     "read": "2027-01-01",
-    "published": "2026-12-31",
+    "published": "2027-01-01",
     "rows": [
      [
       1
@@ -624,8 +843,8 @@
     ]
    },
    {
-    "source": "The False 9 (Arsenal v Ipswich)",
-    "url": "https://thefalse9.com/2026/12/arsenal-vs-ipswich-town-lineups-team-news-saka-akpom-2-january.html",
+    "source": "Evening Standard (Arsenal v Ipswich)",
+    "url": "https://www.standard.co.uk/sport/football/arsenal-fc-xi-vs-ipswich-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1310851.html",
     "read": "2027-01-01",
     "published": "2027-01-01",
     "rows": [
@@ -635,18 +854,20 @@
      [
       8,
       4,
-      6,
+      31,
       10
      ],
      [
-      19,
-      13,
-      15
+      452,
+      19
      ],
      [
-      557,
-      26,
-      16
+      14,
+      15,
+      20
+     ],
+     [
+      25
      ]
     ]
    }
@@ -675,6 +896,64 @@
       53,
       45,
       52
+     ],
+     [
+      166
+     ]
+    ]
+   },
+   {
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
+    "rows": [
+     [
+      597
+     ],
+     [
+      36,
+      34,
+      630,
+      32
+     ],
+     [
+      54,
+      47
+     ],
+     [
+      53,
+      45,
+      52
+     ],
+     [
+      166
+     ]
+    ]
+   },
+   {
+    "source": "Read Aston Villa (Bournemouth v Villa)",
+    "url": "https://readastonvilla.com/2027/01/01/bournemouth-vs-aston-villa-emery-preview/",
+    "read": "2027-01-01",
+    "published": "2027-01-01",
+    "rows": [
+     [
+      597
+     ],
+     [
+      36,
+      34,
+      630,
+      32
+     ],
+     [
+      54,
+      47
+     ],
+     [
+      52,
+      53,
+      45
      ],
      [
       166
@@ -713,8 +992,8 @@
     ]
    },
    {
-    "source": "Sports Mole (Brighton v Man Utd)",
-    "url": "https://www.sportsmole.co.uk/football/man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
     "read": "2027-01-01",
     "published": "2026-12-31",
     "rows": [
@@ -728,12 +1007,12 @@
       113
      ],
      [
-      639,
-      124
+      124,
+      639
      ],
      [
       115,
-      123,
+      129,
       127
      ],
      [
@@ -766,6 +1045,35 @@
       68,
       70,
       74
+     ],
+     [
+      79
+     ]
+    ]
+   },
+   {
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
+    "rows": [
+     [
+      57
+     ],
+     [
+      61,
+      566,
+      60,
+      64
+     ],
+     [
+      69,
+      73
+     ],
+     [
+      68,
+      70,
+      67
      ],
      [
       79
@@ -804,8 +1112,8 @@
     ]
    },
    {
-    "source": "Sports Mole (Brentford v Palace)",
-    "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-crystal-palace-prediction-team-news-lineups_612172.html",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
     "read": "2027-01-01",
     "published": "2026-12-31",
     "rows": [
@@ -862,6 +1170,64 @@
       165
      ]
     ]
+   },
+   {
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
+    "rows": [
+     [
+      28
+     ],
+     [
+      583,
+      149,
+      151,
+      144
+     ],
+     [
+      161,
+      159
+     ],
+     [
+      156,
+      40,
+      154
+     ],
+     [
+      165
+     ]
+    ]
+   },
+   {
+    "source": "Evening Standard (Chelsea v Newcastle)",
+    "url": "https://www.aol.co.uk/articles/chelsea-xi-vs-newcastle-confirmed-170647000.html",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
+    "rows": [
+     [
+      28
+     ],
+     [
+      583,
+      149,
+      200,
+      144
+     ],
+     [
+      161,
+      159
+     ],
+     [
+      156,
+      154,
+      40
+     ],
+     [
+      165
+     ]
+    ]
    }
   ],
   "COV": [
@@ -881,8 +1247,8 @@
       175
      ],
      [
-      188,
-      575
+      584,
+      188
      ],
      [
       185,
@@ -891,6 +1257,35 @@
      ],
      [
       194
+     ]
+    ]
+   },
+   {
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
+    "rows": [
+     [
+      110
+     ],
+     [
+      91,
+      173,
+      182
+     ],
+     [
+      656,
+      584,
+      188,
+      175
+     ],
+     [
+      186,
+      575
+     ],
+     [
+      599
      ]
     ]
    }
@@ -926,8 +1321,8 @@
     ]
    },
    {
-    "source": "Sports Mole (Brentford v Palace)",
-    "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-crystal-palace-prediction-team-news-lineups_612172.html",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
     "read": "2027-01-01",
     "published": "2026-12-31",
     "rows": [
@@ -935,13 +1330,13 @@
       198
      ],
      [
-      202,
+      203,
       153,
-      203
+      202
      ],
      [
       204,
-      213,
+      212,
       210,
       588
      ],
@@ -986,8 +1381,8 @@
     ]
    },
    {
-    "source": "Sports Mole (Leeds v Everton)",
-    "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
     "read": "2027-01-01",
     "published": "2026-12-31",
     "rows": [
@@ -1005,41 +1400,12 @@
       244
      ],
      [
-      238,
+      242,
       236,
       243
      ],
      [
-      249
-     ]
-    ]
-   },
-   {
-    "source": "Last Word on Sports (Leeds v Everton)",
-    "url": "https://lastwordonsports.com/football/2026/12/31/leeds-united-vs-everton/",
-    "read": "2027-01-01",
-    "published": "2026-12-31",
-    "rows": [
-     [
-      226
-     ],
-     [
-      233,
-      230,
-      229,
-      232
-     ],
-     [
-      239,
-      244
-     ],
-     [
-      238,
-      236,
-      246
-     ],
-     [
-      249
+      209
      ]
     ]
    }
@@ -1073,6 +1439,35 @@
       271
      ]
     ]
+   },
+   {
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
+    "rows": [
+     [
+      250
+     ],
+     [
+      254,
+      257,
+      650,
+      256
+     ],
+     [
+      580,
+      265
+     ],
+     [
+      261,
+      635,
+      258
+     ],
+     [
+      271
+     ]
+    ]
    }
   ],
   "HUL": [
@@ -1087,10 +1482,36 @@
      ],
      [
       280,
+      585,
       277,
-      278,
       279,
       638
+     ],
+     [
+      642,
+      290,
+      289,
+      589
+     ],
+     [
+      617
+     ]
+    ]
+   },
+   {
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
+    "rows": [
+     [
+      572
+     ],
+     [
+      638,
+      277,
+      279,
+      280
      ],
      [
       290,
@@ -1098,8 +1519,9 @@
       289
      ],
      [
-      340,
-      617
+      617,
+      632,
+      286
      ]
     ]
    }
@@ -1133,6 +1555,64 @@
       316
      ]
     ]
+   },
+   {
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
+    "rows": [
+     [
+      300
+     ],
+     [
+      306,
+      259,
+      304
+     ],
+     [
+      305,
+      571,
+      310,
+      592
+     ],
+     [
+      591,
+      315
+     ],
+     [
+      316
+     ]
+    ]
+   },
+   {
+    "source": "Sports Mole (Arsenal v Ipswich)",
+    "url": "https://www.sportsmole.co.uk/football/arsenal/injury-news/team-news/arsenal-vs-ipswich-injury-suspension-list-predicted-xis_612167.html",
+    "read": "2027-01-01",
+    "published": "2027-01-01",
+    "rows": [
+     [
+      300
+     ],
+     [
+      305,
+      259,
+      304,
+      592
+     ],
+     [
+      571,
+      310
+     ],
+     [
+      313,
+      591,
+      315
+     ],
+     [
+      316
+     ]
+    ]
    }
   ],
   "LEE": [
@@ -1146,53 +1626,26 @@
       385
      ],
      [
-      331,
       334,
       598,
-      329,
-      330
+      332
      ],
      [
-      339,
+      331,
       345,
       338,
-      260
-     ],
-     [
-      346
-     ]
-    ]
-   },
-   {
-    "source": "Sports Mole (Leeds v Everton)",
-    "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
-    "read": "2027-01-01",
-    "published": "2026-12-31",
-    "rows": [
-     [
-      385
-     ],
-     [
-      334,
-      598,
-      329
-     ],
-     [
-      332,
-      335,
-      338,
       330
      ],
      [
-      260,
+      347,
       346,
-      339
+      260
      ]
     ]
    },
    {
-    "source": "Last Word on Sports (Leeds v Everton)",
-    "url": "https://lastwordonsports.com/football/2026/12/31/leeds-united-vs-everton/",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
     "read": "2027-01-01",
     "published": "2026-12-31",
     "rows": [
@@ -1206,13 +1659,13 @@
      ],
      [
       331,
-      338,
       345,
+      338,
       330
      ],
      [
       260,
-      335
+      339
      ],
      [
       346
@@ -1251,10 +1704,10 @@
     ]
    },
    {
-    "source": "Sports Mole (Liverpool v Coventry)",
-    "url": "https://www.sportsmole.co.uk/football/liverpool/predicted-lineups/iraola-reinstates-defender-after-suspension-liverpool-predicted-xi-vs-coventry_612267.html",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
     "read": "2027-01-01",
-    "published": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       350
@@ -1262,17 +1715,17 @@
      [
       358,
       362,
-      579,
-      368
+      359,
+      579
      ],
      [
-      375,
-      372
+      372,
+      368
      ],
      [
       369,
       366,
-      357
+      377
      ],
      [
       379
@@ -1309,6 +1762,35 @@
       411
      ]
     ]
+   },
+   {
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
+    "rows": [
+     [
+      587
+     ],
+     [
+      391,
+      390,
+      388,
+      393
+     ],
+     [
+      616,
+      481
+     ],
+     [
+      400,
+      155,
+      397
+     ],
+     [
+      411
+     ]
+    ]
    }
   ],
   "MUN": [
@@ -1332,7 +1814,7 @@
       43
      ],
      [
-      431,
+      417,
       426,
       427
      ],
@@ -1342,8 +1824,8 @@
     ]
    },
    {
-    "source": "Sports Mole (Brighton v Man Utd)",
-    "url": "https://www.sportsmole.co.uk/football/man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
     "read": "2027-01-01",
     "published": "2026-12-31",
     "rows": [
@@ -1351,17 +1833,17 @@
       412
      ],
      [
-      415,
+      417,
       423,
       418,
       422
      ],
      [
-      43,
-      432
+      432,
+      43
      ],
      [
-      431,
+      415,
       426,
       427
      ],
@@ -1400,6 +1882,35 @@
       634
      ]
     ]
+   },
+   {
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
+    "rows": [
+     [
+      567
+     ],
+     [
+      449,
+      447,
+      445,
+      659
+     ],
+     [
+      456,
+      405
+     ],
+     [
+      453,
+      458,
+      457
+     ],
+     [
+      634
+     ]
+    ]
    }
   ],
   "NFO": [
@@ -1433,8 +1944,8 @@
     ]
    },
    {
-    "source": "Sports Mole (Forest v Fulham)",
-    "url": "https://www.sportsmole.co.uk/football/nottingham-forest/relegation-battle/preview/nottm-forest-vs-fulham-prediction-team-news-lineups_612260.html",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
     "read": "2027-01-01",
     "published": "2026-12-31",
     "rows": [
@@ -1443,8 +1954,8 @@
      ],
      [
       472,
-      474,
-      581
+      581,
+      474
      ],
      [
       478,
@@ -1453,8 +1964,8 @@
       469
      ],
      [
-      491,
-      480
+      480,
+      491
      ],
      [
       167
@@ -1489,6 +2000,35 @@
       553
      ]
     ]
+   },
+   {
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
+    "rows": [
+     [
+      529
+     ],
+     [
+      539,
+      501,
+      533
+     ],
+     [
+      536,
+      545,
+      613,
+      534
+     ],
+     [
+      542,
+      551
+     ],
+     [
+      553
+     ]
+    ]
    }
   ],
   "TOT": [
@@ -1509,6 +2049,35 @@
      ],
      [
       525,
+      455
+     ],
+     [
+      514,
+      515,
+      512
+     ],
+     [
+      526
+     ]
+    ]
+   },
+   {
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/team-news",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
+    "rows": [
+     [
+      496
+     ],
+     [
+      506,
+      503,
+      112,
+      499
+     ],
+     [
+      516,
       455
      ],
      [
