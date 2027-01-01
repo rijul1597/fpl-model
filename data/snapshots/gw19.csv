@@ -85,7 +85,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 74,Brooks,BOU,MID,4.9,a,100.0,,0.587,0.073,10.7,1.7,1.7,15.0,,,0.587
 75,Christie,BOU,MID,5.0,s,0.0,Suspended until 5 Jan,0.0,0.0,0.0,0.0,0.8,3.875,,,0.0
 76,Tóth.A,BOU,MID,4.8,i,0.0,Hamstring injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
-77,Adli,BOU,MID,4.8,a,100.0,,0.971,0.18,19.9,1.3,1.3,9.5,,,0.971
+77,Adli,BOU,MID,4.8,d,75.0,Illness - 75% chance of playing,0.728,0.135,14.9,1.3,1.3,9.5,,,0.728
 78,Kroupi.Jr,BOU,MID,7.3,a,100.0,,2.112,0.367,35.9,1.8,1.8,4.5,,,2.112
 79,Evanilson,BOU,FWD,6.5,a,,,4.286,0.861,77.1,1.8,1.8,5.0,,,4.286
 80,Enes Ünal,BOU,FWD,5.5,u,0.0,Has joined Getafe permanently,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
@@ -337,7 +337,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 277,Egan,HUL,DEF,3.9,a,,,3.661,0.848,76.3,4.0,4.0,3.875,,,3.661
 278,Hughes,HUL,DEF,3.9,a,100.0,,0.344,0.025,6.5,0.0,0.0,0.0,,,0.344
 279,Ajayi,HUL,DEF,4.2,a,100.0,,3.616,0.993,85.6,4.2,4.2,4.222,,,3.616
-280,Coyle,HUL,DEF,4.0,d,75.0,Concussion - 75% chance of playing,1.869,0.576,53.9,1.3,1.7,2.929,100.0,Jakirovic says everything is fine with him after his concussion.,1.402
+280,Coyle,HUL,DEF,4.0,a,100.0,,1.869,0.576,53.9,1.7,1.7,2.929,,,1.869
 281,Drameh,HUL,DEF,4.0,u,0.0,Has joined Genoa permanently,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 282,Giles,HUL,DEF,4.0,a,100.0,,1.848,0.529,49.9,2.8,2.8,4.455,,,1.848
 283,Jacob,HUL,DEF,4.0,u,0.0,Has joined Newport County on loan until January,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
@@ -362,7 +362,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 563,Morita,HUL,MID,4.9,i,0.0,Groin injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,5.0,,,0.0
 572,Tzolakis,HUL,GKP,4.8,a,,,3.993,1.0,86.0,4.7,4.7,4.889,,,3.993
 574,Hjertø-Dahl,HUL,MID,4.7,a,,,0.374,0.047,8.4,0.7,0.7,0.0,,,0.374
-576,Stroud,HUL,MID,4.8,i,0.0,Calf injury - Unknown return date,0.0,0.0,0.0,0.0,0.2,2.4,,,0.0
+576,Stroud,HUL,MID,4.8,d,50.0,Calf injury - 50% chance of playing,0.749,0.184,18.0,0.1,0.2,2.4,,,0.749
 585,Herrington,HUL,DEF,3.9,a,,,1.072,0.216,23.0,1.0,1.0,4.0,,,1.072
 586,Mendy,HUL,DEF,4.1,i,0.0,Hamstring injury - Expected back 31 Jan,0.0,0.0,0.0,0.0,4.3,4.643,,,0.0
 589,Gourna-Douath,HUL,MID,4.9,a,100.0,,2.208,0.519,49.0,3.0,3.0,4.143,,,2.208
@@ -374,7 +374,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 645,Mouzakitis,HUL,MID,5.0,a,,,0.302,0.013,5.5,0.3,0.3,0.0,,,0.302
 692,Robinson,HUL,DEF,4.0,a,,,0.227,0.0,4.4,1.3,0.0,0.0,,,0.227
 259,Diop,IPS,DEF,3.8,a,,,2.678,0.982,84.9,2.4,2.4,2.056,,,2.678
-267,Lukić,IPS,MID,4.9,d,75.0,Unspecified injury - 75% chance of playing,0.57,0.173,16.0,1.0,1.4,2.385,25.0,Ipswich's interim manager Aluko doubts he'll be available at Arsenal (hamstring).,1.71
+267,Lukić,IPS,MID,4.9,d,50.0,Hamstring injury - 50% chance of playing,1.14,0.347,32.0,1.0,1.4,2.385,,,1.14
 300,Walton,IPS,GKP,4.4,a,,,2.699,0.916,80.6,2.2,2.2,2.286,,,2.699
 301,Palmer,IPS,GKP,3.8,a,,,0.211,0.0,4.4,0.0,0.0,0.0,,,0.211
 302,Button,IPS,GKP,3.9,a,,,0.211,0.0,4.4,0.0,0.0,0.0,,,0.211
@@ -447,9 +447,9 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 353,Pecsi,LIV,GKP,4.0,u,0.0,Has joined TSV Hartberg on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 354,Jaros,LIV,GKP,4.0,i,0.0,Knee injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 355,Davies,LIV,GKP,3.9,a,,,0.211,0.0,4.4,0.0,0.0,0.0,,,0.211
-356,Virgil,LIV,DEF,6.3,d,50.0,Knee injury - 50% chance of playing,1.599,0.289,27.0,0.2,0.5,4.0,,,1.599
+356,Virgil,LIV,DEF,6.3,d,25.0,Knee injury - 25% chance of playing,0.799,0.144,13.5,0.1,0.5,4.0,,,0.799
 357,Frimpong,LIV,DEF,5.1,a,100.0,,1.656,0.313,31.3,0.7,0.7,1.8,,,1.656
-358,Kerkez,LIV,DEF,5.2,a,100.0,,3.542,0.786,72.0,1.8,1.8,3.0,,,3.542
+358,Kerkez,LIV,DEF,5.2,d,75.0,Illness - 75% chance of playing,2.657,0.589,54.0,1.8,1.8,3.0,,,2.657
 359,Gomez,LIV,DEF,4.9,a,100.0,,1.437,0.213,22.7,2.0,2.0,8.0,,,1.437
 360,Bradley,LIV,DEF,4.9,i,0.0,Knee injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 361,Lucky,LIV,DEF,3.9,a,,,0.235,0.0,4.4,0.0,0.0,0.0,,,0.235
@@ -462,7 +462,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 368,Szoboszlai,LIV,MID,6.9,a,100.0,,5.186,0.871,77.7,5.0,5.0,5.2,,,5.186
 369,Ngumoha,LIV,MID,5.7,a,,,1.946,0.349,34.4,1.8,1.8,6.8,,,1.946
 370,Chiesa,LIV,MID,5.3,a,100.0,,0.334,0.016,5.8,1.2,1.2,0.0,,,0.334
-371,Gravenberch,LIV,MID,5.8,i,0.0,Foot injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,2.75,,,0.0
+371,Gravenberch,LIV,MID,5.8,d,50.0,Foot injury - 50% chance of playing,0.39,0.055,6.9,0.0,0.0,2.75,,,0.39
 372,Mac Allister,LIV,MID,5.4,a,100.0,,4.258,0.797,73.0,4.0,4.0,4.0,,,4.258
 373,C.Jones,LIV,MID,5.5,u,0.0,Has joined Internazionale permanently,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 374,Endo,LIV,MID,4.8,i,0.0,Muscular injury - Expected back 30 Jan,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
@@ -482,7 +482,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 688,Wright,LIV,FWD,4.5,a,,,0.331,0.0,4.4,0.0,0.0,0.0,,,0.331
 155,Enzo,MCI,MID,6.8,a,,,3.197,0.722,66.5,4.3,4.3,4.308,,,3.197
 237,Ndiaye,MCI,MID,5.6,a,,,2.746,0.654,60.6,3.0,3.0,4.143,,,2.746
-384,Donnarumma,MCI,GKP,5.3,a,,,3.419,0.875,78.0,2.7,2.7,3.059,,,3.419
+384,Donnarumma,MCI,GKP,5.3,a,,,1.709,0.438,39.0,2.7,2.7,3.059,50.0,Maresca says both keepers are ready and he'll pick at the end. Rulli started the last match.,3.419
 386,Bettinelli,MCI,GKP,4.4,a,,,0.211,0.0,4.4,0.0,0.0,0.0,,,0.211
 387,O'Reilly,MCI,DEF,6.1,a,100.0,,2.094,0.387,37.7,3.3,3.3,5.429,,,2.094
 388,Guéhi,MCI,DEF,5.8,a,100.0,,4.086,0.938,82.0,4.3,4.3,3.941,,,4.086
@@ -533,7 +533,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 425,Fredricson,MUN,DEF,4.0,u,0.0,Has joined Lausanne-Sport permanently,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 426,B.Fernandes,MUN,MID,11.8,a,100.0,,4.886,0.961,83.5,8.2,8.2,5.882,,,4.886
 427,Mbeumo,MUN,MID,7.5,a,,,3.902,0.845,76.1,3.7,3.7,4.375,,,3.902
-428,Cunha,MUN,MID,7.6,d,50.0,Unspecified injury - 50% chance of playing,0.922,0.187,18.2,1.4,2.7,6.3,,,0.922
+428,Cunha,MUN,MID,7.6,d,50.0,Unspecified injury - 50% chance of playing,0.461,0.093,9.1,1.4,2.7,6.3,25.0,"Pochettino says he is training, but still not with the group.",0.922
 429,Rashford,MUN,MID,6.9,a,100.0,,2.076,0.443,42.5,5.5,5.5,6.286,,,2.076
 430,Mount,MUN,MID,5.4,i,0.0,Unspecified injury - Unknown return date,0.0,0.0,0.0,0.0,2.0,4.0,,,0.0
 431,Amad,MUN,MID,5.6,a,100.0,,1.284,0.309,31.0,0.5,0.5,1.857,,,1.284
@@ -601,7 +601,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 479,Bindon,NFO,DEF,4.0,u,0.0,Has joined Charlton Athletic on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 480,Gibbs-White,NFO,MID,7.9,a,100.0,,5.624,0.965,83.8,4.3,4.3,4.706,,,5.624
 482,Hudson-Odoi,NFO,MID,5.7,a,100.0,,0.393,0.024,6.5,0.3,0.3,0.0,,,0.393
-483,Ndoye,NFO,MID,5.4,d,25.0,Thigh injury - 25% chance of playing,0.374,0.071,6.5,1.0,4.0,3.667,10.0,Glasner says it looks like he'll miss a couple of matches (hip).,0.936
+483,Ndoye,NFO,MID,5.4,d,25.0,Hip injury - 25% chance of playing,0.374,0.071,6.5,1.0,4.0,3.667,10.0,Glasner says it looks like he'll miss a couple of matches (hip).,0.936
 484,Hutchinson,NFO,MID,5.4,u,0.0,Has joined AC Milan on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 485,Bakwa,NFO,MID,5.5,u,0.0,Has joined Lille on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 486,McAtee,NFO,MID,5.5,a,100.0,,2.874,0.545,51.3,0.5,0.5,2.923,,,2.874
@@ -619,7 +619,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 147,Tosin,TOT,DEF,4.3,i,0.0,Calf injury - Expected back 6 Jan,0.0,0.0,0.0,0.0,0.0,1.5,,,0.0
 401,Marmoush,TOT,FWD,7.0,n,0.0,Ineligible to face parent club - Expected back 6 Jan,0.0,0.0,0.0,0.0,2.5,3.818,,,0.0
 403,Sávio,TOT,MID,6.4,i,0.0,Hamstring injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,2.75,,,0.0
-455,Tonali,TOT,MID,5.1,d,75.0,Illness - 75% chance of playing,2.02,0.547,50.3,1.1,1.5,3.067,,,2.02
+455,Tonali,TOT,MID,5.1,d,75.0,Illness - 75% chance of playing,2.424,0.656,60.4,1.1,1.5,3.067,90.0,De Zerbi said he only had a temperature and thinks he'll be fit for Man City. He speaks again on 2 January.,2.02
 494,Vicario,TOT,GKP,4.5,u,0.0,Has joined Juventus on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 495,Austin,TOT,GKP,4.0,i,0.0,Calf injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 496,Kinsky,TOT,GKP,4.5,a,,,3.446,1.0,86.0,3.5,3.5,4.111,,,3.446
@@ -636,7 +636,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 509,Byfield,TOT,DEF,4.0,a,,,0.223,0.0,4.4,0.0,0.0,0.0,,,0.223
 510,Rowswell,TOT,DEF,3.9,a,,,0.223,0.0,4.4,0.0,0.0,0.0,,,0.223
 511,Souza,TOT,DEF,4.0,u,0.0,Has joined FC Porto on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
-512,Kudus,TOT,MID,6.3,d,75.0,Knee injury - 75% chance of playing,2.118,0.529,48.8,2.5,3.3,4.818,,,2.118
+512,Kudus,TOT,MID,6.3,d,75.0,Knee injury - 75% chance of playing,2.541,0.634,58.5,2.5,3.3,4.818,90.0,De Zerbi called it a small knee problem and thinks he'll be fit for Man City. He speaks again on 2 January.,2.118
 513,Xavi,TOT,MID,5.9,i,0.0,Knee injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 514,Tel,TOT,MID,5.6,a,100.0,,1.563,0.4,38.8,1.5,1.5,4.125,,,1.563
 515,Maddison,TOT,MID,6.3,a,100.0,,2.631,0.544,51.2,3.8,3.8,6.875,,,2.631
@@ -670,14 +670,14 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 538,Hjelde,SUN,DEF,4.0,u,0.0,Has joined KV Mechelen on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
 539,O'Nien,SUN,DEF,3.9,a,,,4.292,0.843,75.9,5.0,5.0,4.917,,,4.292
 540,Masuaku,SUN,DEF,4.0,u,0.0,Has joined Konyaspor permanently,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
-541,Meunier,SUN,DEF,4.4,d,25.0,Muscular injury - 25% chance of playing,0.433,0.094,9.2,0.1,0.2,2.5,,,0.433
+541,Meunier,SUN,DEF,4.4,d,50.0,Muscular injury - 50% chance of playing,0.866,0.188,18.4,0.1,0.2,2.5,,,0.866
 542,E.Le Fée,SUN,MID,5.6,a,100.0,,2.314,0.428,41.2,0.2,0.2,4.25,,,2.314
 543,Diarra,SUN,MID,5.3,d,50.0,Unspecified injury - 50% chance of playing,0.524,0.107,11.4,0.5,1.0,6.5,,,0.524
 544,Xhaka,SUN,MID,5.2,i,0.0,Calf injury - Unknown return date,0.0,0.0,0.0,0.0,0.0,3.3,,,0.0
 545,Sadiki,SUN,MID,4.7,a,100.0,,2.967,0.815,74.1,3.5,3.5,3.188,,,2.967
 546,Adingra,SUN,MID,4.9,u,0.0,Has joined Ajax on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
-547,Mundle,SUN,MID,4.8,i,0.0,Knee injury - Expected back 2 Jan,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0
-548,Rigg,SUN,MID,4.7,d,50.0,Unspecified injury - 50% chance of playing,0.725,0.176,17.3,0.8,1.5,3.0,,,0.725
+547,Mundle,SUN,MID,4.8,d,50.0,Knee injury - 50% chance of playing,0.127,0.0,2.2,0.0,0.0,0.0,,,0.127
+548,Rigg,SUN,MID,4.7,d,75.0,Unspecified injury - 75% chance of playing,1.088,0.264,26.0,1.1,1.5,3.0,,,1.088
 549,Talbi,SUN,MID,5.2,i,0.0,Hamstring injury - Expected back 16 Jan,0.0,0.0,0.0,0.0,1.0,2.833,,,0.0
 550,Jocelin.T,SUN,MID,4.9,a,,,0.666,0.124,15.1,0.3,0.3,4.0,,,0.666
 551,N.Angulo,SUN,MID,4.9,a,100.0,,2.02,0.516,48.8,2.8,2.8,3.636,,,2.02
