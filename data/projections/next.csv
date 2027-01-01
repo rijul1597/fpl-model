@@ -337,7 +337,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 277,Egan,HUL,DEF,3.9,a,,,3.661,0.848,76.3,4.0,4.0,3.875,,,3.661,John Egan
 278,Hughes,HUL,DEF,3.9,a,100.0,,0.344,0.025,6.5,0.0,0.0,0.0,,,0.344,Charlie Hughes
 279,Ajayi,HUL,DEF,4.2,a,100.0,,3.616,0.993,85.6,4.2,4.2,4.222,,,3.616,Semi Ajayi
-280,Coyle,HUL,DEF,4.0,d,75.0,Concussion - 75% chance of playing,1.402,0.432,40.4,1.3,1.7,2.929,,,1.402,Lewie Coyle
+280,Coyle,HUL,DEF,4.0,d,75.0,Concussion - 75% chance of playing,1.869,0.576,53.9,1.3,1.7,2.929,100.0,Jakirovic says everything is fine with him after his concussion.,1.402,Lewie Coyle
 281,Drameh,HUL,DEF,4.0,u,0.0,Has joined Genoa permanently,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0,Cody Drameh
 282,Giles,HUL,DEF,4.0,a,100.0,,1.848,0.529,49.9,2.8,2.8,4.455,,,1.848,Ryan Giles
 283,Jacob,HUL,DEF,4.0,u,0.0,Has joined Newport County on loan until January,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0,Matty Jacob
@@ -374,7 +374,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 645,Mouzakitis,HUL,MID,5.0,a,,,0.302,0.013,5.5,0.3,0.3,0.0,,,0.302,Christos Mouzakitis
 692,Robinson,HUL,DEF,4.0,a,,,0.227,0.0,4.4,1.3,0.0,0.0,,,0.227,Ben Robinson
 259,Diop,IPS,DEF,3.8,a,,,2.678,0.982,84.9,2.4,2.4,2.056,,,2.678,Issa Diop
-267,Lukić,IPS,MID,4.9,d,75.0,Unspecified injury - 75% chance of playing,1.71,0.52,48.0,1.0,1.4,2.385,,,1.71,Saša Lukić
+267,Lukić,IPS,MID,4.9,d,75.0,Unspecified injury - 75% chance of playing,0.57,0.173,16.0,1.0,1.4,2.385,25.0,Ipswich's interim manager Aluko doubts he'll be available at Arsenal (hamstring).,1.71,Saša Lukić
 300,Walton,IPS,GKP,4.4,a,,,2.699,0.916,80.6,2.2,2.2,2.286,,,2.699,Christian Walton
 301,Palmer,IPS,GKP,3.8,a,,,0.211,0.0,4.4,0.0,0.0,0.0,,,0.211,Alex Palmer
 302,Button,IPS,GKP,3.9,a,,,0.211,0.0,4.4,0.0,0.0,0.0,,,0.211,David Button
@@ -419,7 +419,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 333,Bornauw,LEE,DEF,4.5,u,0.0,Has joined Hamburg SV on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0,Sebastiaan Bornauw
 334,Muharemović,LEE,DEF,5.6,a,,,5.261,1.0,86.0,4.3,4.3,5.111,,,5.261,Tarik Muharemović
 335,Stach,LEE,MID,5.9,a,100.0,,1.454,0.245,25.4,2.8,2.8,7.429,,,1.454,Anton Stach
-336,Okafor,LEE,MID,5.6,a,100.0,,2.305,0.511,48.4,1.0,1.0,4.727,,,2.305,Noah Okafor
+336,Okafor,LEE,MID,5.6,a,100.0,,1.152,0.256,24.2,1.0,1.0,4.727,50.0,"Farke has question marks over him after his first start since injury, and wants to see how he recovers.",2.305,Noah Okafor
 337,Aaronson,LEE,MID,5.1,i,0.0,Foot injury - Unknown return date,0.0,0.0,0.0,0.0,0.3,7.333,,,0.0,Brenden Aaronson
 338,Ampadu,LEE,MID,5.3,a,100.0,,3.652,0.889,78.9,2.7,2.7,3.529,,,3.652,Ethan Ampadu
 339,Longstaff,LEE,MID,4.8,a,,,2.918,0.717,66.0,3.5,3.5,5.333,,,2.918,Sean Longstaff
@@ -601,7 +601,7 @@ id,web_name,team,pos,price,status,chance,news,app_model,app_p60,app_xmins,fpl_ep
 479,Bindon,NFO,DEF,4.0,u,0.0,Has joined Charlton Athletic on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0,Tyler Bindon
 480,Gibbs-White,NFO,MID,7.9,a,100.0,,5.624,0.965,83.8,4.3,4.3,4.706,,,5.624,Morgan Gibbs-White
 482,Hudson-Odoi,NFO,MID,5.7,a,100.0,,0.393,0.024,6.5,0.3,0.3,0.0,,,0.393,Callum Hudson-Odoi
-483,Ndoye,NFO,MID,5.4,d,25.0,Thigh injury - 25% chance of playing,0.936,0.178,16.4,1.0,4.0,3.667,,,0.936,Dan Ndoye
+483,Ndoye,NFO,MID,5.4,d,25.0,Thigh injury - 25% chance of playing,0.374,0.071,6.5,1.0,4.0,3.667,10.0,Glasner says it looks like he'll miss a couple of matches (hip).,0.936,Dan Ndoye
 484,Hutchinson,NFO,MID,5.4,u,0.0,Has joined AC Milan on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0,Omari Hutchinson
 485,Bakwa,NFO,MID,5.5,u,0.0,Has joined Lille on loan for the rest of the season,0.0,0.0,0.0,0.0,0.0,0.0,,,0.0,Dilane Bakwa
 486,McAtee,NFO,MID,5.5,a,100.0,,2.874,0.545,51.3,0.5,0.5,2.923,,,2.874,James McAtee
