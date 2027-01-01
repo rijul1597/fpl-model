@@ -1,13 +1,14 @@
 {
-  "next_gw": 19,
-  "deadline": "2027-01-01T18:30:00Z",
+  "next_gw": 20,
+  "deadline": "2027-01-05T18:00:00Z",
   "model_version": "082b77ab1f56",
   "solver_commit": "ec65f5e2b2be34441cb4b2a9efafea1ec0fe3b79",
-  "news": "2027-01-01T16:37:09Z",
+  "news": null,
   "log": [
-    "News checked 2027-01-01T16:37:09Z: 6 of 9 changes in use.",
-    "Froze GW19 projections, 0.9h before the deadline."
+    "GW20 deadline in 90.2h; snapshots start 36h before it.",
+    "Planned team 7632746: GW20 Raya, O.Dango -> Trafford, Barnes; captain Haaland.",
+    "Planned team 895045: GW20 roll -> -; captain Haaland."
   ],
   "errors": [],
-  "last_change": "2027-01-01T17:34:27Z"
+  "last_change": "2027-01-01T23:49:56Z"
 }
