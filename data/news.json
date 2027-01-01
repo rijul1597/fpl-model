@@ -1,225 +1,565 @@
 {
  "format": 1,
- "gw": 18,
- "checked_at": "2026-12-28T00:32:56Z",
- "summary": "All clubs, evening of 27 December. Most managers haven't spoken yet.",
+ "gw": 19,
+ "checked_at": "2027-01-01T06:46:02Z",
+ "summary": "Eight managers have spoken about this gameweek: Brighton, Leeds, Bournemouth, Nott'm Forest, Everton, Hull, Crystal Palace and Ipswich. The other 12 clubs are still to come, with more press conferences on 1 January.",
  "players": {
-  "366": {
-   "chance": 85,
+  "336": {
+   "chance": 50,
    "strength": "confirmed",
-   "reason": "Ill before the Hull match: Iraola said he couldn't train the day before, and he only played the last 19 minutes. No update since.",
-   "source": "Liverpool FC",
-   "url": "https://liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
-   "published": "2026-12-26",
+   "reason": "Farke has question marks over him after his first start since injury, and wants to see how he recovers.",
+   "source": "Last Word on Sports",
+   "url": "https://lastwordonsports.com/football/2026/12/31/leeds-united-vs-everton/",
+   "published": "2026-12-31",
    "starter": false,
    "fpl_chance": 100,
-   "name": "Wirtz",
-   "team": "LIV"
+   "name": "Okafor",
+   "team": "LEE"
+  },
+  "280": {
+   "chance": 100,
+   "strength": "confirmed",
+   "reason": "Jakirovic says everything is fine with him after his concussion.",
+   "source": "Fantasy Football Scout",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+   "published": "2026-12-31",
+   "starter": false,
+   "fpl_chance": 75,
+   "name": "Coyle",
+   "team": "HUL"
+  },
+  "267": {
+   "chance": 25,
+   "strength": "confirmed",
+   "reason": "Ipswich's interim manager Aluko doubts he'll be available at Arsenal (hamstring).",
+   "source": "Fantasy Football Scout",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+   "published": "2026-12-31",
+   "starter": false,
+   "fpl_chance": 75,
+   "name": "Lukić",
+   "team": "IPS"
+  },
+  "483": {
+   "chance": 10,
+   "strength": "confirmed",
+   "reason": "Glasner says it looks like he'll miss a couple of matches (hip).",
+   "source": "Fantasy Football Scout",
+   "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+   "published": "2026-12-31",
+   "starter": false,
+   "fpl_chance": 25,
+   "name": "Ndoye",
+   "team": "NFO"
   }
  },
  "clubs": {
   "ARS": [
    {
     "kind": "return",
-    "strength": "confirmed",
-    "text": "Saka is ahead of schedule, but Arsenal want to see him train before deciding on Fulham. He hasn't played since 21 October.",
-    "source": "Sports Mole",
-    "url": "https://sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
-    "published": "2026-12-27"
+    "strength": "rumour",
+    "text": "Saka is expected to be close to a return, but this preview has him on the bench at best. Arsenal haven't confirmed it.",
+    "source": "The False 9",
+    "url": "https://thefalse9.com/2026/12/arsenal-vs-ipswich-town-lineups-team-news-saka-akpom-2-january.html",
+    "published": "2027-01-01",
+    "about": [
+     12
+    ]
    },
    {
-    "kind": "injury",
-    "strength": "confirmed",
-    "text": "Lewis-Skelly missed the Crystal Palace match with a back problem.",
-    "source": "Sports Mole, via 1001rss",
-    "url": "https://1001rss.com/article/4828051-arsenal-injury-news-vs-crystal-palace-reason-for-new-absence-at-selhurst-park-revealed-as-return-timeframe-assessed",
-    "published": "2026-12-27"
+    "kind": "lineup",
+    "strength": "rumour",
+    "text": "Previews disagree on Rice: Sports Mole rests him for Zubimendi, while The False 9 and The Draft Society start him.",
+    "source": "Sports Mole",
+    "url": "https://sportsmole.co.uk/football/arsenal/predicted-lineups/declan-dropped-dowman-starts-predicted-arsenal-xi-vs-ipswich_612164.html",
+    "published": "2026-12-31"
+   },
+   {
+    "kind": "lineup",
+    "strength": "rumour",
+    "text": "Dowman is tipped to start ahead of Madueke on the right, though The False 9 picks Madueke.",
+    "source": "Sports Mole",
+    "url": "https://sportsmole.co.uk/football/arsenal/predicted-lineups/declan-dropped-dowman-starts-predicted-arsenal-xi-vs-ipswich_612164.html",
+    "published": "2026-12-31"
    }
   ],
   "AVL": [
    {
-    "kind": "lineup",
-    "strength": "rumour",
-    "text": "N.Jackson is predicted to lead the attack against Liverpool. Alysson and Lindelöf are both rated touch and go.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/us/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
-    "published": "2026-12-26"
+    "kind": "suspension",
+    "strength": "confirmed",
+    "text": "Mings is banned after his red card at Liverpool.",
+    "source": "The Analyst",
+    "url": "https://theanalyst.com/articles/bournemouth-vs-aston-villa-prediction-premier-league-preview-01-2027",
+    "published": "2026-12-31",
+    "about": [
+     33
+    ]
+   },
+   {
+    "kind": "return",
+    "strength": "confirmed",
+    "text": "João Gomes is available again after his ban.",
+    "source": "The Analyst",
+    "url": "https://theanalyst.com/articles/bournemouth-vs-aston-villa-prediction-premier-league-preview-01-2027",
+    "published": "2026-12-31",
+    "about": [
+     54
+    ]
+   }
+  ],
+  "BHA": [
+   {
+    "kind": "rotation",
+    "strength": "confirmed",
+    "text": "Hürzeler says Groß and Vušković will need a break at some point, but not when. Both have started every league match.",
+    "source": "Brighton",
+    "url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-manchester-united-press-conference",
+    "published": "2026-12-31",
+    "about": [
+     124,
+     504
+    ]
+   },
+   {
+    "kind": "return",
+    "strength": "confirmed",
+    "text": "Boscagli is available again.",
+    "source": "Brighton",
+    "url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-manchester-united-press-conference",
+    "published": "2026-12-31",
+    "about": [
+     114
+    ]
+   },
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "Dunk is still out and expected back in the first two weeks of January.",
+    "source": "Brighton",
+    "url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-manchester-united-press-conference",
+    "published": "2026-12-31",
+    "about": [
+     116
+    ]
+   },
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "Mitoma won't be back in the squad within the next week or two.",
+    "source": "Brighton",
+    "url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-manchester-united-press-conference",
+    "published": "2026-12-31",
+    "about": [
+     121
+    ]
+   },
+   {
+    "kind": "return",
+    "strength": "confirmed",
+    "text": "Hürzeler says it is too early for Tzimas this weekend.",
+    "source": "Brighton",
+    "url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-manchester-united-press-conference",
+    "published": "2026-12-31",
+    "about": [
+     137
+    ]
    }
   ],
   "BOU": [
    {
-    "kind": "lineup",
-    "strength": "rumour",
-    "text": "Tavernier and Evanilson are both expected to start at Crystal Palace.",
-    "source": "Squawka",
-    "url": "https://www.squawka.com/us/news/premier-league/match-preview-crystal-palace-vs-bournemouth-30-12-26-premier-league/",
-    "published": "2026-12-27"
-   }
-  ],
-  "CHE": [
-   {
     "kind": "injury",
     "strength": "confirmed",
-    "text": "Alonso says João Pedro felt something in his knee and they have to wait. He seemed to be moving fine after the match.",
-    "source": "Fantasy Football Scout",
-    "url": "https://www.fantasyfootballscout.co.uk/2026/12/27/fpl-notes-pedro-injury-latest-will-rudoni-be-fit-for-gameweek-18",
-    "published": "2026-12-27"
+    "text": "Hill avoided concussion after a head clash at Crystal Palace. Rose wants one more assessment before deciding, and Diakité would come in.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/bournemouth/injury-news/news/rose-delivers-triple-bournemouth-fitness-update-ahead-of-villa-fixture_612239.html",
+    "published": "2026-12-31",
+    "about": [
+     60
+    ]
    },
    {
     "kind": "rotation",
     "strength": "confirmed",
-    "text": "Caicedo came off late at Coventry only to manage his minutes. Alonso says he isn't injured.",
+    "text": "Tavernier started on the bench at Crystal Palace as Rose made four changes. Rose didn't explain it or say whether he starts against Villa.",
     "source": "Fantasy Football Scout",
-    "url": "https://www.fantasyfootballscout.co.uk/2026/12/27/fpl-notes-pedro-injury-latest-will-rudoni-be-fit-for-gameweek-18",
-    "published": "2026-12-27"
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-notes-hill-injury-boost-tavernier-a-sub-kluivert-still-on-pens",
+    "published": "2026-12-31",
+    "about": [
+     68
+    ]
+   },
+   {
+    "kind": "suspension",
+    "strength": "confirmed",
+    "text": "Christie misses the Villa match after his fifth booking.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     75
+    ]
+   },
+   {
+    "kind": "return",
+    "strength": "confirmed",
+    "text": "Rose thinks Adli is ready again after illness.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     77
+    ]
+   },
+   {
+    "kind": "return",
+    "strength": "confirmed",
+    "text": "Truffert is back from his ban.",
+    "source": "The Analyst",
+    "url": "https://theanalyst.com/articles/bournemouth-vs-aston-villa-prediction-premier-league-preview-01-2027",
+    "published": "2026-12-31",
+    "about": [
+     61
+    ]
    }
   ],
-  "COV": [
+  "BRE": [
+   {
+    "kind": "lineup",
+    "strength": "rumour",
+    "text": "Andrews may keep the same side or rotate. Sangaré, O.Dango and Carvalho are all pushing to start.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-crystal-palace-prediction-team-news-lineups_612172.html",
+    "published": "2026-12-31"
+   }
+  ],
+  "CRY": [
+   {
+    "kind": "suspension",
+    "strength": "confirmed",
+    "text": "Kamada is banned for the Brentford match after his fifth booking.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     214
+    ]
+   },
    {
     "kind": "injury",
     "strength": "confirmed",
-    "text": "Rudoni has bad bone bruising in his shoulder and is still in pain, so Lampard isn't sure he'll be ready for Brentford.",
+    "text": "Frank says I.Sarr is probably still a week or two away.",
     "source": "Fantasy Football Scout",
-    "url": "https://www.fantasyfootballscout.co.uk/2026/12/27/fpl-notes-pedro-injury-latest-will-rudoni-be-fit-for-gameweek-18",
-    "published": "2026-12-27"
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     208
+    ]
+   },
+   {
+    "kind": "return",
+    "strength": "confirmed",
+    "text": "Frank hoped to have Timber back in training on 1 January.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     644
+    ]
+   },
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "Chilwell is a few weeks away.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     643
+    ]
    }
   ],
   "EVE": [
    {
-    "kind": "lineup",
-    "strength": "rumour",
-    "text": "Barry is predicted to start up front against Man City, with Dibling, Dewsbury-Hall and George behind him.",
-    "source": "Africa Soccer",
-    "url": "https://africasoccer.com/everton-and-manchester-city-reveal-expected-line-ups-for-premier-league-meeting/",
-    "published": "2026-12-27"
-   }
-  ],
-  "FUL": [
+    "kind": "return",
+    "strength": "confirmed",
+    "text": "Grealish can play again after being ineligible against Man City.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     238
+    ]
+   },
    {
     "kind": "return",
     "strength": "confirmed",
-    "text": "Robinson should be back from his one-match ban against Arsenal.",
-    "source": "Fox Sports",
-    "url": "https://www.foxsports.com/soccer/fulham-team",
-    "published": "2026-12-26"
+    "text": "Moyes says Armstrong is fine after cramp.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     244
+    ]
+   },
+   {
+    "kind": "lineup",
+    "strength": "rumour",
+    "text": "Barry was benched against Man City, but is predicted to return up front at Leeds.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+    "published": "2026-12-31"
    }
   ],
   "HUL": [
    {
-    "kind": "injury",
+    "kind": "return",
     "strength": "confirmed",
-    "text": "Mendy went off with a hamstring problem against Liverpool.",
-    "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
-    "published": "2026-12-27"
+    "text": "Jakirovic says everything is fine with Coyle after his concussion.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     280
+    ]
    },
    {
-    "kind": "lineup",
-    "strength": "rumour",
-    "text": "With several full-backs out, Belloumi and Thomas may have to play as wing-backs against Leeds.",
-    "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
-    "published": "2026-12-27"
+    "kind": "return",
+    "strength": "confirmed",
+    "text": "Norton-Cuffy and Gourna-Douath are back from one-match bans.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     638,
+     589
+    ]
+   },
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "The Sunderland match may come too soon for Stroud.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     576
+    ]
+   }
+  ],
+  "IPS": [
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "Aluko doubts Lukić will be available at Arsenal because of his hamstring.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     267
+    ]
+   },
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "Palacios and Furlong are getting closer, but weren't yet back in team training.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     619,
+     308
+    ]
    }
   ],
   "LEE": [
    {
-    "kind": "lineup",
-    "strength": "rumour",
-    "text": "Calvert-Lewin, Muharemović and Trafford are all predicted to start at Hull.",
-    "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
-    "published": "2026-12-27"
-   },
-   {
-    "kind": "return",
-    "strength": "confirmed",
-    "text": "Ampadu can play again after his one-match ban.",
-    "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
-    "published": "2026-12-27"
-   }
-  ],
-  "LIV": [
-   {
     "kind": "injury",
     "strength": "confirmed",
-    "text": "Wirtz was ill before the Hull match and couldn't train the day before. He came on for the last 19 minutes.",
-    "source": "Liverpool FC",
-    "url": "https://liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
-    "published": "2026-12-26"
-   },
-   {
-    "kind": "return",
-    "strength": "rumour",
-    "text": "Gakpo and Barcola missed Hull and are hoped to be back at Aston Villa.",
-    "source": "This Is Anfield",
-    "url": "https://www.thisisanfield.com/2026/12/why-bradley-barcola-cody-gakpo-florian-wirtz-not-liverpool-squad-vs-hull/",
-    "published": "2026-12-26"
-   }
-  ],
-  "MCI": [
-   {
-    "kind": "lineup",
-    "strength": "rumour",
-    "text": "Haaland is in the predicted eleven at Everton.",
-    "source": "Africa Soccer",
-    "url": "https://africasoccer.com/everton-and-manchester-city-reveal-expected-line-ups-for-premier-league-meeting/",
-    "published": "2026-12-27"
+    "text": "Farke has question marks over Okafor, who made his first start since injury on 29 December.",
+    "source": "Last Word on Sports",
+    "url": "https://lastwordonsports.com/football/2026/12/31/leeds-united-vs-everton/",
+    "published": "2026-12-31",
+    "about": [
+     336
+    ]
    },
    {
     "kind": "rotation",
     "strength": "rumour",
-    "text": "Maresca has said he is thinking about resting Haaland at some point, though this preview doubts it will be at Everton.",
-    "source": "fpl.page",
-    "url": "https://fpl.page/article/fpl-gw18-best-players-to-buy-2627",
-    "published": "2026-12-27"
+    "text": "Rodon, Stach and Gudmundsson are recently back from injury and could be rested.",
+    "source": "Last Word on Sports",
+    "url": "https://lastwordonsports.com/football/2026/12/31/leeds-united-vs-everton/",
+    "published": "2026-12-31",
+    "about": [
+     329,
+     335,
+     331
+    ]
+   },
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "Farke says Aaronson is still out.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     337
+    ]
+   },
+   {
+    "kind": "lineup",
+    "strength": "rumour",
+    "text": "Sports Mole expects changes: Stach and Wilson in, with Justin at left wing-back instead of Gudmundsson.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+    "published": "2026-12-31"
+   }
+  ],
+  "LIV": [
+   {
+    "kind": "return",
+    "strength": "confirmed",
+    "text": "Kerkez is back from his one-match ban and predicted to start.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/liverpool/predicted-lineups/iraola-reinstates-defender-after-suspension-liverpool-predicted-xi-vs-coventry_612267.html",
+    "published": "2027-01-01",
+    "about": [
+     358
+    ]
+   },
+   {
+    "kind": "injury",
+    "strength": "rumour",
+    "text": "Van Dijk (knee), Gakpo (illness), Muñoz (illness) and Barcola are all rated doubtful for Coventry.",
+    "source": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/liverpool/predicted-lineups/iraola-reinstates-defender-after-suspension-liverpool-predicted-xi-vs-coventry_612267.html",
+    "published": "2027-01-01",
+    "about": [
+     356,
+     367,
+     377,
+     627
+    ]
+   }
+  ],
+  "MCI": [
+   {
+    "kind": "rotation",
+    "strength": "confirmed",
+    "text": "Maresca says Haaland needs a rest at some point, but that four days before the next match gives him time to recover.",
+    "source": "CityXtra, via Yahoo Sports",
+    "url": "https://sports.yahoo.com/soccer/articles/erling-haaland-absence-man-city-130030917.html",
+    "published": "2026-12-30",
+    "about": [
+     411
+    ]
    }
   ],
   "MUN": [
    {
     "kind": "injury",
     "strength": "confirmed",
-    "text": "Dorgu asked to come off against Nottingham Forest, and his fitness for Sunderland isn't known yet.",
+    "text": "Pochettino says Mount will be out for a few weeks with a small injury.",
+    "source": "The False 9, quoting MUTV",
+    "url": "https://thefalse9.com/2026/12/brighton-vs-man-utd-lineups-team-news-santos-cunha-2-january.html",
+    "published": "2027-01-01",
+    "about": [
+     430
+    ]
+   },
+   {
+    "kind": "suspension",
+    "strength": "confirmed",
+    "text": "Andrey Santos is banned for the Brighton match.",
     "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
-    "published": "2026-12-27"
+    "url": "https://www.sportsmole.co.uk/football/man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html",
+    "published": "2026-12-31",
+    "about": [
+     162
+    ]
+   },
+   {
+    "kind": "injury",
+    "strength": "rumour",
+    "text": "Cunha, De Ligt and Martinez are all rated doubtful. None was in the squad on 30 December.",
+    "source": "The False 9",
+    "url": "https://thefalse9.com/2026/12/brighton-vs-man-utd-lineups-team-news-santos-cunha-2-january.html",
+    "published": "2027-01-01",
+    "about": [
+     428,
+     416,
+     419
+    ]
+   }
+  ],
+  "NEW": [
+   {
+    "kind": "suspension",
+    "strength": "confirmed",
+    "text": "Burn is banned for the Chelsea match.",
+    "source": "Squawka",
+    "url": "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/",
+    "published": "2026-12-31",
+    "about": [
+     448
+    ]
+   }
+  ],
+  "NFO": [
+   {
+    "kind": "injury",
+    "strength": "confirmed",
+    "text": "Glasner says it looks like Ndoye will miss a couple of matches with his hip problem.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     483
+    ]
    },
    {
     "kind": "injury",
     "strength": "confirmed",
-    "text": "Šeško may not return until later in January than United had hoped.",
-    "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
-    "published": "2026-12-27"
-   }
-  ],
-  "SUN": [
+    "text": "Milenković twisted his ankle in a warm-up. Glasner hopes he can play against Fulham.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     471
+    ]
+   },
    {
-    "kind": "suspension",
+    "kind": "return",
     "strength": "confirmed",
-    "text": "N.Angulo is banned for Man Utd, and Brobbey, Talbi and Isidor all have injuries, so Sunderland are short up front.",
-    "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/man-utd/news/sunderland-suspension-hands-man-utd-early-boost_611841.html",
-    "published": "2026-12-26"
+    "text": "Glasner hopes Diomande will be over his illness.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31",
+    "about": [
+     581
+    ]
+   },
+   {
+    "kind": "rotation",
+    "strength": "confirmed",
+    "text": "Glasner says he may have to rotate a little. He didn't name anyone.",
+    "source": "Fantasy Football Scout",
+    "url": "https://www.fantasyfootballscout.co.uk/2026/12/31/fpl-gameweek-19-team-news-thursdays-live-injury-updates",
+    "published": "2026-12-31"
    }
   ],
   "TOT": [
    {
-    "kind": "rotation",
-    "strength": "rumour",
-    "text": "Maddison may start on the bench against Brighton to manage his minutes, with Bergvall the likely replacement.",
-    "source": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/could-maddisons-minutes-be-managed-how-spurs-could-line-up-against-brighton_611904.html",
-    "published": "2026-12-27"
-   },
-   {
-    "kind": "rotation",
-    "strength": "rumour",
-    "text": "Robertson is tipped to replace Udogie at left-back, and Porro's place isn't safe.",
-    "source": "Brit Brief",
-    "url": "https://britbrief.co.uk/sports/football/tottenham-vs-brighton-predicted-xi-maddison-doubt.html",
-    "published": "2026-12-27"
+    "kind": "suspension",
+    "strength": "confirmed",
+    "text": "Marmoush can't play against Man City, his parent club.",
+    "source": "Squawka",
+    "url": "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/",
+    "published": "2026-12-31",
+    "about": [
+     401
+    ]
    }
   ]
  },
@@ -228,14 +568,14 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       1
      ],
      [
-      9,
+      8,
       4,
       31,
       10
@@ -247,7 +587,7 @@
      [
       557,
       15,
-      16
+      20
      ],
      [
       26
@@ -255,31 +595,58 @@
     ]
    },
    {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
+    "source": "Sports Mole (Arsenal v Ipswich)",
+    "url": "https://sportsmole.co.uk/football/arsenal/predicted-lineups/declan-dropped-dowman-starts-predicted-arsenal-xi-vs-ipswich_612164.html",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       1
      ],
      [
       9,
-      31,
       4,
-      5
+      31,
+      10
      ],
      [
-      13,
+      19,
       452
      ],
      [
-      14,
+      557,
       15,
-      16
+      20
      ],
      [
-      25
+      26
+     ]
+    ]
+   },
+   {
+    "source": "The False 9 (Arsenal v Ipswich)",
+    "url": "https://thefalse9.com/2026/12/arsenal-vs-ipswich-town-lineups-team-news-saka-akpom-2-january.html",
+    "read": "2027-01-01",
+    "published": "2027-01-01",
+    "rows": [
+     [
+      1
+     ],
+     [
+      8,
+      4,
+      6,
+      10
+     ],
+     [
+      19,
+      13,
+      15
+     ],
+     [
+      557,
+      26,
+      16
      ]
     ]
    }
@@ -288,8 +655,8 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       597
@@ -301,42 +668,13 @@
       32
      ],
      [
-      46,
+      54,
       47
      ],
      [
       53,
-      41,
-      45
-     ],
-     [
-      166
-     ]
-    ]
-   },
-   {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
-    "rows": [
-     [
-      597
-     ],
-     [
-      36,
-      630,
-      33,
-      32
-     ],
-     [
-      47,
-      46
-     ],
-     [
-      53,
-      41,
-      45
+      45,
+      52
      ],
      [
       166
@@ -348,8 +686,8 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       109
@@ -370,15 +708,15 @@
       127
      ],
      [
-      138
+      125
      ]
     ]
    },
    {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
+    "source": "Sports Mole (Brighton v Man Utd)",
+    "url": "https://www.sportsmole.co.uk/football/man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       109
@@ -408,55 +746,26 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       57
      ],
      [
-      66,
+      61,
       566,
       60,
       64
      ],
      [
-      75,
+      69,
       73
      ],
      [
       68,
       70,
-      77
-     ],
-     [
-      79
-     ]
-    ]
-   },
-   {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
-    "rows": [
-     [
-      57
-     ],
-     [
-      66,
-      566,
-      60,
-      64
-     ],
-     [
-      73,
-      69
-     ],
-     [
-      77,
-      68,
-      67
+      74
      ],
      [
       79
@@ -468,14 +777,14 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       82
      ],
      [
-      86,
+      620,
       85,
       87,
       88
@@ -485,7 +794,7 @@
       565
      ],
      [
-      94,
+      95,
       96,
       105
      ],
@@ -495,10 +804,10 @@
     ]
    },
    {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
+    "source": "Sports Mole (Brentford v Palace)",
+    "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-crystal-palace-prediction-team-news-lineups_612172.html",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       82
@@ -510,11 +819,11 @@
       88
      ],
      [
-      98,
-      565
+      565,
+      98
      ],
      [
-      94,
+      95,
       96,
       105
      ],
@@ -528,37 +837,8 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
-    "rows": [
-     [
-      28
-     ],
-     [
-      583,
-      200,
-      151,
-      144
-     ],
-     [
-      159,
-      161
-     ],
-     [
-      40,
-      154,
-      156
-     ],
-     [
-      157
-     ]
-    ]
-   },
-   {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       28
@@ -566,20 +846,20 @@
      [
       583,
       149,
-      151,
+      200,
       144
      ],
      [
-      159,
-      161
+      161,
+      159
      ],
      [
-      156,
       40,
-      154
+      154,
+      156
      ],
      [
-      136
+      165
      ]
     ]
    }
@@ -588,55 +868,26 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       110
-     ],
-     [
-      91,
-      173,
-      656
-     ],
-     [
-      176,
-      104,
-      188,
-      175
-     ],
-     [
-      186,
-      185
-     ],
-     [
-      194
-     ]
-    ]
-   },
-   {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
-    "rows": [
-     [
-      110
-     ],
-     [
-      91,
-      173,
-      182
      ],
      [
       656,
-      188,
-      584,
+      91,
+      173,
       175
      ],
      [
+      188,
+      575
+     ],
+     [
       185,
-      183
+      183,
+      655
      ],
      [
       194
@@ -648,8 +899,8 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       198
@@ -661,9 +912,9 @@
      ],
      [
       204,
-      214,
+      212,
       210,
-      207
+      588
      ],
      [
       211,
@@ -675,24 +926,24 @@
     ]
    },
    {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
+    "source": "Sports Mole (Brentford v Palace)",
+    "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-crystal-palace-prediction-team-news-lineups_612172.html",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       198
      ],
      [
-      153,
       202,
+      153,
       203
      ],
      [
       204,
+      213,
       210,
-      214,
-      207
+      588
      ],
      [
       211,
@@ -708,8 +959,8 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       226
@@ -725,9 +976,9 @@
       244
      ],
      [
-      242,
+      238,
       236,
-      245
+      242
      ],
      [
       249
@@ -735,23 +986,52 @@
     ]
    },
    {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
+    "source": "Sports Mole (Leeds v Everton)",
+    "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       226
      ],
      [
       233,
-      229,
       230,
+      229,
       232
      ],
      [
-      247,
-      239
+      239,
+      244
+     ],
+     [
+      238,
+      236,
+      243
+     ],
+     [
+      249
+     ]
+    ]
+   },
+   {
+    "source": "Last Word on Sports (Leeds v Everton)",
+    "url": "https://lastwordonsports.com/football/2026/12/31/leeds-united-vs-everton/",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
+    "rows": [
+     [
+      226
+     ],
+     [
+      233,
+      230,
+      229,
+      232
+     ],
+     [
+      239,
+      244
      ],
      [
       238,
@@ -768,8 +1048,8 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       250
@@ -782,39 +1062,12 @@
      ],
      [
       580,
-      266,
       265
      ],
      [
-      570,
-      271,
-      261
-     ]
-    ]
-   },
-   {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
-    "rows": [
-     [
-      250
-     ],
-     [
-      256,
-      650,
-      257
-     ],
-     [
-      254,
-      265,
-      580,
-      258
-     ],
-     [
       261,
-      569
+      635,
+      263
      ],
      [
       271
@@ -826,54 +1079,27 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       572
      ],
      [
-      285,
-      585,
+      280,
       277,
+      278,
       279,
-      290
-     ],
-     [
-      642,
-      574,
-      289,
-      286
-     ],
-     [
-      340
-     ]
-    ]
-   },
-   {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
-    "rows": [
-     [
-      572
-     ],
-     [
-      282,
-      277,
-      279,
-      285
+      638
      ],
      [
       290,
-      289,
-      574
+      589,
+      289
      ],
      [
-      642,
-      632,
-      286
+      340,
+      617
      ]
     ]
    }
@@ -882,8 +1108,8 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       300
@@ -896,42 +1122,15 @@
      ],
      [
       571,
-      310,
-      267
-     ],
-     [
-      313,
-      640,
-      591
-     ]
-    ]
-   },
-   {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
-    "rows": [
-     [
-      300
-     ],
-     [
-      305,
-      304,
-      259,
-      592
-     ],
-     [
-      267,
       310
      ],
      [
-      313,
-      571,
+      318,
+      591,
       315
      ],
      [
-      640
+      316
      ]
     ]
    }
@@ -940,8 +1139,35 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
+    "rows": [
+     [
+      385
+     ],
+     [
+      331,
+      334,
+      598,
+      329,
+      330
+     ],
+     [
+      339,
+      345,
+      338,
+      260
+     ],
+     [
+      346
+     ]
+    ]
+   },
+   {
+    "source": "Sports Mole (Leeds v Everton)",
+    "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       385
@@ -952,43 +1178,41 @@
       329
      ],
      [
-      641,
-      345,
+      332,
+      335,
       338,
       330
      ],
      [
-      336,
-      260
-     ],
-     [
-      346
+      260,
+      346,
+      339
      ]
     ]
    },
    {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
+    "source": "Last Word on Sports (Leeds v Everton)",
+    "url": "https://lastwordonsports.com/football/2026/12/31/leeds-united-vs-everton/",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       385
      ],
      [
       334,
-      332,
-      598
+      598,
+      332
      ],
      [
-      641,
+      331,
       338,
       345,
       330
      ],
      [
-      339,
-      260
+      260,
+      335
      ],
      [
       346
@@ -1000,26 +1224,26 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       350
      ],
      [
-      364,
+      358,
       362,
       579,
       359
      ],
      [
       372,
-      368
+      375
      ],
      [
-      627,
+      369,
       366,
-      367
+      368
      ],
      [
       379
@@ -1027,28 +1251,28 @@
     ]
    },
    {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
+    "source": "Sports Mole (Liverpool v Coventry)",
+    "url": "https://www.sportsmole.co.uk/football/liverpool/predicted-lineups/iraola-reinstates-defender-after-suspension-liverpool-predicted-xi-vs-coventry_612267.html",
+    "read": "2027-01-01",
+    "published": "2027-01-01",
     "rows": [
      [
       350
      ],
      [
-      364,
-      359,
+      358,
       362,
+      579,
       368
      ],
      [
-      372,
-      375
+      375,
+      372
      ],
      [
-      627,
+      369,
       366,
-      377
+      357
      ],
      [
       379
@@ -1060,40 +1284,11 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
-      384
-     ],
-     [
-      391,
-      388,
-      393,
-      389
-     ],
-     [
-      481,
-      155
-     ],
-     [
-      400,
-      399,
-      237
-     ],
-     [
-      411
-     ]
-    ]
-   },
-   {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
-    "rows": [
-     [
-      384
+      587
      ],
      [
       391,
@@ -1102,12 +1297,12 @@
       393
      ],
      [
-      155,
-      481
+      481,
+      616
      ],
      [
       400,
-      399,
+      155,
       237
      ],
      [
@@ -1120,8 +1315,8 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       412
@@ -1137,7 +1332,7 @@
       43
      ],
      [
-      430,
+      431,
       426,
       427
      ],
@@ -1147,10 +1342,10 @@
     ]
    },
    {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
+    "source": "Sports Mole (Brighton v Man Utd)",
+    "url": "https://www.sportsmole.co.uk/football/man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       412
@@ -1166,7 +1361,7 @@
       432
      ],
      [
-      430,
+      431,
       426,
       427
      ],
@@ -1180,55 +1375,26 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       567
      ],
      [
       449,
-      448,
+      447,
       445,
-      593
+      459
      ],
      [
-      460,
+      456,
       405
      ],
      [
       453,
-      456,
-      457
-     ],
-     [
-      634
-     ]
-    ]
-   },
-   {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
-    "rows": [
-     [
-      567
-     ],
-     [
-      449,
-      445,
-      448,
-      459
-     ],
-     [
-      405,
-      456
-     ],
-     [
-      453,
       458,
-      457
+      454
      ],
      [
       634
@@ -1240,16 +1406,16 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       467
      ],
      [
       472,
-      471,
-      581
+      581,
+      474
      ],
      [
       478,
@@ -1259,7 +1425,7 @@
      ],
      [
       480,
-      483
+      491
      ],
      [
       167
@@ -1267,17 +1433,17 @@
     ]
    },
    {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
+    "source": "Sports Mole (Forest v Fulham)",
+    "url": "https://www.sportsmole.co.uk/football/nottingham-forest/relegation-battle/preview/nottm-forest-vs-fulham-prediction-team-news-lineups_612260.html",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       467
      ],
      [
-      471,
       472,
+      474,
       581
      ],
      [
@@ -1287,8 +1453,8 @@
       469
      ],
      [
-      480,
-      491
+      491,
+      480
      ],
      [
       167
@@ -1300,55 +1466,26 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
-    "rows": [
-     [
-      529
-     ],
-     [
-      539,
-      501,
-      533
-     ],
-     [
-      536,
-      545,
-      613,
-      534
-     ],
-     [
-      646,
-      543
-     ],
-     [
-      553
-     ]
-    ]
-   },
-   {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       529
      ],
      [
       536,
+      532,
       539,
       533,
-      501,
       534
      ],
      [
+      542,
       545,
-      543,
-      613
+      613,
+      551
      ],
      [
-      646,
       553
      ]
     ]
@@ -1358,54 +1495,25 @@
    {
     "source": "The Draft Society",
     "url": "https://www.thedraftsociety.com/predicted-lineups",
-    "read": "2026-12-28",
-    "published": "2026-12-27",
+    "read": "2027-01-01",
+    "published": "2026-12-31",
     "rows": [
      [
       496
      ],
      [
-      502,
+      506,
       503,
       112,
-      499
+      522
      ],
      [
-      516,
+      525,
       455
      ],
      [
       514,
       515,
-      512
-     ],
-     [
-      526
-     ]
-    ]
-   },
-   {
-    "source": "RotoWire",
-    "url": "https://www.rotowire.com/soccer/lineups.php",
-    "read": "2026-12-28",
-    "published": null,
-    "rows": [
-     [
-      496
-     ],
-     [
-      502,
-      112,
-      503,
-      499
-     ],
-     [
-      455,
-      525
-     ],
-     [
-      514,
-      520,
       512
      ],
      [
